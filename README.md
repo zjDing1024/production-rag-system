@@ -18,12 +18,15 @@ PYTHONPATH=src python -m rag_foundation query 'test client live server' -k 3
 ### 2. 审核已记录实验：不运行模型
 
 ```bash
+python -B experiments/libcurl-typed-units-v1/live.py --plan
+python -B experiments/libcurl-typed-units-v1/live.py --check
+python -B experiments/cpython-timeout-provenance-v1/live.py --check
 python experiments/version-binding-v1/replay.py --check
 python experiments/version-binding-v1/audit_live.py --check
 ```
 
 该命令复核冻结输入、原始记录和计数，不重新生成、不自动判定语义真值。
-[最新版本交叉与生成记录](experiments/version-binding-v1/README.md)。
+[最新 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
 [上一轮真实生成报告](experiments/source-transfer-v1/REPORT.md) ·
 [分层计数与逐题结果](experiments/source-transfer-v1/summary.json) ·
 [原始模型记录](experiments/source-transfer-v1/recorded/)。
@@ -46,6 +49,11 @@ python3 experiments/source-transfer-v1/run_experiment.py \
 
 [环境、固定许可/来源、实验边界](experiments/source-transfer-v1/README.md)。
 每次使用新的输出目录。通常测试和CI仅检索/审计，不下载或执行模型。
+
+## 2026-11-29：libcurl 数值、单位和引用分开评分
+
+五个固定文档问题，两组各实跑五次免费本地 CPU 生成。字符串组五次都给出正确裸数字、漏单位，完整判据 **0/5**；结构化组 **3/5**，另两次原始数值和单位虽正确，但重复引用，按冻结合同拒绝，不做静默去重。两个缺失直接证据的对照在两组均于排序前停止，模型不运行。仅凭选项后缀即可猜对 5/5 单位，所以不能把单位正确当成证据使用。未改旧入口。
+[固定协议、复现与原始结果](experiments/libcurl-typed-units-v1/README.md)。
 
 ## 2026-11-28：CPython 文档证据的范围、单位与精确链接
 

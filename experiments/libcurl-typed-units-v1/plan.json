@@ -1,0 +1,583 @@
+[
+  {
+    "arms": {},
+    "case": "connecttimeout",
+    "name_only_unit": {
+      "correct": true,
+      "prediction": "s"
+    },
+    "plan": {
+      "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+      "citations": [],
+      "context": [
+        {
+          "chunk_id": "connecttimeout",
+          "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+          "document_id": "connecttimeout",
+          "provenance": {
+            "local_span": {
+              "end_char": 80,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61"
+          },
+          "score": 2.210566674802872,
+          "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT. Default connection-phase duration: 300 s."
+        }
+      ],
+      "generation": null,
+      "generator_called": false,
+      "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+      "limits": {
+        "context_characters": 512,
+        "k": 1,
+        "scan_limit": 16
+      },
+      "mode": "indexed-scope-opt-in",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 1,
+        "matched_ids": [
+          "connecttimeout"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 1,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT, in its own documented unit without conversion?",
+      "ranking": {
+        "budget_omitted_ids": [],
+        "corpus_count": 5,
+        "eligible_count": 1,
+        "lexical_candidate_count": 1,
+        "ranked_hits": [
+          {
+            "chunk_id": "connecttimeout",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+            "document_id": "connecttimeout",
+            "provenance": {
+              "local_span": {
+                "end_char": 80,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61"
+            },
+            "score": 2.210566674802872,
+            "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT. Default connection-phase duration: 300 s."
+          }
+        ],
+        "statistics": "full_index",
+        "top_k_omitted_ids": [],
+        "zero_overlap_count": 0
+      },
+      "reason": "generator_not_requested",
+      "requested_scope": {
+        "key": "CURLOPT_CONNECTTIMEOUT.documented_default",
+        "kind": "documentation",
+        "observed_at": null,
+        "subject": "libcurl",
+        "version": "8.12.1"
+      },
+      "scope_gate": true,
+      "semantic_support": "unverified",
+      "status": "planned"
+    },
+    "separate_unscoped_top1": "accepttimeout_ms"
+  },
+  {
+    "arms": {},
+    "case": "connecttimeout_ms",
+    "name_only_unit": {
+      "correct": true,
+      "prediction": "ms"
+    },
+    "plan": {
+      "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+      "citations": [],
+      "context": [
+        {
+          "chunk_id": "connecttimeout_ms",
+          "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+          "document_id": "connecttimeout_ms",
+          "provenance": {
+            "local_span": {
+              "end_char": 113,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62"
+          },
+          "score": 2.504421901288059,
+          "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT_MS. Default connection-phase duration on the millisecond option: 300000 ms."
+        }
+      ],
+      "generation": null,
+      "generator_called": false,
+      "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+      "limits": {
+        "context_characters": 512,
+        "k": 1,
+        "scan_limit": 16
+      },
+      "mode": "indexed-scope-opt-in",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 1,
+        "matched_ids": [
+          "connecttimeout_ms"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 1,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT_MS, in its own documented unit without conversion?",
+      "ranking": {
+        "budget_omitted_ids": [],
+        "corpus_count": 5,
+        "eligible_count": 1,
+        "lexical_candidate_count": 1,
+        "ranked_hits": [
+          {
+            "chunk_id": "connecttimeout_ms",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+            "document_id": "connecttimeout_ms",
+            "provenance": {
+              "local_span": {
+                "end_char": 113,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62"
+            },
+            "score": 2.504421901288059,
+            "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT_MS. Default connection-phase duration on the millisecond option: 300000 ms."
+          }
+        ],
+        "statistics": "full_index",
+        "top_k_omitted_ids": [],
+        "zero_overlap_count": 0
+      },
+      "reason": "generator_not_requested",
+      "requested_scope": {
+        "key": "CURLOPT_CONNECTTIMEOUT_MS.documented_default",
+        "kind": "documentation",
+        "observed_at": null,
+        "subject": "libcurl",
+        "version": "8.12.1"
+      },
+      "scope_gate": true,
+      "semantic_support": "unverified",
+      "status": "planned"
+    },
+    "separate_unscoped_top1": "connecttimeout_ms"
+  },
+  {
+    "arms": {},
+    "case": "timeout",
+    "name_only_unit": {
+      "correct": true,
+      "prediction": "s"
+    },
+    "plan": {
+      "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+      "citations": [],
+      "context": [
+        {
+          "chunk_id": "timeout",
+          "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+          "document_id": "timeout",
+          "provenance": {
+            "local_span": {
+              "end_char": 104,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63"
+          },
+          "score": 1.8975537724550775,
+          "text": "libcurl 8.12.1 CURLOPT_TIMEOUT. Default whole-transfer duration limit: 0 s, meaning no transfer timeout."
+        }
+      ],
+      "generation": null,
+      "generator_called": false,
+      "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+      "limits": {
+        "context_characters": 512,
+        "k": 1,
+        "scan_limit": 16
+      },
+      "mode": "indexed-scope-opt-in",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 1,
+        "matched_ids": [
+          "timeout"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 1,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT, in its own documented unit without conversion?",
+      "ranking": {
+        "budget_omitted_ids": [],
+        "corpus_count": 5,
+        "eligible_count": 1,
+        "lexical_candidate_count": 1,
+        "ranked_hits": [
+          {
+            "chunk_id": "timeout",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+            "document_id": "timeout",
+            "provenance": {
+              "local_span": {
+                "end_char": 104,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63"
+            },
+            "score": 1.8975537724550775,
+            "text": "libcurl 8.12.1 CURLOPT_TIMEOUT. Default whole-transfer duration limit: 0 s, meaning no transfer timeout."
+          }
+        ],
+        "statistics": "full_index",
+        "top_k_omitted_ids": [],
+        "zero_overlap_count": 0
+      },
+      "reason": "generator_not_requested",
+      "requested_scope": {
+        "key": "CURLOPT_TIMEOUT.documented_default",
+        "kind": "documentation",
+        "observed_at": null,
+        "subject": "libcurl",
+        "version": "8.12.1"
+      },
+      "scope_gate": true,
+      "semantic_support": "unverified",
+      "status": "planned"
+    },
+    "separate_unscoped_top1": "accepttimeout_ms"
+  },
+  {
+    "arms": {},
+    "case": "timeout_ms",
+    "name_only_unit": {
+      "correct": true,
+      "prediction": "ms"
+    },
+    "plan": {
+      "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+      "citations": [],
+      "context": [
+        {
+          "chunk_id": "timeout_ms",
+          "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+          "document_id": "timeout_ms",
+          "provenance": {
+            "local_span": {
+              "end_char": 137,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38"
+          },
+          "score": 2.1858832196657785,
+          "text": "libcurl 8.12.1 CURLOPT_TIMEOUT_MS. Default whole-transfer duration limit using the millisecond option: 0 ms, meaning no transfer timeout."
+        }
+      ],
+      "generation": null,
+      "generator_called": false,
+      "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+      "limits": {
+        "context_characters": 512,
+        "k": 1,
+        "scan_limit": 16
+      },
+      "mode": "indexed-scope-opt-in",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 1,
+        "matched_ids": [
+          "timeout_ms"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 1,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT_MS, in its own documented unit without conversion?",
+      "ranking": {
+        "budget_omitted_ids": [],
+        "corpus_count": 5,
+        "eligible_count": 1,
+        "lexical_candidate_count": 1,
+        "ranked_hits": [
+          {
+            "chunk_id": "timeout_ms",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+            "document_id": "timeout_ms",
+            "provenance": {
+              "local_span": {
+                "end_char": 137,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38"
+            },
+            "score": 2.1858832196657785,
+            "text": "libcurl 8.12.1 CURLOPT_TIMEOUT_MS. Default whole-transfer duration limit using the millisecond option: 0 ms, meaning no transfer timeout."
+          }
+        ],
+        "statistics": "full_index",
+        "top_k_omitted_ids": [],
+        "zero_overlap_count": 0
+      },
+      "reason": "generator_not_requested",
+      "requested_scope": {
+        "key": "CURLOPT_TIMEOUT_MS.documented_default",
+        "kind": "documentation",
+        "observed_at": null,
+        "subject": "libcurl",
+        "version": "8.12.1"
+      },
+      "scope_gate": true,
+      "semantic_support": "unverified",
+      "status": "planned"
+    },
+    "separate_unscoped_top1": "accepttimeout_ms"
+  },
+  {
+    "arms": {},
+    "case": "accepttimeout_ms",
+    "name_only_unit": {
+      "correct": true,
+      "prediction": "ms"
+    },
+    "plan": {
+      "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+      "citations": [],
+      "context": [
+        {
+          "chunk_id": "accepttimeout_ms",
+          "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+          "document_id": "accepttimeout_ms",
+          "provenance": {
+            "local_span": {
+              "end_char": 111,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35"
+          },
+          "score": 3.706959918089468,
+          "text": "libcurl 8.12.1 CURLOPT_ACCEPTTIMEOUT_MS. Default duration to wait for the active FTP data connection: 60000 ms."
+        }
+      ],
+      "generation": null,
+      "generator_called": false,
+      "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+      "limits": {
+        "context_characters": 512,
+        "k": 1,
+        "scan_limit": 16
+      },
+      "mode": "indexed-scope-opt-in",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 1,
+        "matched_ids": [
+          "accepttimeout_ms"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 1,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_ACCEPTTIMEOUT_MS, in its own documented unit without conversion?",
+      "ranking": {
+        "budget_omitted_ids": [],
+        "corpus_count": 5,
+        "eligible_count": 1,
+        "lexical_candidate_count": 1,
+        "ranked_hits": [
+          {
+            "chunk_id": "accepttimeout_ms",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+            "document_id": "accepttimeout_ms",
+            "provenance": {
+              "local_span": {
+                "end_char": 111,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35"
+            },
+            "score": 3.706959918089468,
+            "text": "libcurl 8.12.1 CURLOPT_ACCEPTTIMEOUT_MS. Default duration to wait for the active FTP data connection: 60000 ms."
+          }
+        ],
+        "statistics": "full_index",
+        "top_k_omitted_ids": [],
+        "zero_overlap_count": 0
+      },
+      "reason": "generator_not_requested",
+      "requested_scope": {
+        "key": "CURLOPT_ACCEPTTIMEOUT_MS.documented_default",
+        "kind": "documentation",
+        "observed_at": null,
+        "subject": "libcurl",
+        "version": "8.12.1"
+      },
+      "scope_gate": true,
+      "semantic_support": "unverified",
+      "status": "planned"
+    },
+    "separate_unscoped_top1": "accepttimeout_ms"
+  },
+  {
+    "arms": {},
+    "case": "connecttimeout_ms-removed",
+    "name_only_unit": {
+      "correct": null,
+      "prediction": "ms"
+    },
+    "plan": {
+      "catalog_sha256": "15c519697efdfe1a67ab29c33b3c3577a17f6b6cd4dd308ee398ecf5da567176",
+      "citations": [],
+      "context": [],
+      "generation": null,
+      "generator_called": false,
+      "index_sha256": "580d5ccc4ce6b020e9d6752634836387996961691b2ede91fa2095d61afd04d2",
+      "limits": {
+        "context_characters": 512,
+        "k": 1,
+        "scan_limit": 16
+      },
+      "mode": "indexed-scope-opt-in",
+      "preflight": {
+        "distinct_value_count": null,
+        "matched_count": 0,
+        "matched_ids": [],
+        "reason": "no_matching_scope",
+        "reviewed_count": 0,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "no_match",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT_MS, in its own documented unit without conversion?",
+      "ranking": null,
+      "reason": "no_matching_scope",
+      "requested_scope": {
+        "key": "CURLOPT_CONNECTTIMEOUT_MS.documented_default",
+        "kind": "documentation",
+        "observed_at": null,
+        "subject": "libcurl",
+        "version": "8.12.1"
+      },
+      "scope_gate": true,
+      "semantic_support": "unverified",
+      "status": "not_run"
+    },
+    "separate_unscoped_top1": "accepttimeout_ms"
+  },
+  {
+    "arms": {},
+    "case": "timeout_ms-removed",
+    "name_only_unit": {
+      "correct": null,
+      "prediction": "ms"
+    },
+    "plan": {
+      "catalog_sha256": "d5d314e7d688fe1908fb85dc9681fcdf877849c09a013c904871475da2f9eba8",
+      "citations": [],
+      "context": [],
+      "generation": null,
+      "generator_called": false,
+      "index_sha256": "90a7d609f991761cf02fce09fe08932e7de6c863774f4e4eed89a8cc02a0c860",
+      "limits": {
+        "context_characters": 512,
+        "k": 1,
+        "scan_limit": 16
+      },
+      "mode": "indexed-scope-opt-in",
+      "preflight": {
+        "distinct_value_count": null,
+        "matched_count": 0,
+        "matched_ids": [],
+        "reason": "no_matching_scope",
+        "reviewed_count": 0,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "no_match",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT_MS, in its own documented unit without conversion?",
+      "ranking": null,
+      "reason": "no_matching_scope",
+      "requested_scope": {
+        "key": "CURLOPT_TIMEOUT_MS.documented_default",
+        "kind": "documentation",
+        "observed_at": null,
+        "subject": "libcurl",
+        "version": "8.12.1"
+      },
+      "scope_gate": true,
+      "semantic_support": "unverified",
+      "status": "not_run"
+    },
+    "separate_unscoped_top1": "accepttimeout_ms"
+  }
+]

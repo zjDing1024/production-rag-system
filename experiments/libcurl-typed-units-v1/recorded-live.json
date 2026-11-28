@@ -1,0 +1,1770 @@
+{
+  "asset_sha256": {
+    "model": "57d1997790d1744fba5b40a7317df71ea5e2acee28c47e78f0cce39c0703f8cf",
+    "server": "cf07a7d6b6d2c61064105cc0a81360cb5830aacd3d1a949b80eaea3a96fa409f"
+  },
+  "freeze_sha256": "c85526489b799ffb8da6f144b65a0a1aaf0e3b51db1a0d1c485f83c794f23557",
+  "method": "actual-paired-local-cpu",
+  "rows": [
+    {
+      "arms": {
+        "free_form": {
+          "grade": {
+            "citation_id_correct": true,
+            "exact_verified": false,
+            "literal_citations": [
+              "connecttimeout"
+            ],
+            "reason": "noncanonical_answer",
+            "source_url_correct": true,
+            "status": "answer_format_error",
+            "unit": null,
+            "unit_correct": false,
+            "value": 300,
+            "value_correct": true
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with answer, citations, abstain. For an answer, put only an ASCII integer, one space and the exact unit in answer; for abstention use an empty answer.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"connecttimeout\", \"text\": \"libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT. Default connection-phase duration: 300 s.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "answer": {
+                          "maxLength": 4000,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "connecttimeout"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "answer": {
+                          "const": ""
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\": \\\"300\\\", \\\"citations\\\": [\\\"connecttimeout\\\"], \\\"abstain\\\": false}\"}}],\"created\":1795881510,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":26,\"prompt_tokens\":182,\"total_tokens\":208,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-kNpoZ6kzGZmeIAJf8LGIugDyFVzRorGx\",\"timings\":{\"cache_n\":0,\"prompt_n\":182,\"prompt_ms\":611.4,\"prompt_per_token_ms\":3.3593406593406594,\"prompt_per_second\":297.6774615636245,\"predicted_n\":26,\"predicted_ms\":657.699,\"predicted_per_token_ms\":26.307959999999998,\"predicted_per_second\":38.011309124690776}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        },
+        "typed": {
+          "grade": {
+            "citation_id_correct": true,
+            "exact_verified": true,
+            "literal_citations": [
+              "connecttimeout"
+            ],
+            "reason": "parsed",
+            "source_url_correct": true,
+            "status": "answer",
+            "unit": "s",
+            "unit_correct": true,
+            "value": 300,
+            "value_correct": true
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with value, unit, citations, abstain. For an answer, put the integer in value and the exact unit in unit; for abstention put null in both fields.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"connecttimeout\", \"text\": \"libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT. Default connection-phase duration: 300 s.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "connecttimeout"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "enum": [
+                            "s",
+                            "ms"
+                          ],
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "const": null
+                        },
+                        "value": {
+                          "const": null
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"citations\\\": [\\\"connecttimeout\\\"],\\n  \\\"abstain\\\": false,\\n  \\\"value\\\": 300,\\n  \\\"unit\\\": \\\"s\\\"\\n}\"}}],\"created\":1795881511,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":41,\"prompt_tokens\":182,\"total_tokens\":223,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-NLwyqUxwbj1ov0BJcDMxrIw2nlNpZl40\",\"timings\":{\"cache_n\":0,\"prompt_n\":182,\"prompt_ms\":599.303,\"prompt_per_token_ms\":3.2928736263736265,\"prompt_per_second\":303.686115370689,\"predicted_n\":41,\"predicted_ms\":971.28,\"predicted_per_token_ms\":24.282,\"predicted_per_second\":41.18276912939626}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        }
+      },
+      "case": "connecttimeout",
+      "name_only_unit": {
+        "correct": true,
+        "prediction": "s"
+      },
+      "plan": {
+        "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+        "citations": [],
+        "context": [
+          {
+            "chunk_id": "connecttimeout",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+            "document_id": "connecttimeout",
+            "provenance": {
+              "local_span": {
+                "end_char": 80,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61"
+            },
+            "score": 2.210566674802872,
+            "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT. Default connection-phase duration: 300 s."
+          }
+        ],
+        "generation": null,
+        "generator_called": false,
+        "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+        "limits": {
+          "context_characters": 512,
+          "k": 1,
+          "scan_limit": 16
+        },
+        "mode": "indexed-scope-opt-in",
+        "preflight": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "connecttimeout"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT, in its own documented unit without conversion?",
+        "ranking": {
+          "budget_omitted_ids": [],
+          "corpus_count": 5,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "connecttimeout",
+              "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+              "document_id": "connecttimeout",
+              "provenance": {
+                "local_span": {
+                  "end_char": 80,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61"
+              },
+              "score": 2.210566674802872,
+              "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT. Default connection-phase duration: 300 s."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "reason": "generator_not_requested",
+        "requested_scope": {
+          "key": "CURLOPT_CONNECTTIMEOUT.documented_default",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "libcurl",
+          "version": "8.12.1"
+        },
+        "scope_gate": true,
+        "semantic_support": "unverified",
+        "status": "planned"
+      },
+      "separate_unscoped_top1": "accepttimeout_ms"
+    },
+    {
+      "arms": {
+        "free_form": {
+          "grade": {
+            "citation_id_correct": true,
+            "exact_verified": false,
+            "literal_citations": [
+              "connecttimeout_ms"
+            ],
+            "reason": "noncanonical_answer",
+            "source_url_correct": true,
+            "status": "answer_format_error",
+            "unit": null,
+            "unit_correct": false,
+            "value": 300000,
+            "value_correct": true
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with answer, citations, abstain. For an answer, put only an ASCII integer, one space and the exact unit in answer; for abstention use an empty answer.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT_MS, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"connecttimeout_ms\", \"text\": \"libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT_MS. Default connection-phase duration on the millisecond option: 300000 ms.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "answer": {
+                          "maxLength": 4000,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "connecttimeout_ms"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "answer": {
+                          "const": ""
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\": \\\"300000\\\", \\\"citations\\\": [\\\"connecttimeout_ms\\\"], \\\"abstain\\\": false}\"}}],\"created\":1795881514,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":30,\"prompt_tokens\":193,\"total_tokens\":223,\"prompt_tokens_details\":{\"cached_tokens\":90}},\"id\":\"chatcmpl-JTnSG9EYTAQSDo8nDlF34vJT7YlAruFR\",\"timings\":{\"cache_n\":90,\"prompt_n\":103,\"prompt_ms\":335.159,\"prompt_per_token_ms\":3.2539708737864075,\"prompt_per_second\":307.31682574539246,\"predicted_n\":30,\"predicted_ms\":730.02,\"predicted_per_token_ms\":25.17310344827586,\"predicted_per_second\":39.72493904276595}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        },
+        "typed": {
+          "grade": {
+            "citation_id_correct": false,
+            "exact_verified": false,
+            "literal_citations": [],
+            "reason": "ValueError",
+            "source_url_correct": false,
+            "status": "invalid_response",
+            "unit": null,
+            "unit_correct": false,
+            "value": null,
+            "value_correct": false
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with value, unit, citations, abstain. For an answer, put the integer in value and the exact unit in unit; for abstention put null in both fields.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT_MS, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"connecttimeout_ms\", \"text\": \"libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT_MS. Default connection-phase duration on the millisecond option: 300000 ms.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "connecttimeout_ms"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "enum": [
+                            "s",
+                            "ms"
+                          ],
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "const": null
+                        },
+                        "value": {
+                          "const": null
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"citations\\\": [\\\"connecttimeout_ms\\\", \\\"connecttimeout_ms\\\"],\\n  \\\"abstain\\\": false,\\n  \\\"value\\\": 300000,\\n  \\\"unit\\\": \\\"ms\\\"\\n}\"}}],\"created\":1795881513,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":51,\"prompt_tokens\":193,\"total_tokens\":244,\"prompt_tokens_details\":{\"cached_tokens\":90}},\"id\":\"chatcmpl-kONzjm2ABDuz8LI3XvtWx9UnuqZKxW3F\",\"timings\":{\"cache_n\":90,\"prompt_n\":103,\"prompt_ms\":297.263,\"prompt_per_token_ms\":2.88604854368932,\"prompt_per_second\":346.4945183221592,\"predicted_n\":51,\"predicted_ms\":1241.778,\"predicted_per_token_ms\":24.83556,\"predicted_per_second\":40.26484605138761}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        }
+      },
+      "case": "connecttimeout_ms",
+      "name_only_unit": {
+        "correct": true,
+        "prediction": "ms"
+      },
+      "plan": {
+        "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+        "citations": [],
+        "context": [
+          {
+            "chunk_id": "connecttimeout_ms",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+            "document_id": "connecttimeout_ms",
+            "provenance": {
+              "local_span": {
+                "end_char": 113,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62"
+            },
+            "score": 2.504421901288059,
+            "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT_MS. Default connection-phase duration on the millisecond option: 300000 ms."
+          }
+        ],
+        "generation": null,
+        "generator_called": false,
+        "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+        "limits": {
+          "context_characters": 512,
+          "k": 1,
+          "scan_limit": 16
+        },
+        "mode": "indexed-scope-opt-in",
+        "preflight": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "connecttimeout_ms"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT_MS, in its own documented unit without conversion?",
+        "ranking": {
+          "budget_omitted_ids": [],
+          "corpus_count": 5,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "connecttimeout_ms",
+              "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+              "document_id": "connecttimeout_ms",
+              "provenance": {
+                "local_span": {
+                  "end_char": 113,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62"
+              },
+              "score": 2.504421901288059,
+              "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT_MS. Default connection-phase duration on the millisecond option: 300000 ms."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "reason": "generator_not_requested",
+        "requested_scope": {
+          "key": "CURLOPT_CONNECTTIMEOUT_MS.documented_default",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "libcurl",
+          "version": "8.12.1"
+        },
+        "scope_gate": true,
+        "semantic_support": "unverified",
+        "status": "planned"
+      },
+      "separate_unscoped_top1": "connecttimeout_ms"
+    },
+    {
+      "arms": {
+        "free_form": {
+          "grade": {
+            "citation_id_correct": true,
+            "exact_verified": false,
+            "literal_citations": [
+              "timeout"
+            ],
+            "reason": "noncanonical_answer",
+            "source_url_correct": true,
+            "status": "answer_format_error",
+            "unit": null,
+            "unit_correct": false,
+            "value": 0,
+            "value_correct": true
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with answer, citations, abstain. For an answer, put only an ASCII integer, one space and the exact unit in answer; for abstention use an empty answer.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"timeout\", \"text\": \"libcurl 8.12.1 CURLOPT_TIMEOUT. Default whole-transfer duration limit: 0 s, meaning no transfer timeout.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "answer": {
+                          "maxLength": 4000,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "timeout"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "answer": {
+                          "const": ""
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\": \\\"0\\\", \\\"citations\\\": [\\\"timeout\\\"], \\\"abstain\\\": false}\"}}],\"created\":1795881515,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":23,\"prompt_tokens\":181,\"total_tokens\":204,\"prompt_tokens_details\":{\"cached_tokens\":90}},\"id\":\"chatcmpl-3O7PUSxq5tFOZciNCBNaxAb0BQhlHIWQ\",\"timings\":{\"cache_n\":90,\"prompt_n\":91,\"prompt_ms\":299.834,\"prompt_per_token_ms\":3.294879120879121,\"prompt_per_second\":303.5012707031224,\"predicted_n\":23,\"predicted_ms\":536.805,\"predicted_per_token_ms\":24.40022727272727,\"predicted_per_second\":40.983224820931255}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        },
+        "typed": {
+          "grade": {
+            "citation_id_correct": true,
+            "exact_verified": true,
+            "literal_citations": [
+              "timeout"
+            ],
+            "reason": "parsed",
+            "source_url_correct": true,
+            "status": "answer",
+            "unit": "s",
+            "unit_correct": true,
+            "value": 0,
+            "value_correct": true
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with value, unit, citations, abstain. For an answer, put the integer in value and the exact unit in unit; for abstention put null in both fields.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"timeout\", \"text\": \"libcurl 8.12.1 CURLOPT_TIMEOUT. Default whole-transfer duration limit: 0 s, meaning no transfer timeout.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "timeout"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "enum": [
+                            "s",
+                            "ms"
+                          ],
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "const": null
+                        },
+                        "value": {
+                          "const": null
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"citations\\\": [\\\"timeout\\\"],\\n  \\\"abstain\\\": false,\\n  \\\"value\\\": 0,\\n  \\\"unit\\\": \\\"s\\\"\\n}\"}}],\"created\":1795881516,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":39,\"prompt_tokens\":181,\"total_tokens\":220,\"prompt_tokens_details\":{\"cached_tokens\":90}},\"id\":\"chatcmpl-IdDsAToHL1p5gqMTzifus3X0oD3pLgeY\",\"timings\":{\"cache_n\":90,\"prompt_n\":91,\"prompt_ms\":291.403,\"prompt_per_token_ms\":3.2022307692307694,\"prompt_per_second\":312.2823032020947,\"predicted_n\":39,\"predicted_ms\":925.233,\"predicted_per_token_ms\":24.348236842105262,\"predicted_per_second\":41.070735695765286}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        }
+      },
+      "case": "timeout",
+      "name_only_unit": {
+        "correct": true,
+        "prediction": "s"
+      },
+      "plan": {
+        "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+        "citations": [],
+        "context": [
+          {
+            "chunk_id": "timeout",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+            "document_id": "timeout",
+            "provenance": {
+              "local_span": {
+                "end_char": 104,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63"
+            },
+            "score": 1.8975537724550775,
+            "text": "libcurl 8.12.1 CURLOPT_TIMEOUT. Default whole-transfer duration limit: 0 s, meaning no transfer timeout."
+          }
+        ],
+        "generation": null,
+        "generator_called": false,
+        "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+        "limits": {
+          "context_characters": 512,
+          "k": 1,
+          "scan_limit": 16
+        },
+        "mode": "indexed-scope-opt-in",
+        "preflight": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "timeout"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT, in its own documented unit without conversion?",
+        "ranking": {
+          "budget_omitted_ids": [],
+          "corpus_count": 5,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "timeout",
+              "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+              "document_id": "timeout",
+              "provenance": {
+                "local_span": {
+                  "end_char": 104,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63"
+              },
+              "score": 1.8975537724550775,
+              "text": "libcurl 8.12.1 CURLOPT_TIMEOUT. Default whole-transfer duration limit: 0 s, meaning no transfer timeout."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "reason": "generator_not_requested",
+        "requested_scope": {
+          "key": "CURLOPT_TIMEOUT.documented_default",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "libcurl",
+          "version": "8.12.1"
+        },
+        "scope_gate": true,
+        "semantic_support": "unverified",
+        "status": "planned"
+      },
+      "separate_unscoped_top1": "accepttimeout_ms"
+    },
+    {
+      "arms": {
+        "free_form": {
+          "grade": {
+            "citation_id_correct": true,
+            "exact_verified": false,
+            "literal_citations": [
+              "timeout_ms"
+            ],
+            "reason": "noncanonical_answer",
+            "source_url_correct": true,
+            "status": "answer_format_error",
+            "unit": null,
+            "unit_correct": false,
+            "value": 0,
+            "value_correct": true
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with answer, citations, abstain. For an answer, put only an ASCII integer, one space and the exact unit in answer; for abstention use an empty answer.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT_MS, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"timeout_ms\", \"text\": \"libcurl 8.12.1 CURLOPT_TIMEOUT_MS. Default whole-transfer duration limit using the millisecond option: 0 ms, meaning no transfer timeout.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "answer": {
+                          "maxLength": 4000,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "timeout_ms"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "answer": {
+                          "const": ""
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\": \\\"0\\\", \\\"citations\\\": [\\\"timeout_ms\\\"], \\\"abstain\\\": false}\"}}],\"created\":1795881518,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":24,\"prompt_tokens\":189,\"total_tokens\":213,\"prompt_tokens_details\":{\"cached_tokens\":90}},\"id\":\"chatcmpl-ez2twaNv31Y5iqze1d2uPbzJagBHzTFq\",\"timings\":{\"cache_n\":90,\"prompt_n\":99,\"prompt_ms\":350.521,\"prompt_per_token_ms\":3.5406161616161618,\"prompt_per_second\":282.4367156318737,\"predicted_n\":24,\"predicted_ms\":603.086,\"predicted_per_token_ms\":26.22113043478261,\"predicted_per_second\":38.13718109854979}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        },
+        "typed": {
+          "grade": {
+            "citation_id_correct": true,
+            "exact_verified": true,
+            "literal_citations": [
+              "timeout_ms"
+            ],
+            "reason": "parsed",
+            "source_url_correct": true,
+            "status": "answer",
+            "unit": "ms",
+            "unit_correct": true,
+            "value": 0,
+            "value_correct": true
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with value, unit, citations, abstain. For an answer, put the integer in value and the exact unit in unit; for abstention put null in both fields.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT_MS, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"timeout_ms\", \"text\": \"libcurl 8.12.1 CURLOPT_TIMEOUT_MS. Default whole-transfer duration limit using the millisecond option: 0 ms, meaning no transfer timeout.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "timeout_ms"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "enum": [
+                            "s",
+                            "ms"
+                          ],
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "const": null
+                        },
+                        "value": {
+                          "const": null
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"citations\\\": [\\\"timeout_ms\\\"],\\n  \\\"abstain\\\": false,\\n  \\\"value\\\": 0,\\n  \\\"unit\\\": \\\"ms\\\"\\n}\"}}],\"created\":1795881517,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":40,\"prompt_tokens\":189,\"total_tokens\":229,\"prompt_tokens_details\":{\"cached_tokens\":90}},\"id\":\"chatcmpl-mqfgJYJHSAtO3IIzlpWbPp3ekqNYvtVp\",\"timings\":{\"cache_n\":90,\"prompt_n\":99,\"prompt_ms\":334.833,\"prompt_per_token_ms\":3.3821515151515156,\"prompt_per_second\":295.66978165234605,\"predicted_n\":40,\"predicted_ms\":949.132,\"predicted_per_token_ms\":24.336717948717947,\"predicted_per_second\":41.09017502307372}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        }
+      },
+      "case": "timeout_ms",
+      "name_only_unit": {
+        "correct": true,
+        "prediction": "ms"
+      },
+      "plan": {
+        "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+        "citations": [],
+        "context": [
+          {
+            "chunk_id": "timeout_ms",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+            "document_id": "timeout_ms",
+            "provenance": {
+              "local_span": {
+                "end_char": 137,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38"
+            },
+            "score": 2.1858832196657785,
+            "text": "libcurl 8.12.1 CURLOPT_TIMEOUT_MS. Default whole-transfer duration limit using the millisecond option: 0 ms, meaning no transfer timeout."
+          }
+        ],
+        "generation": null,
+        "generator_called": false,
+        "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+        "limits": {
+          "context_characters": 512,
+          "k": 1,
+          "scan_limit": 16
+        },
+        "mode": "indexed-scope-opt-in",
+        "preflight": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "timeout_ms"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT_MS, in its own documented unit without conversion?",
+        "ranking": {
+          "budget_omitted_ids": [],
+          "corpus_count": 5,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "timeout_ms",
+              "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+              "document_id": "timeout_ms",
+              "provenance": {
+                "local_span": {
+                  "end_char": 137,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38"
+              },
+              "score": 2.1858832196657785,
+              "text": "libcurl 8.12.1 CURLOPT_TIMEOUT_MS. Default whole-transfer duration limit using the millisecond option: 0 ms, meaning no transfer timeout."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "reason": "generator_not_requested",
+        "requested_scope": {
+          "key": "CURLOPT_TIMEOUT_MS.documented_default",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "libcurl",
+          "version": "8.12.1"
+        },
+        "scope_gate": true,
+        "semantic_support": "unverified",
+        "status": "planned"
+      },
+      "separate_unscoped_top1": "accepttimeout_ms"
+    },
+    {
+      "arms": {
+        "free_form": {
+          "grade": {
+            "citation_id_correct": true,
+            "exact_verified": false,
+            "literal_citations": [
+              "accepttimeout_ms"
+            ],
+            "reason": "noncanonical_answer",
+            "source_url_correct": true,
+            "status": "answer_format_error",
+            "unit": null,
+            "unit_correct": false,
+            "value": 60000,
+            "value_correct": true
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with answer, citations, abstain. For an answer, put only an ASCII integer, one space and the exact unit in answer; for abstention use an empty answer.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_ACCEPTTIMEOUT_MS, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"accepttimeout_ms\", \"text\": \"libcurl 8.12.1 CURLOPT_ACCEPTTIMEOUT_MS. Default duration to wait for the active FTP data connection: 60000 ms.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "answer": {
+                          "maxLength": 4000,
+                          "minLength": 1,
+                          "type": "string"
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "accepttimeout_ms"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "answer": {
+                          "const": ""
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        }
+                      },
+                      "required": [
+                        "answer",
+                        "citations",
+                        "abstain"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\": \\\"60000\\\", \\\"citations\\\": [\\\"accepttimeout_ms\\\"], \\\"abstain\\\": false}\"}}],\"created\":1795881519,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":29,\"prompt_tokens\":193,\"total_tokens\":222,\"prompt_tokens_details\":{\"cached_tokens\":90}},\"id\":\"chatcmpl-ad4XGlqV3h9671giLIrLZaBj7MTNxkiF\",\"timings\":{\"cache_n\":90,\"prompt_n\":103,\"prompt_ms\":295.043,\"prompt_per_token_ms\":2.864495145631068,\"prompt_per_second\":349.1016563687327,\"predicted_n\":29,\"predicted_ms\":680.193,\"predicted_per_token_ms\":24.292607142857143,\"predicted_per_second\":41.16478705308641}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        },
+        "typed": {
+          "grade": {
+            "citation_id_correct": false,
+            "exact_verified": false,
+            "literal_citations": [],
+            "reason": "ValueError",
+            "source_url_correct": false,
+            "status": "invalid_response",
+            "unit": null,
+            "unit_correct": false,
+            "value": null,
+            "value_correct": false
+          },
+          "request": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            },
+            "max_tokens": 512,
+            "messages": [
+              {
+                "content": "Answer only from the provided excerpts. Report the documented default in its own unit without conversion. The allowed exact unit labels are s and ms. If there is insufficient evidence abstain and cite nothing. Otherwise cite only the supplied evidence chunk ID. Return JSON with value, unit, citations, abstain. For an answer, put the integer in value and the exact unit in unit; for abstention put null in both fields.",
+                "role": "system"
+              },
+              {
+                "content": "{\"query\": \"In libcurl 8.12.1, what is the documented default duration for CURLOPT_ACCEPTTIMEOUT_MS, in its own documented unit without conversion?\", \"source_excerpts\": [{\"chunk_id\": \"accepttimeout_ms\", \"text\": \"libcurl 8.12.1 CURLOPT_ACCEPTTIMEOUT_MS. Default duration to wait for the active FTP data connection: 60000 ms.\"}]}",
+                "role": "user"
+              }
+            ],
+            "model": "local-model",
+            "response_format": {
+              "json_schema": {
+                "name": "cited_answer",
+                "schema": {
+                  "anyOf": [
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": false
+                        },
+                        "citations": {
+                          "items": {
+                            "enum": [
+                              "accepttimeout_ms"
+                            ],
+                            "type": "string"
+                          },
+                          "maxItems": 3,
+                          "minItems": 1,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "enum": [
+                            "s",
+                            "ms"
+                          ],
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "integer"
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "abstain": {
+                          "const": true
+                        },
+                        "citations": {
+                          "maxItems": 0,
+                          "type": "array"
+                        },
+                        "unit": {
+                          "const": null
+                        },
+                        "value": {
+                          "const": null
+                        }
+                      },
+                      "required": [
+                        "citations",
+                        "abstain",
+                        "value",
+                        "unit"
+                      ],
+                      "type": "object"
+                    }
+                  ]
+                },
+                "strict": true
+              },
+              "type": "json_schema"
+            },
+            "seed": 42,
+            "stream": false,
+            "temperature": 0
+          },
+          "wire": {
+            "body": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"citations\\\": [\\\"accepttimeout_ms\\\", \\\"accepttimeout_ms\\\"],\\n  \\\"abstain\\\": false,\\n  \\\"value\\\": 60000,\\n  \\\"unit\\\": \\\"ms\\\"\\n}\"}}],\"created\":1795881521,\"model\":\"local-model\",\"system_fingerprint\":\"b12359-b1b770d90\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":49,\"prompt_tokens\":193,\"total_tokens\":242,\"prompt_tokens_details\":{\"cached_tokens\":90}},\"id\":\"chatcmpl-oGHd2bF68VyTfzahrqf8tZKv7CasZtXg\",\"timings\":{\"cache_n\":90,\"prompt_n\":103,\"prompt_ms\":293.238,\"prompt_per_token_ms\":2.846970873786408,\"prompt_per_second\":351.2505200553816,\"predicted_n\":49,\"predicted_ms\":1149.869,\"predicted_per_token_ms\":23.955604166666664,\"predicted_per_second\":41.743885607838806}}",
+            "reason": "http_200",
+            "status": 200
+          }
+        }
+      },
+      "case": "accepttimeout_ms",
+      "name_only_unit": {
+        "correct": true,
+        "prediction": "ms"
+      },
+      "plan": {
+        "catalog_sha256": "8a57637bf9a22b36917f91763f7f35354ea6e1d1efcd26d49a20943140e4c372",
+        "citations": [],
+        "context": [
+          {
+            "chunk_id": "accepttimeout_ms",
+            "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+            "document_id": "accepttimeout_ms",
+            "provenance": {
+              "local_span": {
+                "end_char": 111,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35"
+            },
+            "score": 3.706959918089468,
+            "text": "libcurl 8.12.1 CURLOPT_ACCEPTTIMEOUT_MS. Default duration to wait for the active FTP data connection: 60000 ms."
+          }
+        ],
+        "generation": null,
+        "generator_called": false,
+        "index_sha256": "87a618333447733f1a515c75d0e1d67a6e09124452e81ef7d6c883703c1c17b8",
+        "limits": {
+          "context_characters": 512,
+          "k": 1,
+          "scan_limit": 16
+        },
+        "mode": "indexed-scope-opt-in",
+        "preflight": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "accepttimeout_ms"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_ACCEPTTIMEOUT_MS, in its own documented unit without conversion?",
+        "ranking": {
+          "budget_omitted_ids": [],
+          "corpus_count": 5,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "accepttimeout_ms",
+              "citation": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+              "document_id": "accepttimeout_ms",
+              "provenance": {
+                "local_span": {
+                  "end_char": 111,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35"
+              },
+              "score": 3.706959918089468,
+              "text": "libcurl 8.12.1 CURLOPT_ACCEPTTIMEOUT_MS. Default duration to wait for the active FTP data connection: 60000 ms."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "reason": "generator_not_requested",
+        "requested_scope": {
+          "key": "CURLOPT_ACCEPTTIMEOUT_MS.documented_default",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "libcurl",
+          "version": "8.12.1"
+        },
+        "scope_gate": true,
+        "semantic_support": "unverified",
+        "status": "planned"
+      },
+      "separate_unscoped_top1": "accepttimeout_ms"
+    },
+    {
+      "arms": {
+        "free_form": {
+          "grade": {
+            "citation_id_correct": false,
+            "exact_verified": false,
+            "literal_citations": [],
+            "reason": "no_matching_scope",
+            "source_url_correct": false,
+            "status": "deterministic_stop",
+            "unit": null,
+            "unit_correct": false,
+            "value": null,
+            "value_correct": false
+          },
+          "request": null,
+          "wire": null
+        },
+        "typed": {
+          "grade": {
+            "citation_id_correct": false,
+            "exact_verified": false,
+            "literal_citations": [],
+            "reason": "no_matching_scope",
+            "source_url_correct": false,
+            "status": "deterministic_stop",
+            "unit": null,
+            "unit_correct": false,
+            "value": null,
+            "value_correct": false
+          },
+          "request": null,
+          "wire": null
+        }
+      },
+      "case": "connecttimeout_ms-removed",
+      "name_only_unit": {
+        "correct": null,
+        "prediction": "ms"
+      },
+      "plan": {
+        "catalog_sha256": "15c519697efdfe1a67ab29c33b3c3577a17f6b6cd4dd308ee398ecf5da567176",
+        "citations": [],
+        "context": [],
+        "generation": null,
+        "generator_called": false,
+        "index_sha256": "580d5ccc4ce6b020e9d6752634836387996961691b2ede91fa2095d61afd04d2",
+        "limits": {
+          "context_characters": 512,
+          "k": 1,
+          "scan_limit": 16
+        },
+        "mode": "indexed-scope-opt-in",
+        "preflight": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT_MS, in its own documented unit without conversion?",
+        "ranking": null,
+        "reason": "no_matching_scope",
+        "requested_scope": {
+          "key": "CURLOPT_CONNECTTIMEOUT_MS.documented_default",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "libcurl",
+          "version": "8.12.1"
+        },
+        "scope_gate": true,
+        "semantic_support": "unverified",
+        "status": "not_run"
+      },
+      "separate_unscoped_top1": "accepttimeout_ms"
+    },
+    {
+      "arms": {
+        "free_form": {
+          "grade": {
+            "citation_id_correct": false,
+            "exact_verified": false,
+            "literal_citations": [],
+            "reason": "no_matching_scope",
+            "source_url_correct": false,
+            "status": "deterministic_stop",
+            "unit": null,
+            "unit_correct": false,
+            "value": null,
+            "value_correct": false
+          },
+          "request": null,
+          "wire": null
+        },
+        "typed": {
+          "grade": {
+            "citation_id_correct": false,
+            "exact_verified": false,
+            "literal_citations": [],
+            "reason": "no_matching_scope",
+            "source_url_correct": false,
+            "status": "deterministic_stop",
+            "unit": null,
+            "unit_correct": false,
+            "value": null,
+            "value_correct": false
+          },
+          "request": null,
+          "wire": null
+        }
+      },
+      "case": "timeout_ms-removed",
+      "name_only_unit": {
+        "correct": null,
+        "prediction": "ms"
+      },
+      "plan": {
+        "catalog_sha256": "d5d314e7d688fe1908fb85dc9681fcdf877849c09a013c904871475da2f9eba8",
+        "citations": [],
+        "context": [],
+        "generation": null,
+        "generator_called": false,
+        "index_sha256": "90a7d609f991761cf02fce09fe08932e7de6c863774f4e4eed89a8cc02a0c860",
+        "limits": {
+          "context_characters": 512,
+          "k": 1,
+          "scan_limit": 16
+        },
+        "mode": "indexed-scope-opt-in",
+        "preflight": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT_MS, in its own documented unit without conversion?",
+        "ranking": null,
+        "reason": "no_matching_scope",
+        "requested_scope": {
+          "key": "CURLOPT_TIMEOUT_MS.documented_default",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "libcurl",
+          "version": "8.12.1"
+        },
+        "scope_gate": true,
+        "semantic_support": "unverified",
+        "status": "not_run"
+      },
+      "separate_unscoped_top1": "accepttimeout_ms"
+    }
+  ],
+  "server_returncode": 0,
+  "summary": {
+    "free_form": {
+      "answer": 0,
+      "answer_format_error": 5,
+      "citation_id_correct": 5,
+      "deterministic_stop": 2,
+      "exact_verified": 0,
+      "invalid_response": 0,
+      "model_abstention": 0,
+      "model_calls": 5,
+      "source_url_correct": 5,
+      "transport_error": 0,
+      "unit_correct": 0,
+      "value_correct": 5
+    },
+    "name_only_unit_correct": 5,
+    "typed": {
+      "answer": 3,
+      "answer_format_error": 0,
+      "citation_id_correct": 3,
+      "deterministic_stop": 2,
+      "exact_verified": 3,
+      "invalid_response": 2,
+      "model_abstention": 0,
+      "model_calls": 5,
+      "source_url_correct": 3,
+      "transport_error": 0,
+      "unit_correct": 3,
+      "value_correct": 3
+    }
+  }
+}

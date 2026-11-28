@@ -93,3 +93,7 @@ jobs:
           python -B -m unittest discover -s experiments/cpython-timeout-provenance-v1 -p 'test_*.py' -v
           python -B experiments/cpython-timeout-provenance-v1/audit.py --check
           python -B experiments/cpython-timeout-provenance-v1/live.py --check
+      - name: Verify libcurl typed-duration paired evidence offline
+        run: |
+          python -B -m unittest discover -s experiments/libcurl-typed-units-v1 -p 'test_*.py' -v
+          python -B experiments/libcurl-typed-units-v1/live.py --check

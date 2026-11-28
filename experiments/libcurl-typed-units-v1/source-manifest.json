@@ -1,0 +1,43 @@
+{
+  "commit": "57495c64871d18905a0941db9196ef90bafe9a29",
+  "tag": "curl-8_12_1",
+  "tag_object": "d206a6afe08f374c97c6af4155aa281c318c1d9d",
+  "license": {
+    "spdx": "curl",
+    "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/COPYING",
+    "sha256": "e18f1989333b70044b2adfb7dc2f905d0119dbdcac3bc9f4bc9d540e3a29de5b",
+    "size_bytes": 1088
+  },
+  "sources": {
+    "connecttimeout": {
+      "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61",
+      "sha256": "d60d16303375b2c7a58bd04d9d91c23b0d71c45b26229b0b4f6067f42a768384",
+      "size_bytes": 2309,
+      "raw_url": "https://raw.githubusercontent.com/curl/curl/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md"
+    },
+    "connecttimeout_ms": {
+      "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62",
+      "sha256": "6e3f504af34dff9d66a6fcdf212141b667837c2dc8d9057d1511c4b8ec2074c9",
+      "size_bytes": 2418,
+      "raw_url": "https://raw.githubusercontent.com/curl/curl/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md"
+    },
+    "timeout": {
+      "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63",
+      "sha256": "df08f4e1b543220e4a9ff14e0b2f47f4537e9bf5df50dd082178c71c055d5e22",
+      "size_bytes": 2511,
+      "raw_url": "https://raw.githubusercontent.com/curl/curl/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md"
+    },
+    "timeout_ms": {
+      "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38",
+      "sha256": "9a93e30b31a81735fa7f7d5a2d7b29349965897bda6a98d981e0f034924f5764",
+      "size_bytes": 1270,
+      "raw_url": "https://raw.githubusercontent.com/curl/curl/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md"
+    },
+    "accepttimeout_ms": {
+      "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35",
+      "sha256": "c7f9812fdac0bfa5f9f7d43ea01e829abb7a1c29a8a0dac444582c58fe07e1c7",
+      "size_bytes": 1221,
+      "raw_url": "https://raw.githubusercontent.com/curl/curl/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md"
+    }
+  }
+}

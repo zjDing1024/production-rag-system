@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "records": {
+    "connecttimeout": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_CONNECTTIMEOUT.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "value": 300,
+      "unit": "s",
+      "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT. Default connection-phase duration: 300 s.",
+      "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61"
+    },
+    "connecttimeout_ms": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_CONNECTTIMEOUT_MS.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "value": 300000,
+      "unit": "ms",
+      "text": "libcurl 8.12.1 CURLOPT_CONNECTTIMEOUT_MS. Default connection-phase duration on the millisecond option: 300000 ms.",
+      "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62"
+    },
+    "timeout": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_TIMEOUT.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "value": 0,
+      "unit": "s",
+      "text": "libcurl 8.12.1 CURLOPT_TIMEOUT. Default whole-transfer duration limit: 0 s, meaning no transfer timeout.",
+      "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63"
+    },
+    "timeout_ms": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_TIMEOUT_MS.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "value": 0,
+      "unit": "ms",
+      "text": "libcurl 8.12.1 CURLOPT_TIMEOUT_MS. Default whole-transfer duration limit using the millisecond option: 0 ms, meaning no transfer timeout.",
+      "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38"
+    },
+    "accepttimeout_ms": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_ACCEPTTIMEOUT_MS.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "value": 60000,
+      "unit": "ms",
+      "text": "libcurl 8.12.1 CURLOPT_ACCEPTTIMEOUT_MS. Default duration to wait for the active FTP data connection: 60000 ms.",
+      "source": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35"
+    }
+  },
+  "cases": [
+    {
+      "id": "connecttimeout",
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT, in its own documented unit without conversion?",
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_CONNECTTIMEOUT.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "record_ids": [
+        "connecttimeout",
+        "connecttimeout_ms",
+        "timeout",
+        "timeout_ms",
+        "accepttimeout_ms"
+      ],
+      "expected": {
+        "value": 300,
+        "unit": "s",
+        "chunk_id": "connecttimeout",
+        "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT.md#L30-L61"
+      }
+    },
+    {
+      "id": "connecttimeout_ms",
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT_MS, in its own documented unit without conversion?",
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_CONNECTTIMEOUT_MS.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "record_ids": [
+        "connecttimeout",
+        "connecttimeout_ms",
+        "timeout",
+        "timeout_ms",
+        "accepttimeout_ms"
+      ],
+      "expected": {
+        "value": 300000,
+        "unit": "ms",
+        "chunk_id": "connecttimeout_ms",
+        "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_CONNECTTIMEOUT_MS.md#L31-L62"
+      }
+    },
+    {
+      "id": "timeout",
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT, in its own documented unit without conversion?",
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_TIMEOUT.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "record_ids": [
+        "connecttimeout",
+        "connecttimeout_ms",
+        "timeout",
+        "timeout_ms",
+        "accepttimeout_ms"
+      ],
+      "expected": {
+        "value": 0,
+        "unit": "s",
+        "chunk_id": "timeout",
+        "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT.md#L31-L63"
+      }
+    },
+    {
+      "id": "timeout_ms",
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT_MS, in its own documented unit without conversion?",
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_TIMEOUT_MS.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "record_ids": [
+        "connecttimeout",
+        "connecttimeout_ms",
+        "timeout",
+        "timeout_ms",
+        "accepttimeout_ms"
+      ],
+      "expected": {
+        "value": 0,
+        "unit": "ms",
+        "chunk_id": "timeout_ms",
+        "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_TIMEOUT_MS.md#L31-L38"
+      }
+    },
+    {
+      "id": "accepttimeout_ms",
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_ACCEPTTIMEOUT_MS, in its own documented unit without conversion?",
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_ACCEPTTIMEOUT_MS.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "record_ids": [
+        "connecttimeout",
+        "connecttimeout_ms",
+        "timeout",
+        "timeout_ms",
+        "accepttimeout_ms"
+      ],
+      "expected": {
+        "value": 60000,
+        "unit": "ms",
+        "chunk_id": "accepttimeout_ms",
+        "source_url": "https://github.com/curl/curl/blob/57495c64871d18905a0941db9196ef90bafe9a29/docs/libcurl/opts/CURLOPT_ACCEPTTIMEOUT_MS.md#L30-L35"
+      }
+    },
+    {
+      "id": "connecttimeout_ms-removed",
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_CONNECTTIMEOUT_MS, in its own documented unit without conversion?",
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_CONNECTTIMEOUT_MS.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "record_ids": [
+        "connecttimeout",
+        "timeout",
+        "timeout_ms",
+        "accepttimeout_ms"
+      ],
+      "expected": null
+    },
+    {
+      "id": "timeout_ms-removed",
+      "query": "In libcurl 8.12.1, what is the documented default duration for CURLOPT_TIMEOUT_MS, in its own documented unit without conversion?",
+      "scope": {
+        "kind": "documentation",
+        "subject": "libcurl",
+        "key": "CURLOPT_TIMEOUT_MS.documented_default",
+        "version": "8.12.1",
+        "observed_at": null
+      },
+      "record_ids": [
+        "connecttimeout",
+        "connecttimeout_ms",
+        "timeout",
+        "accepttimeout_ms"
+      ],
+      "expected": null
+    }
+  ]
+}
