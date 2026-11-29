@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "records": {
+    "fallback": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "Go stdlib",
+        "key": "net.Dialer.FallbackDelay.when_zero",
+        "version": "1.24.0",
+        "observed_at": null
+      },
+      "text": "Go 1.24.0 net.Dialer accounts for a zero configured FallbackDelay by using an effective delay of 300 ms.",
+      "value": 300,
+      "unit": "ms",
+      "source": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/dial.go#L291-L297"
+    },
+    "handshake": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "Go stdlib",
+        "key": "net/http.DefaultTransport.TLSHandshakeTimeout.initializer",
+        "version": "1.24.0",
+        "observed_at": null
+      },
+      "text": "Go 1.24.0 net/http DefaultTransport initializes TLSHandshakeTimeout to 10 s; this is about its package default object.",
+      "value": 10,
+      "unit": "s",
+      "source": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/http/transport.go#L45-L56"
+    },
+    "dns": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "Go stdlib",
+        "key": "net.dnsReadConfig.timeout.initializer",
+        "version": "1.24.0",
+        "observed_at": null
+      },
+      "text": "Go 1.24.0 net dnsReadConfig initializes its resolver configuration timeout to 5 s, before processing file options.",
+      "value": 5,
+      "unit": "s",
+      "source": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/dnsconfig_unix.go#L19-L24"
+    }
+  },
+  "cases": [
+    {
+      "id": "fallback",
+      "query": "In Go 1.24.0, what effective fallback delay does net.Dialer use when FallbackDelay is zero? Use the native source unit without conversion.",
+      "scope": {
+        "kind": "documentation",
+        "subject": "Go stdlib",
+        "key": "net.Dialer.FallbackDelay.when_zero",
+        "version": "1.24.0",
+        "observed_at": null
+      },
+      "record_ids": [
+        "fallback",
+        "handshake",
+        "dns"
+      ],
+      "expected": {
+        "value": 300,
+        "unit": "ms",
+        "chunk_id": "fallback",
+        "locator": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/dial.go#L291-L297"
+      }
+    },
+    {
+      "id": "handshake",
+      "query": "In Go 1.24.0, what TLSHandshakeTimeout does the initialized net/http DefaultTransport object set? Use the native source unit without conversion.",
+      "scope": {
+        "kind": "documentation",
+        "subject": "Go stdlib",
+        "key": "net/http.DefaultTransport.TLSHandshakeTimeout.initializer",
+        "version": "1.24.0",
+        "observed_at": null
+      },
+      "record_ids": [
+        "fallback",
+        "handshake",
+        "dns"
+      ],
+      "expected": {
+        "value": 10,
+        "unit": "s",
+        "chunk_id": "handshake",
+        "locator": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/http/transport.go#L45-L56"
+      }
+    },
+    {
+      "id": "dns",
+      "query": "In Go 1.24.0, what timeout does net\u2019s dnsReadConfig initialize before any file options override it? Use the native source unit without conversion.",
+      "scope": {
+        "kind": "documentation",
+        "subject": "Go stdlib",
+        "key": "net.dnsReadConfig.timeout.initializer",
+        "version": "1.24.0",
+        "observed_at": null
+      },
+      "record_ids": [
+        "fallback",
+        "handshake",
+        "dns"
+      ],
+      "expected": {
+        "value": 5,
+        "unit": "s",
+        "chunk_id": "dns",
+        "locator": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/dnsconfig_unix.go#L19-L24"
+      }
+    },
+    {
+      "id": "fallback-removed",
+      "query": "In Go 1.24.0, what effective fallback delay does net.Dialer use when FallbackDelay is zero? Use the native source unit without conversion.",
+      "scope": {
+        "kind": "documentation",
+        "subject": "Go stdlib",
+        "key": "net.Dialer.FallbackDelay.when_zero",
+        "version": "1.24.0",
+        "observed_at": null
+      },
+      "record_ids": [
+        "handshake",
+        "dns"
+      ],
+      "expected": null
+    },
+    {
+      "id": "handshake-removed",
+      "query": "In Go 1.24.0, what TLSHandshakeTimeout does the initialized net/http DefaultTransport object set? Use the native source unit without conversion.",
+      "scope": {
+        "kind": "documentation",
+        "subject": "Go stdlib",
+        "key": "net/http.DefaultTransport.TLSHandshakeTimeout.initializer",
+        "version": "1.24.0",
+        "observed_at": null
+      },
+      "record_ids": [
+        "fallback",
+        "dns"
+      ],
+      "expected": null
+    }
+  ]
+}

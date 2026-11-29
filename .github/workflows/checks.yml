@@ -97,3 +97,7 @@ jobs:
         run: |
           python -B -m unittest discover -s experiments/libcurl-typed-units-v1 -p 'test_*.py' -v
           python -B experiments/libcurl-typed-units-v1/live.py --check
+      - name: Verify Go one-citation paired evidence offline
+        run: |
+          python -B -m unittest discover -s experiments/go-one-citation-v1 -p 'test_*.py' -v
+          python -B experiments/go-one-citation-v1/one_source.py --check

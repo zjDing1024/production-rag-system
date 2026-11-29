@@ -1,0 +1,27 @@
+{
+  "commit": "3901409b5d0fb7c85a3e6730a59943cc93b2835c",
+  "tag": "go1.24.0",
+  "license": "BSD-3-Clause",
+  "files": {
+    "LICENSE": {
+      "source_url": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/LICENSE",
+      "size_bytes": 1453,
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    "src/net/dial.go": {
+      "source_url": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/dial.go",
+      "size_bytes": 29287,
+      "sha256": "bb404782074ecdf4ff53030998787ec63f8be66fabe27852d7bab9a43ee6354b"
+    },
+    "src/net/http/transport.go": {
+      "source_url": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/http/transport.go",
+      "size_bytes": 95498,
+      "sha256": "8c4863bf8068514bec805d9208a7ccdc29da24f997abe06725be297586acc7fb"
+    },
+    "src/net/dnsconfig_unix.go": {
+      "source_url": "https://github.com/golang/go/blob/3901409b5d0fb7c85a3e6730a59943cc93b2835c/src/net/dnsconfig_unix.go",
+      "size_bytes": 4219,
+      "sha256": "a707636ba4d5c9fab72cf500a0bc9d617385fee6fa21d6a85bf5ef41fb250748"
+    }
+  }
+}

@@ -18,6 +18,9 @@ PYTHONPATH=src python -m rag_foundation query 'test client live server' -k 3
 ### 2. 审核已记录实验：不运行模型
 
 ```bash
+python -B experiments/go-one-citation-v1/one_source.py --case fallback
+python -B experiments/go-one-citation-v1/one_source.py --case fallback-removed
+python -B experiments/go-one-citation-v1/one_source.py --check
 python -B experiments/libcurl-typed-units-v1/live.py --plan
 python -B experiments/libcurl-typed-units-v1/live.py --check
 python -B experiments/cpython-timeout-provenance-v1/live.py --check
@@ -26,7 +29,7 @@ python experiments/version-binding-v1/audit_live.py --check
 ```
 
 该命令复核冻结输入、原始记录和计数，不重新生成、不自动判定语义真值。
-[最新 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
+[最新 Go 单引用合同对照](experiments/go-one-citation-v1/README.md) · [历史 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
 [上一轮真实生成报告](experiments/source-transfer-v1/REPORT.md) ·
 [分层计数与逐题结果](experiments/source-transfer-v1/summary.json) ·
 [原始模型记录](experiments/source-transfer-v1/recorded/)。
@@ -49,6 +52,13 @@ python3 experiments/source-transfer-v1/run_experiment.py \
 
 [环境、固定许可/来源、实验边界](experiments/source-transfer-v1/README.md)。
 每次使用新的输出目录。通常测试和CI仅检索/审计，不下载或执行模型。
+
+## 2026-11-30：把单引用合同落实到可运行入口
+
+新增可选的 `rag_foundation.one_source_answer`：先用已审阅范围和真实 BM25 取一条证据；生成时只接受一个已打包的引用 ID，且把来源链接从本地目录解析出来。格式合法不代表事实正确。
+
+用三条新 Go 文档问题实跑六次本地 CPU 生成；两组唯一差异是回答分支引用数组的上限（3 或 1）。两组均 **3/3**，未观察到提升，也未重现上次重复引用。两个移除证据对照在两组都于排名前停止，不调用模型。原入口和 libcurl 结果不变。
+[直接复现、源码许可与原始记录](experiments/go-one-citation-v1/README.md)。
 
 ## 2026-11-29：libcurl 数值、单位和引用分开评分
 
