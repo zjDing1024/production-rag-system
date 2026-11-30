@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst",
+      "size_bytes": 94027,
+      "sha256": "47ad881a6484d4eb0dd1cc8231f68675edbfe4d31c65596221113c3bc1060520",
+      "upstream_license": "PSF-2.0"
+    },
+    {
+      "url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Modules/_sqlite/connection.c",
+      "size_bytes": 78949,
+      "sha256": "60b952f5b6ec6890d730fb2c12119a53b9a33a0b6c94883fe56b685d42553458",
+      "upstream_license": "PSF-2.0"
+    },
+    {
+      "url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/LICENSE",
+      "size_bytes": 13809,
+      "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb",
+      "upstream_license": "PSF-2.0"
+    },
+    {
+      "url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c",
+      "size_bytes": 109773,
+      "sha256": "4df5a8173084abac72c0fc973e39809f418246877ab13b557edf8c6c1daee52b",
+      "upstream_license": "public domain"
+    },
+    {
+      "url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h",
+      "size_bytes": 23770,
+      "sha256": "77aa26c4e456096ddcd5ecb781ad68ca6c717b69729bb3c1c1d3a46bbccd6af0",
+      "upstream_license": "public domain"
+    },
+    {
+      "url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/LICENSE.md",
+      "size_bytes": 263,
+      "sha256": "9c6479123f32a1ed50d9a0af203dfe8972e65035b0cdeef436b5f8d0924517fe",
+      "upstream_license": "public domain"
+    }
+  ],
+  "synthetic_excluded": [
+    "synthetic-conflict"
+  ]
+}

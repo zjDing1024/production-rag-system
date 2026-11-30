@@ -1,0 +1,20 @@
+{
+  "matches_assumed_initial_off_and_expected_behavior": true,
+  "observations": [
+    {
+      "autocommit": true,
+      "foreign_keys_after_set": 1,
+      "foreign_keys_initial": 0,
+      "transaction_immediately_after_connect": false
+    },
+    {
+      "autocommit": false,
+      "foreign_keys_after_set": 0,
+      "foreign_keys_initial": 0,
+      "transaction_immediately_after_connect": true
+    }
+  ],
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "sqlite_source_id": "2024-08-13 09:16:08 c9c2ab54ba1f5f46360f1b4f35d849cd3f080e6fc2b6c60e91b16c63f69aalt1"
+}

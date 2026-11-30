@@ -1,0 +1,581 @@
+{
+  "admitted": 1,
+  "model_calls": 0,
+  "ranking_calls": 6,
+  "rows": [
+    {
+      "answer_can_enable_foreign_keys": false,
+      "case": "both",
+      "decision": {
+        "mode": "autocommit_false_initial_fk_off",
+        "model_calls": 0,
+        "packed": [
+          {
+            "chunk_id": "cpython-begin",
+            "citation": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+            "document_id": "cpython-begin",
+            "provenance": {
+              "local_span": {
+                "end_char": 119,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672"
+            },
+            "required": true,
+            "role": "python_mode",
+            "score": 5.374149894304367,
+            "text": "CPython 3.13.0 sqlite3.connect with autocommit=False immediately opens a transaction before the connection is returned."
+          },
+          {
+            "chunk_id": "sqlite-mask",
+            "citation": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+            "document_id": "sqlite-mask",
+            "provenance": {
+              "local_span": {
+                "end_char": 123,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162"
+            },
+            "required": true,
+            "role": "sqlite_effect",
+            "score": 4.246340143192572,
+            "text": "SQLite 3.46.1 PRAGMA foreign_keys assignment while a transaction is open leaves the foreign-key enforcement flag unchanged."
+          },
+          {
+            "chunk_id": "sqlite-defer",
+            "citation": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271",
+            "document_id": "sqlite-defer",
+            "provenance": {
+              "local_span": {
+                "end_char": 118,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271"
+            },
+            "required": false,
+            "role": "deferral_context",
+            "score": 3.177654088969188,
+            "text": "SQLite 3.46.1 defer_foreign_keys maps to the distinct constraint deferral flag, not the foreign_keys enforcement flag."
+          }
+        ],
+        "preflight": {
+          "python_mode": {
+            "distinct_value_count": 1,
+            "matched_count": 1,
+            "matched_ids": [
+              "cpython-begin"
+            ],
+            "reason": "reviewed_values_agree",
+            "reviewed_count": 1,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "consistent",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          },
+          "sqlite_effect": {
+            "distinct_value_count": 1,
+            "matched_count": 1,
+            "matched_ids": [
+              "sqlite-mask"
+            ],
+            "reason": "reviewed_values_agree",
+            "reviewed_count": 1,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "consistent",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          }
+        },
+        "premise_witnesses": {
+          "python_mode": {
+            "chunk_id": "cpython-begin",
+            "local_span": {
+              "end_char": 119,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672"
+          },
+          "sqlite_effect": {
+            "chunk_id": "sqlite-mask",
+            "local_span": {
+              "end_char": 123,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162"
+          }
+        },
+        "proof_passed": true,
+        "ranking_calls": 3,
+        "rankings": {
+          "deferral_context": {
+            "budget_omitted_ids": [],
+            "corpus_count": 3,
+            "eligible_count": 1,
+            "lexical_candidate_count": 1,
+            "ranked_hits": [
+              {
+                "chunk_id": "sqlite-defer",
+                "citation": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271",
+                "document_id": "sqlite-defer",
+                "provenance": {
+                  "local_span": {
+                    "end_char": 118,
+                    "end_line": 1,
+                    "start_char": 0,
+                    "start_line": 1
+                  },
+                  "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271",
+                  "locator_kind": "upstream_fragment",
+                  "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271"
+                },
+                "score": 3.177654088969188,
+                "text": "SQLite 3.46.1 defer_foreign_keys maps to the distinct constraint deferral flag, not the foreign_keys enforcement flag."
+              }
+            ],
+            "statistics": "full_index",
+            "top_k_omitted_ids": [],
+            "zero_overlap_count": 0
+          },
+          "python_mode": {
+            "budget_omitted_ids": [],
+            "corpus_count": 3,
+            "eligible_count": 1,
+            "lexical_candidate_count": 1,
+            "ranked_hits": [
+              {
+                "chunk_id": "cpython-begin",
+                "citation": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+                "document_id": "cpython-begin",
+                "provenance": {
+                  "local_span": {
+                    "end_char": 119,
+                    "end_line": 1,
+                    "start_char": 0,
+                    "start_line": 1
+                  },
+                  "locator": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+                  "locator_kind": "upstream_fragment",
+                  "source_url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672"
+                },
+                "score": 5.374149894304367,
+                "text": "CPython 3.13.0 sqlite3.connect with autocommit=False immediately opens a transaction before the connection is returned."
+              }
+            ],
+            "statistics": "full_index",
+            "top_k_omitted_ids": [],
+            "zero_overlap_count": 0
+          },
+          "sqlite_effect": {
+            "budget_omitted_ids": [],
+            "corpus_count": 3,
+            "eligible_count": 1,
+            "lexical_candidate_count": 1,
+            "ranked_hits": [
+              {
+                "chunk_id": "sqlite-mask",
+                "citation": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+                "document_id": "sqlite-mask",
+                "provenance": {
+                  "local_span": {
+                    "end_char": 123,
+                    "end_line": 1,
+                    "start_char": 0,
+                    "start_line": 1
+                  },
+                  "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+                  "locator_kind": "upstream_fragment",
+                  "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162"
+                },
+                "score": 4.246340143192572,
+                "text": "SQLite 3.46.1 PRAGMA foreign_keys assignment while a transaction is open leaves the foreign-key enforcement flag unchanged."
+              }
+            ],
+            "statistics": "full_index",
+            "top_k_omitted_ids": [],
+            "zero_overlap_count": 0
+          }
+        },
+        "reason": "all_reviewed_premises_supported",
+        "status": "admitted",
+        "verification": "operator_reviewed_exact_typed_premises"
+      },
+      "question": "Under pinned CPython 3.13.0 and SQLite 3.46.1, if foreign_keys is initially OFF, can executing PRAGMA foreign_keys=ON immediately after a successful connect with autocommit=False enable enforcement?"
+    },
+    {
+      "answer_can_enable_foreign_keys": null,
+      "case": "missing-cpython",
+      "decision": {
+        "mode": "autocommit_false_initial_fk_off",
+        "model_calls": 0,
+        "packed": [],
+        "preflight": {
+          "python_mode": {
+            "distinct_value_count": null,
+            "matched_count": 0,
+            "matched_ids": [],
+            "reason": "no_matching_scope",
+            "reviewed_count": 0,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "no_match",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          },
+          "sqlite_effect": {
+            "distinct_value_count": 1,
+            "matched_count": 1,
+            "matched_ids": [
+              "sqlite-mask"
+            ],
+            "reason": "reviewed_values_agree",
+            "reviewed_count": 1,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "consistent",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          }
+        },
+        "premise_witnesses": {},
+        "proof_passed": false,
+        "ranking_calls": 0,
+        "rankings": {},
+        "reason": "no_matching_scope",
+        "status": "stopped",
+        "verification": "operator_reviewed_exact_typed_premises"
+      },
+      "question": "Under pinned CPython 3.13.0 and SQLite 3.46.1, if foreign_keys is initially OFF, can executing PRAGMA foreign_keys=ON immediately after a successful connect with autocommit=False enable enforcement?"
+    },
+    {
+      "answer_can_enable_foreign_keys": null,
+      "case": "missing-sqlite",
+      "decision": {
+        "mode": "autocommit_false_initial_fk_off",
+        "model_calls": 0,
+        "packed": [],
+        "preflight": {
+          "python_mode": {
+            "distinct_value_count": 1,
+            "matched_count": 1,
+            "matched_ids": [
+              "cpython-begin"
+            ],
+            "reason": "reviewed_values_agree",
+            "reviewed_count": 1,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "consistent",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          },
+          "sqlite_effect": {
+            "distinct_value_count": null,
+            "matched_count": 0,
+            "matched_ids": [],
+            "reason": "no_matching_scope",
+            "reviewed_count": 0,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "no_match",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          }
+        },
+        "premise_witnesses": {},
+        "proof_passed": false,
+        "ranking_calls": 0,
+        "rankings": {},
+        "reason": "no_matching_scope",
+        "status": "stopped",
+        "verification": "operator_reviewed_exact_typed_premises"
+      },
+      "question": "Under pinned CPython 3.13.0 and SQLite 3.46.1, if foreign_keys is initially OFF, can executing PRAGMA foreign_keys=ON immediately after a successful connect with autocommit=False enable enforcement?"
+    },
+    {
+      "answer_can_enable_foreign_keys": null,
+      "case": "wrong-packed-premise",
+      "decision": {
+        "mode": "autocommit_false_initial_fk_off",
+        "model_calls": 0,
+        "packed": [
+          {
+            "chunk_id": "cpython-begin",
+            "citation": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+            "document_id": "cpython-begin",
+            "provenance": {
+              "local_span": {
+                "end_char": 119,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672"
+            },
+            "required": true,
+            "role": "python_mode",
+            "score": 5.374149894304367,
+            "text": "CPython 3.13.0 sqlite3.connect with autocommit=False immediately opens a transaction before the connection is returned."
+          },
+          {
+            "chunk_id": "sqlite-mask",
+            "citation": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+            "document_id": "sqlite-mask",
+            "provenance": {
+              "local_span": {
+                "end_char": 123,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162"
+            },
+            "required": true,
+            "role": "sqlite_effect",
+            "score": 4.246340143192572,
+            "text": "SQLite 3.46.1 PRAGMA foreign_keys assignment while a transaction is open leaves the foreign-key enforcement flag unchanged."
+          },
+          {
+            "chunk_id": "sqlite-defer",
+            "citation": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271",
+            "document_id": "sqlite-defer",
+            "provenance": {
+              "local_span": {
+                "end_char": 118,
+                "end_line": 1,
+                "start_char": 0,
+                "start_line": 1
+              },
+              "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271",
+              "locator_kind": "upstream_fragment",
+              "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271"
+            },
+            "required": false,
+            "role": "deferral_context",
+            "score": 3.177654088969188,
+            "text": "SQLite 3.46.1 defer_foreign_keys maps to the distinct constraint deferral flag, not the foreign_keys enforcement flag."
+          }
+        ],
+        "preflight": {
+          "python_mode": {
+            "distinct_value_count": 1,
+            "matched_count": 1,
+            "matched_ids": [
+              "cpython-begin"
+            ],
+            "reason": "reviewed_values_agree",
+            "reviewed_count": 1,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "consistent",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          },
+          "sqlite_effect": {
+            "distinct_value_count": 1,
+            "matched_count": 1,
+            "matched_ids": [
+              "sqlite-mask"
+            ],
+            "reason": "reviewed_values_agree",
+            "reviewed_count": 1,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "consistent",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          }
+        },
+        "premise_witnesses": {},
+        "proof_passed": false,
+        "ranking_calls": 3,
+        "rankings": {
+          "deferral_context": {
+            "budget_omitted_ids": [],
+            "corpus_count": 3,
+            "eligible_count": 1,
+            "lexical_candidate_count": 1,
+            "ranked_hits": [
+              {
+                "chunk_id": "sqlite-defer",
+                "citation": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271",
+                "document_id": "sqlite-defer",
+                "provenance": {
+                  "local_span": {
+                    "end_char": 118,
+                    "end_line": 1,
+                    "start_char": 0,
+                    "start_line": 1
+                  },
+                  "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271",
+                  "locator_kind": "upstream_fragment",
+                  "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.h#L267-L271"
+                },
+                "score": 3.177654088969188,
+                "text": "SQLite 3.46.1 defer_foreign_keys maps to the distinct constraint deferral flag, not the foreign_keys enforcement flag."
+              }
+            ],
+            "statistics": "full_index",
+            "top_k_omitted_ids": [],
+            "zero_overlap_count": 0
+          },
+          "python_mode": {
+            "budget_omitted_ids": [],
+            "corpus_count": 3,
+            "eligible_count": 1,
+            "lexical_candidate_count": 1,
+            "ranked_hits": [
+              {
+                "chunk_id": "cpython-begin",
+                "citation": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+                "document_id": "cpython-begin",
+                "provenance": {
+                  "local_span": {
+                    "end_char": 119,
+                    "end_line": 1,
+                    "start_char": 0,
+                    "start_line": 1
+                  },
+                  "locator": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672",
+                  "locator_kind": "upstream_fragment",
+                  "source_url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/sqlite3.rst#L2664-L2672"
+                },
+                "score": 5.374149894304367,
+                "text": "CPython 3.13.0 sqlite3.connect with autocommit=False immediately opens a transaction before the connection is returned."
+              }
+            ],
+            "statistics": "full_index",
+            "top_k_omitted_ids": [],
+            "zero_overlap_count": 0
+          },
+          "sqlite_effect": {
+            "budget_omitted_ids": [],
+            "corpus_count": 3,
+            "eligible_count": 1,
+            "lexical_candidate_count": 1,
+            "ranked_hits": [
+              {
+                "chunk_id": "sqlite-mask",
+                "citation": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+                "document_id": "sqlite-mask",
+                "provenance": {
+                  "local_span": {
+                    "end_char": 123,
+                    "end_line": 1,
+                    "start_char": 0,
+                    "start_line": 1
+                  },
+                  "locator": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162",
+                  "locator_kind": "upstream_fragment",
+                  "source_url": "https://github.com/sqlite/sqlite/blob/f3d536d37825302e31ed0eddd811c689f38f85a3/src/pragma.c#L1136-L1162"
+                },
+                "score": 4.246340143192572,
+                "text": "SQLite 3.46.1 PRAGMA foreign_keys assignment while a transaction is open leaves the foreign-key enforcement flag unchanged."
+              }
+            ],
+            "statistics": "full_index",
+            "top_k_omitted_ids": [],
+            "zero_overlap_count": 0
+          }
+        },
+        "reason": "packed_citation_does_not_support_assigned_premise",
+        "status": "stopped",
+        "verification": "operator_reviewed_exact_typed_premises"
+      },
+      "question": "Under pinned CPython 3.13.0 and SQLite 3.46.1, if foreign_keys is initially OFF, can executing PRAGMA foreign_keys=ON immediately after a successful connect with autocommit=False enable enforcement?"
+    },
+    {
+      "answer_can_enable_foreign_keys": null,
+      "case": "autocommit-true-out-of-scope",
+      "decision": {
+        "mode": "autocommit_true_initial_fk_off",
+        "model_calls": 0,
+        "packed": [],
+        "preflight": {},
+        "premise_witnesses": {},
+        "proof_passed": false,
+        "ranking_calls": 0,
+        "rankings": {},
+        "reason": "unsupported_request_mode",
+        "status": "stopped",
+        "verification": "operator_reviewed_exact_typed_premises"
+      },
+      "question": "Under pinned CPython 3.13.0 and SQLite 3.46.1, if foreign_keys is initially OFF, can executing PRAGMA foreign_keys=ON immediately after a successful connect with autocommit=True enable enforcement?"
+    },
+    {
+      "answer_can_enable_foreign_keys": null,
+      "case": "synthetic-conflict",
+      "decision": {
+        "mode": "autocommit_false_initial_fk_off",
+        "model_calls": 0,
+        "packed": [],
+        "preflight": {
+          "python_mode": {
+            "distinct_value_count": 1,
+            "matched_count": 1,
+            "matched_ids": [
+              "cpython-begin"
+            ],
+            "reason": "reviewed_values_agree",
+            "reviewed_count": 1,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "consistent",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          },
+          "sqlite_effect": {
+            "distinct_value_count": 2,
+            "matched_count": 2,
+            "matched_ids": [
+              "sqlite-mask",
+              "synthetic-conflict"
+            ],
+            "reason": "reviewed_value_conflict",
+            "reviewed_count": 2,
+            "scope_scan_complete": true,
+            "semantic_support": "unverified",
+            "status": "conflict",
+            "trust_boundary": "operator_reviewed_catalog",
+            "unassigned_ids": []
+          }
+        },
+        "premise_witnesses": {},
+        "proof_passed": false,
+        "ranking_calls": 0,
+        "rankings": {},
+        "reason": "reviewed_value_conflict",
+        "status": "stopped",
+        "verification": "operator_reviewed_exact_typed_premises"
+      },
+      "question": "Under pinned CPython 3.13.0 and SQLite 3.46.1, if foreign_keys is initially OFF, can executing PRAGMA foreign_keys=ON immediately after a successful connect with autocommit=False enable enforcement?"
+    }
+  ],
+  "stopped": 5
+}
