@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "question": "In GNU Bash 5.3 with pipefail enabled and no ! prefix, what integer exit status does the foreground pipeline grep -F red </dev/null | true return? Assume redirection and grep do not error and true exits 0.",
+  "supported_mode": "pipefail_on_no_negation",
+  "records": {
+    "m7": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "GNU grep",
+        "key": "no_match.exit_status",
+        "version": "3.12",
+        "observed_at": null
+      },
+      "unit": "exit_status",
+      "value": 1,
+      "text": "GNU grep returns status 1 if it selects no input lines and there is no error.",
+      "source": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+      "archive_provenance": {
+        "release": "GNU grep 3.12",
+        "member_lines": "1110-1115"
+      }
+    },
+    "r2": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "GNU Bash",
+        "key": "pipefail.pipeline.exit_status",
+        "version": "5.3",
+        "observed_at": null
+      },
+      "unit": "pipeline_status_rule",
+      "value": "rightmost_nonzero",
+      "text": "In Bash, with pipefail enabled, a pipeline returns the status of the rightmost command whose exit status was nonzero. If all commands succeeded, the pipeline status is zero.",
+      "source": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+      "archive_provenance": {
+        "release": "Bash 5.3",
+        "member_lines": "835-841"
+      }
+    },
+    "z4": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "GNU Bash",
+        "key": "bang.pipeline.negation",
+        "version": "5.3",
+        "observed_at": null
+      },
+      "unit": "pipeline_status_modifier",
+      "value": "negate",
+      "text": "A pipeline preceded by the Bash reserved word ! has its resulting exit status logically inverted.",
+      "source": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+      "archive_provenance": {
+        "release": "Bash 5.3",
+        "member_lines": "842-844"
+      }
+    },
+    "test-conflict": {
+      "scope": {
+        "kind": "documentation",
+        "subject": "GNU Bash",
+        "key": "pipefail.pipeline.exit_status",
+        "version": "5.3",
+        "observed_at": null
+      },
+      "unit": "pipeline_status_rule",
+      "value": "always_last",
+      "text": "SYNTHETIC TEST CONFLICT: an enabled pipefail pipeline always returns the status of the last command.",
+      "source": "synthetic://bash-pipefail-conflict"
+    }
+  },
+  "premises": [
+    {
+      "label": "grep_no_match_status",
+      "scope": {
+        "kind": "documentation",
+        "subject": "GNU grep",
+        "key": "no_match.exit_status",
+        "version": "3.12",
+        "observed_at": null
+      },
+      "query": "GNU grep selects no lines status",
+      "unit": "exit_status",
+      "value": 1
+    },
+    {
+      "label": "bash_pipefail_rule",
+      "scope": {
+        "kind": "documentation",
+        "subject": "GNU Bash",
+        "key": "pipefail.pipeline.exit_status",
+        "version": "5.3",
+        "observed_at": null
+      },
+      "query": "Bash enabled pipefail pipeline rightmost nonzero",
+      "unit": "pipeline_status_rule",
+      "value": "rightmost_nonzero"
+    }
+  ],
+  "context": {
+    "label": "negation_context",
+    "scope": {
+      "kind": "documentation",
+      "subject": "GNU Bash",
+      "key": "bang.pipeline.negation",
+      "version": "5.3",
+      "observed_at": null
+    },
+    "query": "Bash prefix pipeline ! inverted",
+    "unit": "pipeline_status_modifier",
+    "value": "negate"
+  },
+  "expected_number": 1,
+  "expected_roles": {
+    "grep_no_match_status": "m7",
+    "bash_pipefail_rule": "r2"
+  },
+  "cases": [
+    {
+      "id": "both",
+      "mode": "pipefail_on_no_negation",
+      "record_ids": [
+        "m7",
+        "r2",
+        "z4"
+      ],
+      "inspection_assignment": null,
+      "supplied_numeric_probe": null,
+      "expected_reason": "all_reviewed_premises_supported",
+      "ranking_calls": 3
+    },
+    {
+      "id": "missing-grep",
+      "mode": "pipefail_on_no_negation",
+      "record_ids": [
+        "r2",
+        "z4"
+      ],
+      "inspection_assignment": null,
+      "supplied_numeric_probe": null,
+      "expected_reason": "no_matching_scope",
+      "ranking_calls": 0
+    },
+    {
+      "id": "missing-bash",
+      "mode": "pipefail_on_no_negation",
+      "record_ids": [
+        "m7",
+        "z4"
+      ],
+      "inspection_assignment": null,
+      "supplied_numeric_probe": null,
+      "expected_reason": "no_matching_scope",
+      "ranking_calls": 0
+    },
+    {
+      "id": "swapped-members",
+      "mode": "pipefail_on_no_negation",
+      "record_ids": [
+        "m7",
+        "r2",
+        "z4"
+      ],
+      "inspection_assignment": {
+        "grep_no_match_status": "r2",
+        "bash_pipefail_rule": "m7"
+      },
+      "supplied_numeric_probe": 1,
+      "expected_reason": "packed_citation_does_not_support_assigned_premise",
+      "ranking_calls": 3
+    },
+    {
+      "id": "negation-substitute",
+      "mode": "pipefail_on_no_negation",
+      "record_ids": [
+        "m7",
+        "r2",
+        "z4"
+      ],
+      "inspection_assignment": {
+        "grep_no_match_status": "m7",
+        "bash_pipefail_rule": "z4"
+      },
+      "supplied_numeric_probe": 1,
+      "expected_reason": "packed_citation_does_not_support_assigned_premise",
+      "ranking_calls": 3
+    },
+    {
+      "id": "pipefail-off",
+      "mode": "pipefail_off_no_negation",
+      "record_ids": [
+        "m7",
+        "r2",
+        "z4"
+      ],
+      "inspection_assignment": null,
+      "supplied_numeric_probe": null,
+      "expected_reason": "unsupported_request_mode",
+      "ranking_calls": 0
+    },
+    {
+      "id": "synthetic-conflict",
+      "mode": "pipefail_on_no_negation",
+      "record_ids": [
+        "m7",
+        "r2",
+        "z4",
+        "test-conflict"
+      ],
+      "inspection_assignment": null,
+      "supplied_numeric_probe": null,
+      "expected_reason": "reviewed_value_conflict",
+      "ranking_calls": 0
+    }
+  ],
+  "opaque_options": [
+    "m7",
+    "r2",
+    "z4"
+  ]
+}

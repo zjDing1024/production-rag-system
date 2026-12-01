@@ -1,0 +1,817 @@
+[
+  {
+    "archive_provenance_by_packed_id": {
+      "m7": {
+        "member_lines": "1110-1115",
+        "release": "GNU grep 3.12"
+      },
+      "r2": {
+        "member_lines": "835-841",
+        "release": "Bash 5.3"
+      },
+      "z4": {
+        "member_lines": "842-844",
+        "release": "Bash 5.3"
+      }
+    },
+    "case": "both",
+    "decision": {
+      "mode": "pipefail_on_no_negation",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "m7",
+          "citation": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+          "document_id": "m7",
+          "provenance": {
+            "local_span": {
+              "end_char": 77,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status"
+          },
+          "required": true,
+          "role": "grep_no_match_status",
+          "score": 5.918888947362763,
+          "text": "GNU grep returns status 1 if it selects no input lines and there is no error."
+        },
+        {
+          "chunk_id": "r2",
+          "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+          "document_id": "r2",
+          "provenance": {
+            "local_span": {
+              "end_char": 173,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+          },
+          "required": true,
+          "role": "bash_pipefail_rule",
+          "score": 4.280711512247501,
+          "text": "In Bash, with pipefail enabled, a pipeline returns the status of the rightmost command whose exit status was nonzero. If all commands succeeded, the pipeline status is zero."
+        },
+        {
+          "chunk_id": "z4",
+          "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+          "document_id": "z4",
+          "provenance": {
+            "local_span": {
+              "end_char": 97,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+          },
+          "required": false,
+          "role": "negation_context",
+          "score": 2.150462128627868,
+          "text": "A pipeline preceded by the Bash reserved word ! has its resulting exit status logically inverted."
+        }
+      ],
+      "preflight": {
+        "bash_pipefail_rule": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "r2"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "grep_no_match_status": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "m7"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {
+        "bash_pipefail_rule": {
+          "chunk_id": "r2",
+          "local_span": {
+            "end_char": 173,
+            "end_line": 1,
+            "start_char": 0,
+            "start_line": 1
+          },
+          "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+          "locator_kind": "upstream_fragment",
+          "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+        },
+        "grep_no_match_status": {
+          "chunk_id": "m7",
+          "local_span": {
+            "end_char": 77,
+            "end_line": 1,
+            "start_char": 0,
+            "start_line": 1
+          },
+          "locator": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+          "locator_kind": "upstream_fragment",
+          "source_url": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status"
+        }
+      },
+      "proof_passed": true,
+      "ranking_calls": 3,
+      "rankings": {
+        "bash_pipefail_rule": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "r2",
+              "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+              "document_id": "r2",
+              "provenance": {
+                "local_span": {
+                  "end_char": 173,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+              },
+              "score": 4.280711512247501,
+              "text": "In Bash, with pipefail enabled, a pipeline returns the status of the rightmost command whose exit status was nonzero. If all commands succeeded, the pipeline status is zero."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "grep_no_match_status": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "m7",
+              "citation": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+              "document_id": "m7",
+              "provenance": {
+                "local_span": {
+                  "end_char": 77,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status"
+              },
+              "score": 5.918888947362763,
+              "text": "GNU grep returns status 1 if it selects no input lines and there is no error."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "negation_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "z4",
+              "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+              "document_id": "z4",
+              "provenance": {
+                "local_span": {
+                  "end_char": 97,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+              },
+              "score": 2.150462128627868,
+              "text": "A pipeline preceded by the Bash reserved word ! has its resulting exit status logically inverted."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "all_reviewed_premises_supported",
+      "status": "admitted",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": 1,
+    "independent_numeric_probe_matches": null
+  },
+  {
+    "archive_provenance_by_packed_id": {},
+    "case": "missing-grep",
+    "decision": {
+      "mode": "pipefail_on_no_negation",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "bash_pipefail_rule": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "r2"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "grep_no_match_status": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "no_matching_scope",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "independent_numeric_probe_matches": null
+  },
+  {
+    "archive_provenance_by_packed_id": {},
+    "case": "missing-bash",
+    "decision": {
+      "mode": "pipefail_on_no_negation",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "bash_pipefail_rule": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "grep_no_match_status": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "m7"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "no_matching_scope",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "independent_numeric_probe_matches": null
+  },
+  {
+    "archive_provenance_by_packed_id": {
+      "m7": {
+        "member_lines": "1110-1115",
+        "release": "GNU grep 3.12"
+      },
+      "r2": {
+        "member_lines": "835-841",
+        "release": "Bash 5.3"
+      },
+      "z4": {
+        "member_lines": "842-844",
+        "release": "Bash 5.3"
+      }
+    },
+    "case": "swapped-members",
+    "decision": {
+      "mode": "pipefail_on_no_negation",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "m7",
+          "citation": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+          "document_id": "m7",
+          "provenance": {
+            "local_span": {
+              "end_char": 77,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status"
+          },
+          "required": true,
+          "role": "grep_no_match_status",
+          "score": 5.918888947362763,
+          "text": "GNU grep returns status 1 if it selects no input lines and there is no error."
+        },
+        {
+          "chunk_id": "r2",
+          "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+          "document_id": "r2",
+          "provenance": {
+            "local_span": {
+              "end_char": 173,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+          },
+          "required": true,
+          "role": "bash_pipefail_rule",
+          "score": 4.280711512247501,
+          "text": "In Bash, with pipefail enabled, a pipeline returns the status of the rightmost command whose exit status was nonzero. If all commands succeeded, the pipeline status is zero."
+        },
+        {
+          "chunk_id": "z4",
+          "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+          "document_id": "z4",
+          "provenance": {
+            "local_span": {
+              "end_char": 97,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+          },
+          "required": false,
+          "role": "negation_context",
+          "score": 2.150462128627868,
+          "text": "A pipeline preceded by the Bash reserved word ! has its resulting exit status logically inverted."
+        }
+      ],
+      "preflight": {
+        "bash_pipefail_rule": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "r2"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "grep_no_match_status": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "m7"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 3,
+      "rankings": {
+        "bash_pipefail_rule": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "r2",
+              "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+              "document_id": "r2",
+              "provenance": {
+                "local_span": {
+                  "end_char": 173,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+              },
+              "score": 4.280711512247501,
+              "text": "In Bash, with pipefail enabled, a pipeline returns the status of the rightmost command whose exit status was nonzero. If all commands succeeded, the pipeline status is zero."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "grep_no_match_status": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "m7",
+              "citation": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+              "document_id": "m7",
+              "provenance": {
+                "local_span": {
+                  "end_char": 77,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status"
+              },
+              "score": 5.918888947362763,
+              "text": "GNU grep returns status 1 if it selects no input lines and there is no error."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "negation_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "z4",
+              "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+              "document_id": "z4",
+              "provenance": {
+                "local_span": {
+                  "end_char": 97,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+              },
+              "score": 2.150462128627868,
+              "text": "A pipeline preceded by the Bash reserved word ! has its resulting exit status logically inverted."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "packed_citation_does_not_support_assigned_premise",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "independent_numeric_probe_matches": true
+  },
+  {
+    "archive_provenance_by_packed_id": {
+      "m7": {
+        "member_lines": "1110-1115",
+        "release": "GNU grep 3.12"
+      },
+      "r2": {
+        "member_lines": "835-841",
+        "release": "Bash 5.3"
+      },
+      "z4": {
+        "member_lines": "842-844",
+        "release": "Bash 5.3"
+      }
+    },
+    "case": "negation-substitute",
+    "decision": {
+      "mode": "pipefail_on_no_negation",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "m7",
+          "citation": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+          "document_id": "m7",
+          "provenance": {
+            "local_span": {
+              "end_char": 77,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status"
+          },
+          "required": true,
+          "role": "grep_no_match_status",
+          "score": 5.918888947362763,
+          "text": "GNU grep returns status 1 if it selects no input lines and there is no error."
+        },
+        {
+          "chunk_id": "r2",
+          "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+          "document_id": "r2",
+          "provenance": {
+            "local_span": {
+              "end_char": 173,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+          },
+          "required": true,
+          "role": "bash_pipefail_rule",
+          "score": 4.280711512247501,
+          "text": "In Bash, with pipefail enabled, a pipeline returns the status of the rightmost command whose exit status was nonzero. If all commands succeeded, the pipeline status is zero."
+        },
+        {
+          "chunk_id": "z4",
+          "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+          "document_id": "z4",
+          "provenance": {
+            "local_span": {
+              "end_char": 97,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+          },
+          "required": false,
+          "role": "negation_context",
+          "score": 2.150462128627868,
+          "text": "A pipeline preceded by the Bash reserved word ! has its resulting exit status logically inverted."
+        }
+      ],
+      "preflight": {
+        "bash_pipefail_rule": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "r2"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "grep_no_match_status": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "m7"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 3,
+      "rankings": {
+        "bash_pipefail_rule": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "r2",
+              "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+              "document_id": "r2",
+              "provenance": {
+                "local_span": {
+                  "end_char": 173,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+              },
+              "score": 4.280711512247501,
+              "text": "In Bash, with pipefail enabled, a pipeline returns the status of the rightmost command whose exit status was nonzero. If all commands succeeded, the pipeline status is zero."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "grep_no_match_status": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "m7",
+              "citation": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+              "document_id": "m7",
+              "provenance": {
+                "local_span": {
+                  "end_char": 77,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html#Exit-Status"
+              },
+              "score": 5.918888947362763,
+              "text": "GNU grep returns status 1 if it selects no input lines and there is no error."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "negation_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "z4",
+              "citation": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+              "document_id": "z4",
+              "provenance": {
+                "local_span": {
+                  "end_char": 97,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html#Pipelines"
+              },
+              "score": 2.150462128627868,
+              "text": "A pipeline preceded by the Bash reserved word ! has its resulting exit status logically inverted."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "packed_citation_does_not_support_assigned_premise",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "independent_numeric_probe_matches": true
+  },
+  {
+    "archive_provenance_by_packed_id": {},
+    "case": "pipefail-off",
+    "decision": {
+      "mode": "pipefail_off_no_negation",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {},
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "unsupported_request_mode",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "independent_numeric_probe_matches": null
+  },
+  {
+    "archive_provenance_by_packed_id": {},
+    "case": "synthetic-conflict",
+    "decision": {
+      "mode": "pipefail_on_no_negation",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "bash_pipefail_rule": {
+          "distinct_value_count": 2,
+          "matched_count": 2,
+          "matched_ids": [
+            "r2",
+            "test-conflict"
+          ],
+          "reason": "reviewed_value_conflict",
+          "reviewed_count": 2,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "conflict",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "grep_no_match_status": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "m7"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "reviewed_value_conflict",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "independent_numeric_probe_matches": null
+  }
+]

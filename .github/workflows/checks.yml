@@ -105,3 +105,7 @@ jobs:
         run: |
           python -B -m unittest discover -s experiments/sqlite-joint-premises-v1 -p 'test_*.py' -v
           python -B experiments/sqlite-joint-premises-v1/replay.py --check
+      - name: Verify Bash and grep citation-role evidence offline
+        run: |
+          python -B -m unittest discover -s experiments/bash-pipefail-citations-v1 -p 'test_*.py' -v
+          python -B experiments/bash-pipefail-citations-v1/audit.py --check

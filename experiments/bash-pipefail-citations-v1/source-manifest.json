@@ -1,0 +1,32 @@
+{
+  "manual_license": "GFDL-1.3-or-later, no invariant sections or cover texts; release program GPL-3.0-or-later",
+  "quoted_material": "Original concise summaries only; no manual/source redistribution.",
+  "releases": {
+    "Bash 5.3": {
+      "url": "https://ftp.gnu.org/gnu/bash/bash-5.3.tar.gz",
+      "archive_sha256": "0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba",
+      "announcement": "https://lists.gnu.org/archive/html/bug-bash/2025-07/msg00005.html",
+      "member": "bash-5.3/doc/bashref.texi",
+      "member_sha256": "f3d37d57a1061e24d266051de9bd47ffa43dc86584afea11576c535ad2be32d5",
+      "spans": {
+        "aggregation": "835-841",
+        "negation": "842-844",
+        "license": "17-25"
+      },
+      "official": "https://www.gnu.org/software/bash/manual/html_node/Pipelines.html"
+    },
+    "GNU grep 3.12": {
+      "url": "https://ftp.gnu.org/gnu/grep/grep-3.12.tar.xz",
+      "archive_sha256": "2649b27c0e90e632eadcd757be06c6e9a4f48d941de51e7c0f83ff76408a07b9",
+      "announcement": "https://lists.gnu.org/archive/html/info-gnu/2025-04/msg00008.html",
+      "revision": "3f8c09ec197a2ced82855f9ecd2cbc83874379ab",
+      "member": "grep-3.12/doc/grep.texi",
+      "member_sha256": "ea3c821a2f32284faac83088e3ba1b9aa541e7f8dd70543d3b9d0d79ffa4b725",
+      "spans": {
+        "status": "1110-1115",
+        "license": "33-42"
+      },
+      "official": "https://www.gnu.org/software/grep/manual/html_node/Exit-Status.html"
+    }
+  }
+}

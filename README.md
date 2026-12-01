@@ -18,6 +18,9 @@ PYTHONPATH=src python -m rag_foundation query 'test client live server' -k 3
 ### 2. 审核已记录实验：不运行模型
 
 ```bash
+python -B experiments/bash-pipefail-citations-v1/audit.py --case both
+python -B experiments/bash-pipefail-citations-v1/audit.py --case swapped-members
+python -B experiments/bash-pipefail-citations-v1/audit.py --check
 python -B experiments/sqlite-joint-premises-v1/replay.py --case both
 python -B experiments/sqlite-joint-premises-v1/replay.py --case wrong-packed-premise
 python -B experiments/sqlite-joint-premises-v1/replay.py --check
@@ -32,7 +35,7 @@ python experiments/version-binding-v1/audit_live.py --check
 ```
 
 该命令复核冻结输入、原始记录和计数，不重新生成、不自动判定语义真值。
-[最新 CPython × SQLite 双前提验收](experiments/sqlite-joint-premises-v1/README.md) · [历史 Go 单引用合同对照](experiments/go-one-citation-v1/README.md) · [历史 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
+[最新 GNU Bash × grep 双来源验收](experiments/bash-pipefail-citations-v1/README.md) · [历史 CPython × SQLite 双前提验收](experiments/sqlite-joint-premises-v1/README.md) · [历史 Go 单引用合同对照](experiments/go-one-citation-v1/README.md) · [历史 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
 [上一轮真实生成报告](experiments/source-transfer-v1/REPORT.md) ·
 [分层计数与逐题结果](experiments/source-transfer-v1/summary.json) ·
 [原始模型记录](experiments/source-transfer-v1/recorded/)。
@@ -55,6 +58,11 @@ python3 experiments/source-transfer-v1/run_experiment.py \
 
 [环境、固定许可/来源、实验边界](experiments/source-transfer-v1/README.md)。
 每次使用新的输出目录。通常测试和CI仅检索/审计，不下载或执行模型。
+
+## 2026-12-02：退出码正确，还要把两条来源配给各自前提
+
+用 GNU Bash 5.3 和 grep 3.12 的固定手册证据做七案离线回放。两个有正确数字但引用错配的案例仍停止；另四案在排序前停止。正例的证据片段不带角色标签，独立轮换证据和枚举顺序后实跑九次免费本地 CPU 生成：同一题九次都答对退出码 1，且两条引用都指向各自前提。不是九道独立试题，不外推模型整体能力。
+[可复现入口、来源与原始返回](experiments/bash-pipefail-citations-v1/README.md)。
 
 ## 2026-12-01：两条引用都在，不代表各自支持对的前提
 
