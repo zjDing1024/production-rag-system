@@ -1,0 +1,64 @@
+{
+  "summaries": "Original paraphrases; no upstream code copied.",
+  "sources": [
+    {
+      "document": "RFC 6901",
+      "url": "https://www.rfc-editor.org/rfc/rfc6901.html",
+      "sections": [
+        "4"
+      ],
+      "notice": "https://www.rfc-editor.org/rfc/rfc6901.html#copyright",
+      "license_note": "IETF Trust notice; extracted code Simplified BSD",
+      "observed_html_size_bytes": 17156,
+      "observed_html_sha256": "38623faa2bf5c836d6e0f79c859273edbb9a82c40f872b86a85b120dcd59b462"
+    },
+    {
+      "document": "RFC 6902",
+      "url": "https://www.rfc-editor.org/rfc/rfc6902.html",
+      "sections": [
+        "4.1",
+        "4.3"
+      ],
+      "notice": "https://www.rfc-editor.org/rfc/rfc6902.html#copyright",
+      "license_note": "IETF Trust notice; extracted code Simplified BSD",
+      "observed_html_size_bytes": 35829,
+      "observed_html_sha256": "1b29294d08470db81223324debb8298d4dfa26ceb1e40a555a1c402338134db7"
+    },
+    {
+      "document": "RFC 9110",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "sections": [
+        "8.8.3.2-2.2",
+        "8.8.3.2-2.4",
+        "13.1.2-2",
+        "13.1.2-10.2",
+        "13.1.2-11"
+      ],
+      "notice": "https://www.rfc-editor.org/rfc/rfc9110.html#copyright",
+      "license_note": "IETF Trust notice; extracted code Revised BSD",
+      "observed_html_size_bytes": 1187554,
+      "observed_html_sha256": "d431760660ea44e130f6e919dab216df2d0b3a490567a98089267523368fe1e5"
+    },
+    {
+      "document": "CSS Values and Units Level 3 Candidate Recommendation Draft 22 March 2024",
+      "url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/",
+      "sections": [
+        "rem",
+        "em"
+      ],
+      "notice": "https://www.w3.org/Consortium/Legal/2015/doc-license",
+      "observed_html_size_bytes": 371644,
+      "observed_html_sha256": "dcce1f2ff24d66a05373696e07dda59727303a421ee4593eb433092029df0094"
+    },
+    {
+      "document": "CSS Box Sizing Level 3 Working Draft 4 September 2026",
+      "url": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/",
+      "sections": [
+        "valdef-box-sizing-border-box"
+      ],
+      "notice": "https://www.w3.org/Consortium/Legal/2015/doc-license",
+      "observed_html_size_bytes": 531778,
+      "observed_html_sha256": "ca0f1db3d5ad0c9799bf9dc04b9c30b4d9adf8d4d6f222787e4759ed81a6bbad"
+    }
+  ]
+}

@@ -1,0 +1,1535 @@
+[
+  {
+    "control": "eligible",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "t6",
+          "citation": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+          "document_id": "t6",
+          "provenance": {
+            "local_span": {
+              "end_char": 132,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4"
+          },
+          "required": true,
+          "role": "pointer_decoding",
+          "score": 4.866586718365612,
+          "text": "To decode an escaped JSON Pointer token, replace ~1 with slash before replacing ~0 with tilde; newly formed ~1 is not decoded again."
+        },
+        {
+          "chunk_id": "k9",
+          "citation": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+          "document_id": "k9",
+          "provenance": {
+            "local_span": {
+              "end_char": 149,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1"
+          },
+          "required": true,
+          "role": "array_add_semantics",
+          "score": 3.1674174176964125,
+          "text": "A JSON Patch add operation at an existing array index inserts an element there and moves the former elements at that index and above one place right."
+        },
+        {
+          "chunk_id": "w2",
+          "citation": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3",
+          "document_id": "w2",
+          "provenance": {
+            "local_span": {
+              "end_char": 92,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3"
+          },
+          "required": false,
+          "role": "replace_context",
+          "score": 1.2699902711908244,
+          "text": "JSON Patch replace overwrites the value at an existing target with the supplied replacement."
+        }
+      ],
+      "preflight": {
+        "array_add_semantics": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "k9"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "pointer_decoding": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "t6"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {
+        "array_add_semantics": {
+          "chunk_id": "k9",
+          "local_span": {
+            "end_char": 149,
+            "end_line": 1,
+            "start_char": 0,
+            "start_line": 1
+          },
+          "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+          "locator_kind": "upstream_fragment",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1"
+        },
+        "pointer_decoding": {
+          "chunk_id": "t6",
+          "local_span": {
+            "end_char": 132,
+            "end_line": 1,
+            "start_char": 0,
+            "start_line": 1
+          },
+          "locator": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+          "locator_kind": "upstream_fragment",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4"
+        }
+      },
+      "proof_passed": true,
+      "ranking_calls": 3,
+      "rankings": {
+        "array_add_semantics": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "k9",
+              "citation": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+              "document_id": "k9",
+              "provenance": {
+                "local_span": {
+                  "end_char": 149,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1"
+              },
+              "score": 3.1674174176964125,
+              "text": "A JSON Patch add operation at an existing array index inserts an element there and moves the former elements at that index and above one place right."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "pointer_decoding": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "t6",
+              "citation": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+              "document_id": "t6",
+              "provenance": {
+                "local_span": {
+                  "end_char": 132,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4"
+              },
+              "score": 4.866586718365612,
+              "text": "To decode an escaped JSON Pointer token, replace ~1 with slash before replacing ~0 with tilde; newly formed ~1 is not decoded again."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "replace_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "w2",
+              "citation": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3",
+              "document_id": "w2",
+              "provenance": {
+                "local_span": {
+                  "end_char": 92,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3"
+              },
+              "score": 1.2699902711908244,
+              "text": "JSON Patch replace overwrites the value at an existing target with the supplied replacement."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "all_reviewed_premises_supported",
+      "status": "admitted",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": 4,
+    "domain": "json-add",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "drop-first",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "array_add_semantics": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "k9"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "pointer_decoding": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "no_matching_scope",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "json-add",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "drop-second",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "array_add_semantics": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "pointer_decoding": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "t6"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "no_matching_scope",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "json-add",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "swap-roles",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "t6",
+          "citation": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+          "document_id": "t6",
+          "provenance": {
+            "local_span": {
+              "end_char": 132,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4"
+          },
+          "required": true,
+          "role": "pointer_decoding",
+          "score": 4.866586718365612,
+          "text": "To decode an escaped JSON Pointer token, replace ~1 with slash before replacing ~0 with tilde; newly formed ~1 is not decoded again."
+        },
+        {
+          "chunk_id": "k9",
+          "citation": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+          "document_id": "k9",
+          "provenance": {
+            "local_span": {
+              "end_char": 149,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1"
+          },
+          "required": true,
+          "role": "array_add_semantics",
+          "score": 3.1674174176964125,
+          "text": "A JSON Patch add operation at an existing array index inserts an element there and moves the former elements at that index and above one place right."
+        },
+        {
+          "chunk_id": "w2",
+          "citation": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3",
+          "document_id": "w2",
+          "provenance": {
+            "local_span": {
+              "end_char": 92,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3"
+          },
+          "required": false,
+          "role": "replace_context",
+          "score": 1.2699902711908244,
+          "text": "JSON Patch replace overwrites the value at an existing target with the supplied replacement."
+        }
+      ],
+      "preflight": {
+        "array_add_semantics": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "k9"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "pointer_decoding": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "t6"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 3,
+      "rankings": {
+        "array_add_semantics": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "k9",
+              "citation": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+              "document_id": "k9",
+              "provenance": {
+                "local_span": {
+                  "end_char": 149,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1"
+              },
+              "score": 3.1674174176964125,
+              "text": "A JSON Patch add operation at an existing array index inserts an element there and moves the former elements at that index and above one place right."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "pointer_decoding": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "t6",
+              "citation": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+              "document_id": "t6",
+              "provenance": {
+                "local_span": {
+                  "end_char": 132,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4"
+              },
+              "score": 4.866586718365612,
+              "text": "To decode an escaped JSON Pointer token, replace ~1 with slash before replacing ~0 with tilde; newly formed ~1 is not decoded again."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "replace_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "w2",
+              "citation": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3",
+              "document_id": "w2",
+              "provenance": {
+                "local_span": {
+                  "end_char": 92,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3"
+              },
+              "score": 1.2699902711908244,
+              "text": "JSON Patch replace overwrites the value at an existing target with the supplied replacement."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "packed_citation_does_not_support_assigned_premise",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "json-add",
+    "supplied_correct_number": 4
+  },
+  {
+    "control": "eligible",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "q3",
+          "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+          "document_id": "q3",
+          "provenance": {
+            "local_span": {
+              "end_char": 117,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4"
+          },
+          "required": true,
+          "role": "weak_matching",
+          "score": 1.8233223410988244,
+          "text": "Under weak entity-tag comparison, identical opaque tag text is a match whether or not either tag has the weak marker."
+        },
+        {
+          "chunk_id": "v8",
+          "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+          "document_id": "v8",
+          "provenance": {
+            "local_span": {
+              "end_char": 177,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11"
+          },
+          "required": true,
+          "role": "get_response_rule",
+          "score": 8.465939897629605,
+          "text": "If-None-Match uses weak comparison; a matching listed tag makes the condition false. For an otherwise successful GET, the false condition requires Not Modified, HTTP status 304."
+        },
+        {
+          "chunk_id": "x1",
+          "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2",
+          "document_id": "x1",
+          "provenance": {
+            "local_span": {
+              "end_char": 88,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2"
+          },
+          "required": false,
+          "role": "strong_context",
+          "score": 2.6305536448200835,
+          "text": "Strong entity-tag comparison requires the same opaque text with neither tag marked weak."
+        }
+      ],
+      "preflight": {
+        "get_response_rule": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "v8"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "weak_matching": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "q3"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {
+        "get_response_rule": {
+          "chunk_id": "v8",
+          "local_span": {
+            "end_char": 177,
+            "end_line": 1,
+            "start_char": 0,
+            "start_line": 1
+          },
+          "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+          "locator_kind": "upstream_fragment",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11"
+        },
+        "weak_matching": {
+          "chunk_id": "q3",
+          "local_span": {
+            "end_char": 117,
+            "end_line": 1,
+            "start_char": 0,
+            "start_line": 1
+          },
+          "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+          "locator_kind": "upstream_fragment",
+          "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4"
+        }
+      },
+      "proof_passed": true,
+      "ranking_calls": 3,
+      "rankings": {
+        "get_response_rule": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "v8",
+              "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+              "document_id": "v8",
+              "provenance": {
+                "local_span": {
+                  "end_char": 177,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11"
+              },
+              "score": 8.465939897629605,
+              "text": "If-None-Match uses weak comparison; a matching listed tag makes the condition false. For an otherwise successful GET, the false condition requires Not Modified, HTTP status 304."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "strong_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "x1",
+              "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2",
+              "document_id": "x1",
+              "provenance": {
+                "local_span": {
+                  "end_char": 88,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2"
+              },
+              "score": 2.6305536448200835,
+              "text": "Strong entity-tag comparison requires the same opaque text with neither tag marked weak."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "weak_matching": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "q3",
+              "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+              "document_id": "q3",
+              "provenance": {
+                "local_span": {
+                  "end_char": 117,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4"
+              },
+              "score": 1.8233223410988244,
+              "text": "Under weak entity-tag comparison, identical opaque tag text is a match whether or not either tag has the weak marker."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "all_reviewed_premises_supported",
+      "status": "admitted",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": 304,
+    "domain": "http-weak-get",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "drop-first",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "get_response_rule": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "v8"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "weak_matching": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "no_matching_scope",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "http-weak-get",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "drop-second",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "get_response_rule": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "weak_matching": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "q3"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "no_matching_scope",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "http-weak-get",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "swap-roles",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "q3",
+          "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+          "document_id": "q3",
+          "provenance": {
+            "local_span": {
+              "end_char": 117,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4"
+          },
+          "required": true,
+          "role": "weak_matching",
+          "score": 1.8233223410988244,
+          "text": "Under weak entity-tag comparison, identical opaque tag text is a match whether or not either tag has the weak marker."
+        },
+        {
+          "chunk_id": "v8",
+          "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+          "document_id": "v8",
+          "provenance": {
+            "local_span": {
+              "end_char": 177,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11"
+          },
+          "required": true,
+          "role": "get_response_rule",
+          "score": 8.465939897629605,
+          "text": "If-None-Match uses weak comparison; a matching listed tag makes the condition false. For an otherwise successful GET, the false condition requires Not Modified, HTTP status 304."
+        },
+        {
+          "chunk_id": "x1",
+          "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2",
+          "document_id": "x1",
+          "provenance": {
+            "local_span": {
+              "end_char": 88,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2"
+          },
+          "required": false,
+          "role": "strong_context",
+          "score": 2.6305536448200835,
+          "text": "Strong entity-tag comparison requires the same opaque text with neither tag marked weak."
+        }
+      ],
+      "preflight": {
+        "get_response_rule": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "v8"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "weak_matching": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "q3"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 3,
+      "rankings": {
+        "get_response_rule": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "v8",
+              "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+              "document_id": "v8",
+              "provenance": {
+                "local_span": {
+                  "end_char": 177,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11"
+              },
+              "score": 8.465939897629605,
+              "text": "If-None-Match uses weak comparison; a matching listed tag makes the condition false. For an otherwise successful GET, the false condition requires Not Modified, HTTP status 304."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "strong_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "x1",
+              "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2",
+              "document_id": "x1",
+              "provenance": {
+                "local_span": {
+                  "end_char": 88,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2"
+              },
+              "score": 2.6305536448200835,
+              "text": "Strong entity-tag comparison requires the same opaque text with neither tag marked weak."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "weak_matching": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "q3",
+              "citation": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+              "document_id": "q3",
+              "provenance": {
+                "local_span": {
+                  "end_char": 117,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4"
+              },
+              "score": 1.8233223410988244,
+              "text": "Under weak entity-tag comparison, identical opaque tag text is a match whether or not either tag has the weak marker."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "packed_citation_does_not_support_assigned_premise",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "http-weak-get",
+    "supplied_correct_number": 304
+  },
+  {
+    "control": "eligible",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "b5",
+          "citation": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+          "document_id": "b5",
+          "provenance": {
+            "local_span": {
+              "end_char": 122,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem"
+          },
+          "required": true,
+          "role": "root_relative_unit",
+          "score": 2.8608437699946685,
+          "text": "For length properties such as width and padding, rem is the em measure evaluated at the root element's computed font size."
+        },
+        {
+          "chunk_id": "h4",
+          "citation": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+          "document_id": "h4",
+          "provenance": {
+            "local_span": {
+              "end_char": 147,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box"
+          },
+          "required": true,
+          "role": "border_box_content",
+          "score": 3.949844307285107,
+          "text": "For border-box sizing with an explicit width, the content width is the used border-box width minus horizontal padding and borders, floored at zero."
+        },
+        {
+          "chunk_id": "n7",
+          "citation": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em",
+          "document_id": "n7",
+          "provenance": {
+            "local_span": {
+              "end_char": 100,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em"
+          },
+          "required": false,
+          "role": "em_context",
+          "score": 3.2493545916029696,
+          "text": "For width and padding, em uses the current element's computed font size rather than the root's size."
+        }
+      ],
+      "preflight": {
+        "border_box_content": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "h4"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "root_relative_unit": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "b5"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {
+        "border_box_content": {
+          "chunk_id": "h4",
+          "local_span": {
+            "end_char": 147,
+            "end_line": 1,
+            "start_char": 0,
+            "start_line": 1
+          },
+          "locator": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+          "locator_kind": "upstream_fragment",
+          "source_url": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box"
+        },
+        "root_relative_unit": {
+          "chunk_id": "b5",
+          "local_span": {
+            "end_char": 122,
+            "end_line": 1,
+            "start_char": 0,
+            "start_line": 1
+          },
+          "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+          "locator_kind": "upstream_fragment",
+          "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem"
+        }
+      },
+      "proof_passed": true,
+      "ranking_calls": 3,
+      "rankings": {
+        "border_box_content": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "h4",
+              "citation": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+              "document_id": "h4",
+              "provenance": {
+                "local_span": {
+                  "end_char": 147,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box"
+              },
+              "score": 3.949844307285107,
+              "text": "For border-box sizing with an explicit width, the content width is the used border-box width minus horizontal padding and borders, floored at zero."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "em_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "n7",
+              "citation": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em",
+              "document_id": "n7",
+              "provenance": {
+                "local_span": {
+                  "end_char": 100,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em"
+              },
+              "score": 3.2493545916029696,
+              "text": "For width and padding, em uses the current element's computed font size rather than the root's size."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "root_relative_unit": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "b5",
+              "citation": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+              "document_id": "b5",
+              "provenance": {
+                "local_span": {
+                  "end_char": 122,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem"
+              },
+              "score": 2.8608437699946685,
+              "text": "For length properties such as width and padding, rem is the em measure evaluated at the root element's computed font size."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "all_reviewed_premises_supported",
+      "status": "admitted",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": 144,
+    "domain": "css-content-width",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "drop-first",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "border_box_content": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "h4"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "root_relative_unit": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "no_matching_scope",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "css-content-width",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "drop-second",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [],
+      "preflight": {
+        "border_box_content": {
+          "distinct_value_count": null,
+          "matched_count": 0,
+          "matched_ids": [],
+          "reason": "no_matching_scope",
+          "reviewed_count": 0,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "no_match",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "root_relative_unit": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "b5"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 0,
+      "rankings": {},
+      "reason": "no_matching_scope",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "css-content-width",
+    "supplied_correct_number": null
+  },
+  {
+    "control": "swap-roles",
+    "decision": {
+      "mode": "registered_two_premise_question",
+      "model_calls": 0,
+      "packed": [
+        {
+          "chunk_id": "b5",
+          "citation": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+          "document_id": "b5",
+          "provenance": {
+            "local_span": {
+              "end_char": 122,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem"
+          },
+          "required": true,
+          "role": "root_relative_unit",
+          "score": 2.8608437699946685,
+          "text": "For length properties such as width and padding, rem is the em measure evaluated at the root element's computed font size."
+        },
+        {
+          "chunk_id": "h4",
+          "citation": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+          "document_id": "h4",
+          "provenance": {
+            "local_span": {
+              "end_char": 147,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box"
+          },
+          "required": true,
+          "role": "border_box_content",
+          "score": 3.949844307285107,
+          "text": "For border-box sizing with an explicit width, the content width is the used border-box width minus horizontal padding and borders, floored at zero."
+        },
+        {
+          "chunk_id": "n7",
+          "citation": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em",
+          "document_id": "n7",
+          "provenance": {
+            "local_span": {
+              "end_char": 100,
+              "end_line": 1,
+              "start_char": 0,
+              "start_line": 1
+            },
+            "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em",
+            "locator_kind": "upstream_fragment",
+            "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em"
+          },
+          "required": false,
+          "role": "em_context",
+          "score": 3.2493545916029696,
+          "text": "For width and padding, em uses the current element's computed font size rather than the root's size."
+        }
+      ],
+      "preflight": {
+        "border_box_content": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "h4"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        },
+        "root_relative_unit": {
+          "distinct_value_count": 1,
+          "matched_count": 1,
+          "matched_ids": [
+            "b5"
+          ],
+          "reason": "reviewed_values_agree",
+          "reviewed_count": 1,
+          "scope_scan_complete": true,
+          "semantic_support": "unverified",
+          "status": "consistent",
+          "trust_boundary": "operator_reviewed_catalog",
+          "unassigned_ids": []
+        }
+      },
+      "premise_witnesses": {},
+      "proof_passed": false,
+      "ranking_calls": 3,
+      "rankings": {
+        "border_box_content": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "h4",
+              "citation": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+              "document_id": "h4",
+              "provenance": {
+                "local_span": {
+                  "end_char": 147,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box"
+              },
+              "score": 3.949844307285107,
+              "text": "For border-box sizing with an explicit width, the content width is the used border-box width minus horizontal padding and borders, floored at zero."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "em_context": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "n7",
+              "citation": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em",
+              "document_id": "n7",
+              "provenance": {
+                "local_span": {
+                  "end_char": 100,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em"
+              },
+              "score": 3.2493545916029696,
+              "text": "For width and padding, em uses the current element's computed font size rather than the root's size."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        },
+        "root_relative_unit": {
+          "budget_omitted_ids": [],
+          "corpus_count": 3,
+          "eligible_count": 1,
+          "lexical_candidate_count": 1,
+          "ranked_hits": [
+            {
+              "chunk_id": "b5",
+              "citation": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+              "document_id": "b5",
+              "provenance": {
+                "local_span": {
+                  "end_char": 122,
+                  "end_line": 1,
+                  "start_char": 0,
+                  "start_line": 1
+                },
+                "locator": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem",
+                "locator_kind": "upstream_fragment",
+                "source_url": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem"
+              },
+              "score": 2.8608437699946685,
+              "text": "For length properties such as width and padding, rem is the em measure evaluated at the root element's computed font size."
+            }
+          ],
+          "statistics": "full_index",
+          "top_k_omitted_ids": [],
+          "zero_overlap_count": 0
+        }
+      },
+      "reason": "packed_citation_does_not_support_assigned_premise",
+      "status": "stopped",
+      "verification": "operator_reviewed_exact_typed_premises"
+    },
+    "deterministic_answer": null,
+    "domain": "css-content-width",
+    "supplied_correct_number": 144
+  }
+]

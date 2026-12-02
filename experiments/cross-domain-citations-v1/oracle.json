@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "domains": [
+    {
+      "id": "json-add",
+      "question": "Start with {\"a~1b\":[4,8],\"a/b\":[3,9]}. Apply JSON Patch add of 17 at /a~01b/0. After the operation, what integer is at zero-based index 1 of the member with literal key a~1b? Use unit item_value.",
+      "contract": {
+        "unit": "item_value",
+        "lower": -1000000,
+        "upper": 1000000
+      },
+      "expected": 4,
+      "reviewed": {
+        "pointer_decoding": "t6",
+        "array_add_semantics": "k9"
+      },
+      "premises": [
+        {
+          "label": "pointer_decoding",
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF JSON Pointer",
+            "version": "RFC6901",
+            "key": "token_escape_order",
+            "observed_at": null
+          },
+          "query": "JSON Pointer decode slash tilde token",
+          "unit": "reviewed_rule",
+          "value": "slash_before_tilde"
+        },
+        {
+          "label": "array_add_semantics",
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF JSON Patch",
+            "version": "RFC6902",
+            "key": "add.array",
+            "observed_at": null
+          },
+          "query": "JSON Patch add insert array right",
+          "unit": "reviewed_rule",
+          "value": "insert_and_shift"
+        }
+      ],
+      "context": {
+        "label": "replace_context",
+        "scope": {
+          "kind": "documentation",
+          "subject": "IETF JSON Patch",
+          "version": "RFC6902",
+          "key": "replace.target",
+          "observed_at": null
+        },
+        "query": "JSON Patch replace overwrite",
+        "unit": "reviewed_rule",
+        "value": "overwrite"
+      },
+      "records": {
+        "t6": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF JSON Pointer",
+            "version": "RFC6901",
+            "key": "token_escape_order",
+            "observed_at": null
+          },
+          "text": "To decode an escaped JSON Pointer token, replace ~1 with slash before replacing ~0 with tilde; newly formed ~1 is not decoded again.",
+          "unit": "reviewed_rule",
+          "value": "slash_before_tilde",
+          "source": "https://www.rfc-editor.org/rfc/rfc6901.html#section-4"
+        },
+        "k9": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF JSON Patch",
+            "version": "RFC6902",
+            "key": "add.array",
+            "observed_at": null
+          },
+          "text": "A JSON Patch add operation at an existing array index inserts an element there and moves the former elements at that index and above one place right.",
+          "unit": "reviewed_rule",
+          "value": "insert_and_shift",
+          "source": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.1"
+        },
+        "w2": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF JSON Patch",
+            "version": "RFC6902",
+            "key": "replace.target",
+            "observed_at": null
+          },
+          "text": "JSON Patch replace overwrites the value at an existing target with the supplied replacement.",
+          "unit": "reviewed_rule",
+          "value": "overwrite",
+          "source": "https://www.rfc-editor.org/rfc/rfc6902.html#section-4.3"
+        }
+      },
+      "display_order": [
+        "w2",
+        "k9",
+        "t6"
+      ],
+      "enum_order": [
+        "t6",
+        "w2",
+        "k9"
+      ],
+      "controls": [
+        {
+          "id": "eligible",
+          "record_ids": [
+            "t6",
+            "k9",
+            "w2"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "all_reviewed_premises_supported"
+        },
+        {
+          "id": "drop-first",
+          "record_ids": [
+            "k9",
+            "w2"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "no_matching_scope"
+        },
+        {
+          "id": "drop-second",
+          "record_ids": [
+            "t6",
+            "w2"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "no_matching_scope"
+        },
+        {
+          "id": "swap-roles",
+          "record_ids": [
+            "t6",
+            "k9",
+            "w2"
+          ],
+          "assignment": {
+            "pointer_decoding": "k9",
+            "array_add_semantics": "t6"
+          },
+          "supplied_correct_number": 4,
+          "expected_reason": "packed_citation_does_not_support_assigned_premise"
+        }
+      ]
+    },
+    {
+      "id": "http-weak-get",
+      "question": "For an otherwise successful GET with no other conditional headers, the If-None-Match value is \"v7\" and the selected representation has ETag W/\"v7\". The origin evaluates the conditional request. What integer HTTP response status should it return? Use unit status_code.",
+      "contract": {
+        "unit": "status_code",
+        "lower": 100,
+        "upper": 599
+      },
+      "expected": 304,
+      "reviewed": {
+        "weak_matching": "q3",
+        "get_response_rule": "v8"
+      },
+      "premises": [
+        {
+          "label": "weak_matching",
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF HTTP Semantics",
+            "version": "RFC9110",
+            "key": "etag.weak_comparison",
+            "observed_at": null
+          },
+          "query": "HTTP weak opaque entity-tag match",
+          "unit": "reviewed_rule",
+          "value": "same_opaque_tag"
+        },
+        {
+          "label": "get_response_rule",
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF HTTP Semantics",
+            "version": "RFC9110",
+            "key": "if_none_match.get_false",
+            "observed_at": null
+          },
+          "query": "HTTP If-None-Match condition false GET 304 Not Modified",
+          "unit": "reviewed_rule",
+          "value": "get_not_modified"
+        }
+      ],
+      "context": {
+        "label": "strong_context",
+        "scope": {
+          "kind": "documentation",
+          "subject": "IETF HTTP Semantics",
+          "version": "RFC9110",
+          "key": "etag.strong_comparison",
+          "observed_at": null
+        },
+        "query": "HTTP strong opaque entity-tag weak marker",
+        "unit": "reviewed_rule",
+        "value": "both_nonweak"
+      },
+      "records": {
+        "q3": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF HTTP Semantics",
+            "version": "RFC9110",
+            "key": "etag.weak_comparison",
+            "observed_at": null
+          },
+          "text": "Under weak entity-tag comparison, identical opaque tag text is a match whether or not either tag has the weak marker.",
+          "unit": "reviewed_rule",
+          "value": "same_opaque_tag",
+          "source": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.4"
+        },
+        "v8": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF HTTP Semantics",
+            "version": "RFC9110",
+            "key": "if_none_match.get_false",
+            "observed_at": null
+          },
+          "text": "If-None-Match uses weak comparison; a matching listed tag makes the condition false. For an otherwise successful GET, the false condition requires Not Modified, HTTP status 304.",
+          "unit": "reviewed_rule",
+          "value": "get_not_modified",
+          "source": "https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.2-11"
+        },
+        "x1": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "IETF HTTP Semantics",
+            "version": "RFC9110",
+            "key": "etag.strong_comparison",
+            "observed_at": null
+          },
+          "text": "Strong entity-tag comparison requires the same opaque text with neither tag marked weak.",
+          "unit": "reviewed_rule",
+          "value": "both_nonweak",
+          "source": "https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2-2.2"
+        }
+      },
+      "display_order": [
+        "v8",
+        "x1",
+        "q3"
+      ],
+      "enum_order": [
+        "x1",
+        "q3",
+        "v8"
+      ],
+      "controls": [
+        {
+          "id": "eligible",
+          "record_ids": [
+            "q3",
+            "v8",
+            "x1"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "all_reviewed_premises_supported"
+        },
+        {
+          "id": "drop-first",
+          "record_ids": [
+            "v8",
+            "x1"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "no_matching_scope"
+        },
+        {
+          "id": "drop-second",
+          "record_ids": [
+            "q3",
+            "x1"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "no_matching_scope"
+        },
+        {
+          "id": "swap-roles",
+          "record_ids": [
+            "q3",
+            "v8",
+            "x1"
+          ],
+          "assignment": {
+            "weak_matching": "v8",
+            "get_response_rule": "q3"
+          },
+          "supplied_correct_number": 304,
+          "expected_reason": "packed_citation_does_not_support_assigned_premise"
+        }
+      ]
+    },
+    {
+      "id": "css-content-width",
+      "question": "The root computed font size is 18px and the element's own computed font size is 12px. An ordinary element has width 10rem, box-sizing border-box, 1rem padding on each horizontal side, no border or other size constraints. What is the integer content-box width in px?",
+      "contract": {
+        "unit": "px",
+        "lower": 0,
+        "upper": 10000
+      },
+      "expected": 144,
+      "reviewed": {
+        "root_relative_unit": "b5",
+        "border_box_content": "h4"
+      },
+      "premises": [
+        {
+          "label": "root_relative_unit",
+          "scope": {
+            "kind": "documentation",
+            "subject": "W3C CSS Values Level 3",
+            "version": "20240322-CRD",
+            "key": "rem.root_size",
+            "observed_at": null
+          },
+          "query": "CSS rem root computed font size",
+          "unit": "reviewed_rule",
+          "value": "root_font_size"
+        },
+        {
+          "label": "border_box_content",
+          "scope": {
+            "kind": "documentation",
+            "subject": "W3C CSS Sizing Level 3",
+            "version": "20260904-WD",
+            "key": "box_sizing.border_box",
+            "observed_at": null
+          },
+          "query": "CSS border-box content width padding border subtract",
+          "unit": "reviewed_rule",
+          "value": "subtract_padding_border"
+        }
+      ],
+      "context": {
+        "label": "em_context",
+        "scope": {
+          "kind": "documentation",
+          "subject": "W3C CSS Values Level 3",
+          "version": "20240322-CRD",
+          "key": "em.element_size",
+          "observed_at": null
+        },
+        "query": "CSS em current element font size",
+        "unit": "reviewed_rule",
+        "value": "own_font_size"
+      },
+      "records": {
+        "b5": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "W3C CSS Values Level 3",
+            "version": "20240322-CRD",
+            "key": "rem.root_size",
+            "observed_at": null
+          },
+          "text": "For length properties such as width and padding, rem is the em measure evaluated at the root element's computed font size.",
+          "unit": "reviewed_rule",
+          "value": "root_font_size",
+          "source": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#rem"
+        },
+        "h4": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "W3C CSS Sizing Level 3",
+            "version": "20260904-WD",
+            "key": "box_sizing.border_box",
+            "observed_at": null
+          },
+          "text": "For border-box sizing with an explicit width, the content width is the used border-box width minus horizontal padding and borders, floored at zero.",
+          "unit": "reviewed_rule",
+          "value": "subtract_padding_border",
+          "source": "https://www.w3.org/TR/2026/WD-css-sizing-3-20260904/#valdef-box-sizing-border-box"
+        },
+        "n7": {
+          "scope": {
+            "kind": "documentation",
+            "subject": "W3C CSS Values Level 3",
+            "version": "20240322-CRD",
+            "key": "em.element_size",
+            "observed_at": null
+          },
+          "text": "For width and padding, em uses the current element's computed font size rather than the root's size.",
+          "unit": "reviewed_rule",
+          "value": "own_font_size",
+          "source": "https://www.w3.org/TR/2024/CRD-css-values-3-20240322/#em"
+        }
+      },
+      "display_order": [
+        "b5",
+        "n7",
+        "h4"
+      ],
+      "enum_order": [
+        "h4",
+        "b5",
+        "n7"
+      ],
+      "controls": [
+        {
+          "id": "eligible",
+          "record_ids": [
+            "b5",
+            "h4",
+            "n7"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "all_reviewed_premises_supported"
+        },
+        {
+          "id": "drop-first",
+          "record_ids": [
+            "h4",
+            "n7"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "no_matching_scope"
+        },
+        {
+          "id": "drop-second",
+          "record_ids": [
+            "b5",
+            "n7"
+          ],
+          "assignment": null,
+          "supplied_correct_number": null,
+          "expected_reason": "no_matching_scope"
+        },
+        {
+          "id": "swap-roles",
+          "record_ids": [
+            "b5",
+            "h4",
+            "n7"
+          ],
+          "assignment": {
+            "root_relative_unit": "h4",
+            "border_box_content": "b5"
+          },
+          "supplied_correct_number": 144,
+          "expected_reason": "packed_citation_does_not_support_assigned_premise"
+        }
+      ]
+    }
+  ]
+}

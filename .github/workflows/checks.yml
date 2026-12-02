@@ -109,3 +109,7 @@ jobs:
         run: |
           python -B -m unittest discover -s experiments/bash-pipefail-citations-v1 -p 'test_*.py' -v
           python -B experiments/bash-pipefail-citations-v1/audit.py --check
+      - name: Verify three-domain citation evidence and replay offline
+        run: |
+          python -B -m unittest discover -s experiments/cross-domain-citations-v1 -p 'test_*.py' -v
+          python -B experiments/cross-domain-citations-v1/audit.py --check
