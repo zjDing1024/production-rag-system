@@ -1,0 +1,143 @@
+{
+  "fixture_chunks": 8,
+  "flask_chunks": 471,
+  "index_sha256": "b1b1af11ed7d609334378676ceda462670a86b8f6ef256b30749971c0e322aae",
+  "rows": [
+    {
+      "case": "python-accumulate-isqrt",
+      "comparison_ready": true,
+      "index_chunks": 479,
+      "lexical_hits": 465,
+      "natural": [
+        {
+          "id": "k3",
+          "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/math.rst#L206-L210",
+          "text": "For a nonnegative integer, math.isqrt chooses the greatest integer whose square is at most the input. It is the integer square root rounded downward."
+        },
+        {
+          "id": "c2",
+          "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/itertools.rst#L101-L107",
+          "text": "itertools.accumulate with no initial value builds running totals using the supplied input values; its examples illustrate accumulating starting with the first input."
+        },
+        {
+          "id": "g7",
+          "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/itertools.rst#L101-L111",
+          "text": "itertools.accumulate normally emits one successive accumulated value for each input item. With an explicit initial value, it emits that value first, then the successive results using it as the starting total."
+        }
+      ],
+      "natural_chars": 522,
+      "natural_ranked_top3": [
+        "k3",
+        "c2",
+        "g7"
+      ],
+      "natural_scores": {
+        "c2": 22.126483958819072,
+        "g7": 19.097347319924406,
+        "k3": 23.389039748683068
+      },
+      "oracle": [
+        {
+          "id": "k3",
+          "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/math.rst#L206-L210",
+          "text": "For a nonnegative integer, math.isqrt chooses the greatest integer whose square is at most the input. It is the integer square root rounded downward."
+        },
+        {
+          "id": "c2",
+          "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/itertools.rst#L101-L107",
+          "text": "itertools.accumulate with no initial value builds running totals using the supplied input values; its examples illustrate accumulating starting with the first input."
+        },
+        {
+          "id": "g7",
+          "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/itertools.rst#L101-L111",
+          "text": "itertools.accumulate normally emits one successive accumulated value for each input item. With an explicit initial value, it emits that value first, then the successive results using it as the starting total."
+        }
+      ],
+      "oracle_chars": 522,
+      "reason": "matched_slot_budget",
+      "replaced_slots": [],
+      "required": {
+        "g7": {
+          "in_index": true,
+          "in_top3": true,
+          "naturally_packed": true,
+          "rank": 3
+        },
+        "k3": {
+          "in_index": true,
+          "in_top3": true,
+          "naturally_packed": true,
+          "rank": 1
+        }
+      }
+    },
+    {
+      "case": "sqlite-left-count",
+      "comparison_ready": true,
+      "index_chunks": 479,
+      "lexical_hits": 476,
+      "natural": [
+        {
+          "id": "m9",
+          "source": "https://sqlite.org/lang_aggfunc.html#count",
+          "text": "In SQLite aggregate evaluation, count(*) includes every row; count(X) includes rows for which X is not NULL. A zero is a concrete non-NULL value."
+        },
+        {
+          "id": "w5",
+          "source": "https://sqlite.org/lang_select.html#fromclause",
+          "text": "A LEFT JOIN adds a row for each left-hand input without a match; result columns from the right side are NULL for that unmatched row."
+        },
+        {
+          "id": "d4",
+          "source": "https://sqlite.org/lang_select.html#fromclause",
+          "text": "An SQLite INNER JOIN with an ON condition keeps pairs of input rows for which the ON expression is true. It does not return unmatched input rows."
+        }
+      ],
+      "natural_chars": 422,
+      "natural_ranked_top3": [
+        "m9",
+        "w5",
+        "d4"
+      ],
+      "natural_scores": {
+        "d4": 19.84835697202333,
+        "m9": 26.469871910952243,
+        "w5": 23.175767268236445
+      },
+      "oracle": [
+        {
+          "id": "m9",
+          "source": "https://sqlite.org/lang_aggfunc.html#count",
+          "text": "In SQLite aggregate evaluation, count(*) includes every row; count(X) includes rows for which X is not NULL. A zero is a concrete non-NULL value."
+        },
+        {
+          "id": "w5",
+          "source": "https://sqlite.org/lang_select.html#fromclause",
+          "text": "A LEFT JOIN adds a row for each left-hand input without a match; result columns from the right side are NULL for that unmatched row."
+        },
+        {
+          "id": "d4",
+          "source": "https://sqlite.org/lang_select.html#fromclause",
+          "text": "An SQLite INNER JOIN with an ON condition keeps pairs of input rows for which the ON expression is true. It does not return unmatched input rows."
+        }
+      ],
+      "oracle_chars": 422,
+      "reason": "matched_slot_budget",
+      "replaced_slots": [],
+      "required": {
+        "m9": {
+          "in_index": true,
+          "in_top3": true,
+          "naturally_packed": true,
+          "rank": 1
+        },
+        "w5": {
+          "in_index": true,
+          "in_top3": true,
+          "naturally_packed": true,
+          "rank": 2
+        }
+      }
+    }
+  ]
+}

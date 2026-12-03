@@ -18,6 +18,8 @@ PYTHONPATH=src python -m rag_foundation query 'test client live server' -k 3
 ### 2. 审核已记录实验：不运行模型
 
 ```bash
+python -B experiments/shared-index-paired-v1/audit.py --case python-accumulate-isqrt
+python -B experiments/shared-index-paired-v1/audit.py --check
 python -B experiments/cross-domain-citations-v1/audit.py --case http-weak-get
 python -B experiments/cross-domain-citations-v1/audit.py --check
 python -B experiments/bash-pipefail-citations-v1/audit.py --case both
@@ -37,7 +39,7 @@ python experiments/version-binding-v1/audit_live.py --check
 ```
 
 该命令复核冻结输入、原始记录和计数，不重新生成、不自动判定语义真值。
-[最新 JSON / HTTP / CSS 跨领域验收](experiments/cross-domain-citations-v1/README.md) · [历史 GNU Bash × grep 双来源验收](experiments/bash-pipefail-citations-v1/README.md) · [历史 CPython × SQLite 双前提验收](experiments/sqlite-joint-premises-v1/README.md) · [历史 Go 单引用合同对照](experiments/go-one-citation-v1/README.md) · [历史 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
+[最新共享索引证据诊断](experiments/shared-index-paired-v1/README.md) · [历史 JSON / HTTP / CSS 跨领域验收](experiments/cross-domain-citations-v1/README.md) · [历史 GNU Bash × grep 双来源验收](experiments/bash-pipefail-citations-v1/README.md) · [历史 CPython × SQLite 双前提验收](experiments/sqlite-joint-premises-v1/README.md) · [历史 Go 单引用合同对照](experiments/go-one-citation-v1/README.md) · [历史 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
 [上一轮真实生成报告](experiments/source-transfer-v1/REPORT.md) ·
 [分层计数与逐题结果](experiments/source-transfer-v1/summary.json) ·
 [原始模型记录](experiments/source-transfer-v1/recorded/)。
@@ -60,6 +62,11 @@ python3 experiments/source-transfer-v1/run_experiment.py \
 
 [环境、固定许可/来源、实验边界](experiments/source-transfer-v1/README.md)。
 每次使用新的输出目录。通常测试和CI仅检索/审计，不下载或执行模型。
+
+## 2026-12-04：检索已经找齐，不等于模型会算对
+
+用同一 BM25 索引检索 Python 和 SQLite 两题，逐项记录证据在索引、排名和填入模型上下文的位置。两题的所需证据都已进入自然前三，人工补证组没有替换片段。四次本地 CPU 请求是两题各重复一次；各组均 **0/2** 联合通过。Python 引用正确但数值算错；SQLite 数值错误且把两条前提引用对调。不把这个结果归咎于检索，也不把同包重复当成处理效果。
+[复现、来源、逐级追踪和原始结果](experiments/shared-index-paired-v1/README.md)。
 
 ## 2026-12-03：能引用与能算对要分别验收
 

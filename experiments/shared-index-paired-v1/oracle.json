@@ -1,0 +1,78 @@
+{
+  "records": {
+    "g7": {
+      "family": "CPython",
+      "text": "itertools.accumulate normally emits one successive accumulated value for each input item. With an explicit initial value, it emits that value first, then the successive results using it as the starting total.",
+      "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/itertools.rst#L101-L111"
+    },
+    "k3": {
+      "family": "CPython",
+      "text": "For a nonnegative integer, math.isqrt chooses the greatest integer whose square is at most the input. It is the integer square root rounded downward.",
+      "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/math.rst#L206-L210"
+    },
+    "r8": {
+      "family": "CPython",
+      "text": "Python math.sqrt computes a square root of its argument. The sqrt documentation does not specify rounding the result to an integer.",
+      "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/math.rst#L467-L469"
+    },
+    "c2": {
+      "family": "CPython",
+      "text": "itertools.accumulate with no initial value builds running totals using the supplied input values; its examples illustrate accumulating starting with the first input.",
+      "source": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/itertools.rst#L101-L107"
+    },
+    "w5": {
+      "family": "SQLite",
+      "text": "A LEFT JOIN adds a row for each left-hand input without a match; result columns from the right side are NULL for that unmatched row.",
+      "source": "https://sqlite.org/lang_select.html#fromclause"
+    },
+    "m9": {
+      "family": "SQLite",
+      "text": "In SQLite aggregate evaluation, count(*) includes every row; count(X) includes rows for which X is not NULL. A zero is a concrete non-NULL value.",
+      "source": "https://sqlite.org/lang_aggfunc.html#count"
+    },
+    "d4": {
+      "family": "SQLite",
+      "text": "An SQLite INNER JOIN with an ON condition keeps pairs of input rows for which the ON expression is true. It does not return unmatched input rows.",
+      "source": "https://sqlite.org/lang_select.html#fromclause"
+    },
+    "t6": {
+      "family": "SQLite",
+      "text": "SQLite aggregates can use DISTINCT to remove duplicate input arguments before aggregation; FILTER limits rows provided to the aggregate when a condition is present.",
+      "source": "https://sqlite.org/lang_aggfunc.html#syntax"
+    }
+  },
+  "questions": [
+    {
+      "id": "python-accumulate-isqrt",
+      "question": "In the Python expression sum(map(math.isqrt, itertools.accumulate([2, 3, 4], initial=1))), what integer is returned? Return the integer with unit integer_value.",
+      "contract": {
+        "unit": "integer_value",
+        "lower": 0,
+        "upper": 10000
+      },
+      "expected": 7,
+      "reviewed": {
+        "accumulation_rule": "g7",
+        "integer_square_root_rule": "k3"
+      }
+    },
+    {
+      "id": "sqlite-left-count",
+      "question": "In SQLite table L(id) has (1),(2),(3) and R(id,v) has (1,7),(1,NULL),(2,0). Evaluate count(*) - count(r.v) for L LEFT JOIN R AS r ON L.id=r.id. What integer is returned? Return the integer with unit row_count.",
+      "contract": {
+        "unit": "row_count",
+        "lower": 0,
+        "upper": 10000
+      },
+      "expected": 2,
+      "reviewed": {
+        "join_row_rule": "w5",
+        "aggregate_count_rule": "m9"
+      }
+    }
+  ],
+  "chunk_words": 36,
+  "chunk_overlap": 9,
+  "char_budget": 900,
+  "length_slack": 180
+}

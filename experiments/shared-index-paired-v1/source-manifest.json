@@ -1,0 +1,48 @@
+{
+  "materials": "Eight original brief summaries. Existing six archived Flask documents retained in this test corpus; no new upstream files redistribute.",
+  "cpython": {
+    "release": "3.13.0",
+    "commit": "60403a5409ff2c3f3b07dd2ca91a7a3e096839c7",
+    "license": "PSF License Version 2",
+    "files": [
+      {
+        "url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/itertools.rst",
+        "bytes": 64405,
+        "sha256": "4daebb6755c23ae2a6791f508028836f2b5c2589287cc954c17dc498a9dc2eeb"
+      },
+      {
+        "url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/math.rst",
+        "bytes": 22979,
+        "sha256": "4c58053ce718e9719cc5f20b062dcb068735ed526ccfaeb88843b891e129fb3b"
+      },
+      {
+        "url": "https://github.com/python/cpython/blob/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/LICENSE",
+        "bytes": 13809,
+        "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb"
+      }
+    ]
+  },
+  "sqlite": {
+    "release": "3.46.1",
+    "archive": "https://www.sqlite.org/2024/sqlite-doc-3460100.zip",
+    "archive_bytes": 10851427,
+    "archive_sha256": "e969131f93ca79fbc64d57724a1035735881555a52600dbe69c69eab72c9fcd1",
+    "notice": "https://www.sqlite.org/copyright.html",
+    "license": "public domain",
+    "members": {
+      "lang_select.html": "cdb83de04d0e25f761f75139efbbc5d286df8070450b5eafd68943dd2ea4584c",
+      "lang_aggfunc.html": "ed9dd3b9d63ea8d14f9ef5792eaa7e1fdae9ab2bc15785d78a9ebaf6f3d09205",
+      "copyright.html": "b809195aad6c6830b79a870f00cb8ca665f2a671c5ba45ee92b363d8a5135dee"
+    },
+    "archived_lines": {
+      "LEFT JOIN": "lang_select.html 11191\u201311198",
+      "count": "lang_aggfunc.html 2473\u20132478"
+    }
+  },
+  "background": {
+    "manifest": "data/manifest.json",
+    "license": "BSD-3-Clause",
+    "chunk_words": 36,
+    "overlap_words": 9
+  }
+}
