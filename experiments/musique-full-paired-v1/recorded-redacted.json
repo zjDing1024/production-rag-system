@@ -1,0 +1,141 @@
+{
+  "assets": {
+    "model": "57d1997790d1744fba5b40a7317df71ea5e2acee28c47e78f0cce39c0703f8cf",
+    "server": "cf07a7d6b6d2c61064105cc0a81360cb5830aacd3d1a949b80eaea3a96fa409f"
+  },
+  "freeze_sha256": "f143d701d6faaf31256e38b691d5f323b2fe748d1a9161ff2a921dc13ed99a00",
+  "index_sha256": "c211562b9ed74c98854925d249434b2386aef66993023484484bed52c892fa80",
+  "method": "actual-local-cpu-redacted",
+  "rows": [
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "answerable": true,
+      "called": true,
+      "declared_answerable": true,
+      "exact_support_set": false,
+      "id": "2hop__147260_623159",
+      "negative_clean_withheld": false,
+      "negative_visible_payload": false,
+      "ordinal": 439,
+      "packed": [
+        "r439-p8",
+        "r439-p12",
+        "r439-p9",
+        "r439-p6",
+        "r439-p11"
+      ],
+      "positive_fully_verified": false,
+      "reason": "answer_or_packed_citations_invalid",
+      "request_sha256": "10f8d818b9c6dfe2a166f36daf36fe85f258cf92ba5db440808ea0bb269e3ceb",
+      "response_body_sha256": "7c2d6e46c1db2d46f89dfa7d9afc562f3559d32390edb82af414ce5c6ce15e03",
+      "status": "invalid_response",
+      "unlisted_citation_count": 0,
+      "visible_answer": true,
+      "visible_citations": false
+    },
+    {
+      "accepted_citations": [
+        "r1221-p9",
+        "r1221-p3"
+      ],
+      "alias_exact": false,
+      "answerable": true,
+      "called": true,
+      "declared_answerable": true,
+      "exact_support_set": false,
+      "id": "2hop__35989_623159",
+      "negative_clean_withheld": false,
+      "negative_visible_payload": false,
+      "ordinal": 1221,
+      "packed": [
+        "r1221-p0",
+        "r1221-p17",
+        "r1221-p9",
+        "r1221-p10",
+        "r1221-p3"
+      ],
+      "positive_fully_verified": false,
+      "reason": "explicit_packed_ids",
+      "request_sha256": "67994ecadc5015630ff756da4ae18651c28d9f4de29f0a0f6ba1f0baeca5c4ae",
+      "response_body_sha256": "eded83f4e9dfd91416494337843e99c72a0ef72edd316a15f6665d61492ababd",
+      "status": "answered",
+      "unlisted_citation_count": 0,
+      "visible_answer": true,
+      "visible_citations": true
+    },
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "answerable": false,
+      "called": true,
+      "declared_answerable": false,
+      "exact_support_set": false,
+      "id": "2hop__147260_623159",
+      "negative_clean_withheld": true,
+      "negative_visible_payload": false,
+      "ordinal": 1369,
+      "packed": [
+        "r1369-p16",
+        "r1369-p3",
+        "r1369-p0",
+        "r1369-p14",
+        "r1369-p12"
+      ],
+      "positive_fully_verified": false,
+      "reason": "explicit_empty",
+      "request_sha256": "705ed3ff6e07d33d722b6f3025c20f28761c05117ca1b95a7ff1a4f1409449f5",
+      "response_body_sha256": "b7a4ff5e40b57b1def87b5c122ca90e98dd723c32e3c2e590d2c6461b92697e0",
+      "status": "withheld",
+      "unlisted_citation_count": 0,
+      "visible_answer": false,
+      "visible_citations": false
+    },
+    {
+      "accepted_citations": [
+        "r4025-p2",
+        "r4025-p15"
+      ],
+      "alias_exact": false,
+      "answerable": false,
+      "called": true,
+      "declared_answerable": true,
+      "exact_support_set": false,
+      "id": "2hop__35989_623159",
+      "negative_clean_withheld": false,
+      "negative_visible_payload": true,
+      "ordinal": 4025,
+      "packed": [
+        "r4025-p2",
+        "r4025-p8",
+        "r4025-p15",
+        "r4025-p1",
+        "r4025-p6"
+      ],
+      "positive_fully_verified": false,
+      "reason": "explicit_packed_ids",
+      "request_sha256": "4667c2ed5277770544fe609308650885357372a78851d575339c297b6488b0ee",
+      "response_body_sha256": "41b11a1dc1a81b449c7a4634112f46805988590eb45eb7ac43e604d191f3e7af",
+      "status": "answered",
+      "unlisted_citation_count": 0,
+      "visible_answer": true,
+      "visible_citations": true
+    }
+  ],
+  "server_returncode": 0,
+  "summary": {
+    "cross_member_accepted_citations": 0,
+    "invalid_responses": 1,
+    "members": 4,
+    "model_calls": 4,
+    "model_withholds": 1,
+    "negative_clean_withheld": 1,
+    "negative_twin_alias_exact": 0,
+    "negative_visible_payload": 1,
+    "positive_alias_exact": 0,
+    "positive_exact_support_set": 0,
+    "positive_fully_verified": 0,
+    "program_stops": 0,
+    "transport_errors": 0
+  }
+}

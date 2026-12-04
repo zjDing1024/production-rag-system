@@ -117,3 +117,5 @@ jobs:
         run: |
           python -B -m unittest discover -s experiments/shared-index-paired-v1 -p 'test_*.py' -v
           python -B experiments/shared-index-paired-v1/audit.py --check
+      - name: Verify MuSiQue member isolation without benchmark download
+        run: python -B -m unittest discover -s experiments/musique-full-paired-v1 -p 'test_*.py' -v

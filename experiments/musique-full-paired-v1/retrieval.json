@@ -1,0 +1,780 @@
+{
+  "index_sha256": "c211562b9ed74c98854925d249434b2386aef66993023484484bed52c892fa80",
+  "k": 5,
+  "pack_chars": 6144,
+  "recurrence": {
+    "absent_support_exact_in_other_selected_members": 3,
+    "pairs": [
+      {
+        "id": "2hop__81825_49084",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 2
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 8
+          }
+        ]
+      },
+      {
+        "id": "2hop__442175_56873",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": true,
+            "positive_paragraph_idx": 10
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 19
+          }
+        ]
+      },
+      {
+        "id": "2hop__327688_56873",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": true,
+            "positive_paragraph_idx": 10
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": true,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 18
+          }
+        ]
+      },
+      {
+        "id": "2hop__147260_623159",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 12
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": true,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 18
+          }
+        ]
+      },
+      {
+        "id": "2hop__567588_67465",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": true,
+            "positive_paragraph_idx": 1
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 13
+          }
+        ]
+      },
+      {
+        "id": "2hop__635185_141338",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 0
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 1
+          }
+        ]
+      },
+      {
+        "id": "2hop__35989_623159",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": true,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 0
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 10
+          }
+        ]
+      },
+      {
+        "id": "2hop__695364_513121",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 8
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 10
+          }
+        ]
+      },
+      {
+        "id": "2hop__20433_157939",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": true,
+            "positive_paragraph_idx": 3
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 7
+          }
+        ]
+      },
+      {
+        "id": "2hop__61924_712629",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 2
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 18
+          }
+        ]
+      },
+      {
+        "id": "2hop__345_59409",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 5
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": true,
+            "positive_paragraph_idx": 13
+          }
+        ]
+      },
+      {
+        "id": "2hop__629030_56873",
+        "supports": [
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": true,
+            "positive_paragraph_idx": 15
+          },
+          {
+            "if_absent_reappears_in_other_selected_member_exact": false,
+            "in_negative_exact": false,
+            "positive_paragraph_idx": 18
+          }
+        ]
+      }
+    ],
+    "positive_support_exact_absent_from_negative": 18,
+    "positive_support_exact_present_in_negative": 6
+  },
+  "rows": [
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 0,
+      "id": "2hop__81825_49084",
+      "ordinal": 65,
+      "packed": [
+        "r65-p10",
+        "r65-p2",
+        "r65-p13",
+        "r65-p11",
+        "r65-p18"
+      ],
+      "packed_chars": 3199,
+      "ranked": [
+        "r65-p10",
+        "r65-p2",
+        "r65-p13",
+        "r65-p11",
+        "r65-p18"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 2,
+      "id": "2hop__442175_56873",
+      "ordinal": 153,
+      "packed": [
+        "r153-p13",
+        "r153-p19",
+        "r153-p6",
+        "r153-p0",
+        "r153-p8"
+      ],
+      "packed_chars": 2763,
+      "ranked": [
+        "r153-p13",
+        "r153-p19",
+        "r153-p6",
+        "r153-p0",
+        "r153-p8"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 1,
+      "id": "2hop__327688_56873",
+      "ordinal": 297,
+      "packed": [
+        "r297-p15",
+        "r297-p16",
+        "r297-p19",
+        "r297-p0",
+        "r297-p7"
+      ],
+      "packed_chars": 2597,
+      "ranked": [
+        "r297-p15",
+        "r297-p16",
+        "r297-p19",
+        "r297-p0",
+        "r297-p7"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 2,
+      "id": "2hop__327688_56873",
+      "ordinal": 374,
+      "packed": [
+        "r374-p9",
+        "r374-p7",
+        "r374-p4",
+        "r374-p10",
+        "r374-p15"
+      ],
+      "packed_chars": 3370,
+      "ranked": [
+        "r374-p9",
+        "r374-p7",
+        "r374-p4",
+        "r374-p10",
+        "r374-p15"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 2,
+      "id": "2hop__147260_623159",
+      "ordinal": 439,
+      "packed": [
+        "r439-p8",
+        "r439-p12",
+        "r439-p9",
+        "r439-p6",
+        "r439-p11"
+      ],
+      "packed_chars": 1865,
+      "ranked": [
+        "r439-p8",
+        "r439-p12",
+        "r439-p9",
+        "r439-p6",
+        "r439-p11"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 1,
+      "id": "2hop__567588_67465",
+      "ordinal": 489,
+      "packed": [
+        "r489-p15",
+        "r489-p12",
+        "r489-p19",
+        "r489-p3",
+        "r489-p9"
+      ],
+      "packed_chars": 2619,
+      "ranked": [
+        "r489-p15",
+        "r489-p12",
+        "r489-p19",
+        "r489-p3",
+        "r489-p9"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 2,
+      "id": "2hop__567588_67465",
+      "ordinal": 560,
+      "packed": [
+        "r560-p18",
+        "r560-p13",
+        "r560-p6",
+        "r560-p9",
+        "r560-p14"
+      ],
+      "packed_chars": 2936,
+      "ranked": [
+        "r560-p18",
+        "r560-p13",
+        "r560-p6",
+        "r560-p9",
+        "r560-p14"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 0,
+      "id": "2hop__635185_141338",
+      "ordinal": 945,
+      "packed": [
+        "r945-p1",
+        "r945-p11",
+        "r945-p15",
+        "r945-p8",
+        "r945-p12"
+      ],
+      "packed_chars": 3412,
+      "ranked": [
+        "r945-p1",
+        "r945-p11",
+        "r945-p15",
+        "r945-p8",
+        "r945-p12"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 2,
+      "dataset_support_at_rank": 2,
+      "dataset_support_count": 2,
+      "id": "2hop__35989_623159",
+      "ordinal": 1221,
+      "packed": [
+        "r1221-p0",
+        "r1221-p17",
+        "r1221-p9",
+        "r1221-p10",
+        "r1221-p3"
+      ],
+      "packed_chars": 2402,
+      "ranked": [
+        "r1221-p0",
+        "r1221-p17",
+        "r1221-p9",
+        "r1221-p10",
+        "r1221-p3"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 0,
+      "id": "2hop__147260_623159",
+      "ordinal": 1369,
+      "packed": [
+        "r1369-p16",
+        "r1369-p3",
+        "r1369-p0",
+        "r1369-p14",
+        "r1369-p12"
+      ],
+      "packed_chars": 1792,
+      "ranked": [
+        "r1369-p16",
+        "r1369-p3",
+        "r1369-p0",
+        "r1369-p14",
+        "r1369-p12"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 0,
+      "id": "2hop__695364_513121",
+      "ordinal": 1640,
+      "packed": [
+        "r1640-p15",
+        "r1640-p0",
+        "r1640-p14",
+        "r1640-p2",
+        "r1640-p10"
+      ],
+      "packed_chars": 2438,
+      "ranked": [
+        "r1640-p15",
+        "r1640-p0",
+        "r1640-p14",
+        "r1640-p2",
+        "r1640-p10"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 2,
+      "dataset_support_at_rank": 2,
+      "dataset_support_count": 2,
+      "id": "2hop__81825_49084",
+      "ordinal": 1720,
+      "packed": [
+        "r1720-p8",
+        "r1720-p9",
+        "r1720-p15",
+        "r1720-p17",
+        "r1720-p2"
+      ],
+      "packed_chars": 4161,
+      "ranked": [
+        "r1720-p8",
+        "r1720-p9",
+        "r1720-p15",
+        "r1720-p17",
+        "r1720-p2"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 2,
+      "id": "2hop__635185_141338",
+      "ordinal": 1807,
+      "packed": [
+        "r1807-p17",
+        "r1807-p0",
+        "r1807-p11",
+        "r1807-p9",
+        "r1807-p19"
+      ],
+      "packed_chars": 2416,
+      "ranked": [
+        "r1807-p17",
+        "r1807-p0",
+        "r1807-p11",
+        "r1807-p9",
+        "r1807-p19"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 1,
+      "id": "2hop__20433_157939",
+      "ordinal": 1941,
+      "packed": [
+        "r1941-p5",
+        "r1941-p3",
+        "r1941-p19",
+        "r1941-p15",
+        "r1941-p8"
+      ],
+      "packed_chars": 2455,
+      "ranked": [
+        "r1941-p5",
+        "r1941-p3",
+        "r1941-p19",
+        "r1941-p15",
+        "r1941-p8"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 2,
+      "id": "2hop__20433_157939",
+      "ordinal": 2012,
+      "packed": [
+        "r2012-p19",
+        "r2012-p0",
+        "r2012-p14",
+        "r2012-p2",
+        "r2012-p12"
+      ],
+      "packed_chars": 2128,
+      "ranked": [
+        "r2012-p19",
+        "r2012-p0",
+        "r2012-p14",
+        "r2012-p2",
+        "r2012-p12"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 2,
+      "id": "2hop__61924_712629",
+      "ordinal": 2757,
+      "packed": [
+        "r2757-p4",
+        "r2757-p14",
+        "r2757-p5",
+        "r2757-p3",
+        "r2757-p8"
+      ],
+      "packed_chars": 2216,
+      "ranked": [
+        "r2757-p4",
+        "r2757-p14",
+        "r2757-p5",
+        "r2757-p3",
+        "r2757-p8"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 1,
+      "id": "2hop__345_59409",
+      "ordinal": 2831,
+      "packed": [
+        "r2831-p16",
+        "r2831-p7",
+        "r2831-p14",
+        "r2831-p9",
+        "r2831-p8"
+      ],
+      "packed_chars": 3681,
+      "ranked": [
+        "r2831-p16",
+        "r2831-p7",
+        "r2831-p14",
+        "r2831-p9",
+        "r2831-p8"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 1,
+      "id": "2hop__442175_56873",
+      "ordinal": 3466,
+      "packed": [
+        "r3466-p5",
+        "r3466-p15",
+        "r3466-p0",
+        "r3466-p8",
+        "r3466-p10"
+      ],
+      "packed_chars": 1420,
+      "ranked": [
+        "r3466-p5",
+        "r3466-p15",
+        "r3466-p0",
+        "r3466-p8",
+        "r3466-p10"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 0,
+      "id": "2hop__61924_712629",
+      "ordinal": 3589,
+      "packed": [
+        "r3589-p5",
+        "r3589-p18",
+        "r3589-p1",
+        "r3589-p7",
+        "r3589-p19"
+      ],
+      "packed_chars": 2150,
+      "ranked": [
+        "r3589-p5",
+        "r3589-p18",
+        "r3589-p1",
+        "r3589-p7",
+        "r3589-p19"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 2,
+      "id": "2hop__345_59409",
+      "ordinal": 3653,
+      "packed": [
+        "r3653-p13",
+        "r3653-p1",
+        "r3653-p12",
+        "r3653-p11",
+        "r3653-p3"
+      ],
+      "packed_chars": 3131,
+      "ranked": [
+        "r3653-p13",
+        "r3653-p1",
+        "r3653-p12",
+        "r3653-p11",
+        "r3653-p3"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 2,
+      "id": "2hop__629030_56873",
+      "ordinal": 3926,
+      "packed": [
+        "r3926-p18",
+        "r3926-p14",
+        "r3926-p0",
+        "r3926-p2",
+        "r3926-p6"
+      ],
+      "packed_chars": 2855,
+      "ranked": [
+        "r3926-p18",
+        "r3926-p14",
+        "r3926-p0",
+        "r3926-p2",
+        "r3926-p6"
+      ]
+    },
+    {
+      "answerable": true,
+      "candidates": 20,
+      "dataset_support_at_pack": 1,
+      "dataset_support_at_rank": 1,
+      "dataset_support_count": 2,
+      "id": "2hop__695364_513121",
+      "ordinal": 4022,
+      "packed": [
+        "r4022-p10",
+        "r4022-p18",
+        "r4022-p6",
+        "r4022-p17",
+        "r4022-p11"
+      ],
+      "packed_chars": 1811,
+      "ranked": [
+        "r4022-p10",
+        "r4022-p18",
+        "r4022-p6",
+        "r4022-p17",
+        "r4022-p11"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 0,
+      "id": "2hop__35989_623159",
+      "ordinal": 4025,
+      "packed": [
+        "r4025-p2",
+        "r4025-p8",
+        "r4025-p15",
+        "r4025-p1",
+        "r4025-p6"
+      ],
+      "packed_chars": 2959,
+      "ranked": [
+        "r4025-p2",
+        "r4025-p8",
+        "r4025-p15",
+        "r4025-p1",
+        "r4025-p6"
+      ]
+    },
+    {
+      "answerable": false,
+      "candidates": 20,
+      "dataset_support_at_pack": 0,
+      "dataset_support_at_rank": 0,
+      "dataset_support_count": 1,
+      "id": "2hop__629030_56873",
+      "ordinal": 4087,
+      "packed": [
+        "r4087-p0",
+        "r4087-p10",
+        "r4087-p4",
+        "r4087-p14",
+        "r4087-p2"
+      ],
+      "packed_chars": 3525,
+      "ranked": [
+        "r4087-p0",
+        "r4087-p10",
+        "r4087-p4",
+        "r4087-p14",
+        "r4087-p2"
+      ]
+    }
+  ],
+  "summary": {
+    "cross_member_rank_or_pack_events": 0,
+    "positive_gold_support_packed": 12,
+    "positive_gold_support_ranked": 12,
+    "positive_gold_support_total": 24,
+    "positive_members_both_packed": 2,
+    "positive_members_both_ranked": 2,
+    "selected_members": 24,
+    "shared_index_passages": 480
+  }
+}

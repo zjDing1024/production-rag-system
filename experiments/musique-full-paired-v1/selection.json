@@ -1,0 +1,168 @@
+{
+  "dataset_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+  "dataset_size_bytes": 59422562,
+  "groups_total": 2417,
+  "pairs": [
+    {
+      "id": "2hop__147260_623159",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 439
+        },
+        {
+          "answerable": false,
+          "ordinal": 1369
+        }
+      ]
+    },
+    {
+      "id": "2hop__35989_623159",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 1221
+        },
+        {
+          "answerable": false,
+          "ordinal": 4025
+        }
+      ]
+    },
+    {
+      "id": "2hop__81825_49084",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 65
+        },
+        {
+          "answerable": true,
+          "ordinal": 1720
+        }
+      ]
+    },
+    {
+      "id": "2hop__327688_56873",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 297
+        },
+        {
+          "answerable": true,
+          "ordinal": 374
+        }
+      ]
+    },
+    {
+      "id": "2hop__20433_157939",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 1941
+        },
+        {
+          "answerable": true,
+          "ordinal": 2012
+        }
+      ]
+    },
+    {
+      "id": "2hop__61924_712629",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 2757
+        },
+        {
+          "answerable": false,
+          "ordinal": 3589
+        }
+      ]
+    },
+    {
+      "id": "2hop__695364_513121",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 1640
+        },
+        {
+          "answerable": true,
+          "ordinal": 4022
+        }
+      ]
+    },
+    {
+      "id": "2hop__629030_56873",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 3926
+        },
+        {
+          "answerable": false,
+          "ordinal": 4087
+        }
+      ]
+    },
+    {
+      "id": "2hop__567588_67465",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 489
+        },
+        {
+          "answerable": true,
+          "ordinal": 560
+        }
+      ]
+    },
+    {
+      "id": "2hop__635185_141338",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 945
+        },
+        {
+          "answerable": true,
+          "ordinal": 1807
+        }
+      ]
+    },
+    {
+      "id": "2hop__345_59409",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 2831
+        },
+        {
+          "answerable": true,
+          "ordinal": 3653
+        }
+      ]
+    },
+    {
+      "id": "2hop__442175_56873",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 153
+        },
+        {
+          "answerable": false,
+          "ordinal": 3466
+        }
+      ]
+    }
+  ],
+  "pilot_pairs": [
+    "2hop__147260_623159",
+    "2hop__35989_623159"
+  ],
+  "two_hop_groups": 1252
+}
