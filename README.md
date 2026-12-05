@@ -39,7 +39,7 @@ python experiments/version-binding-v1/audit_live.py --check
 ```
 
 该命令复核冻结输入、原始记录和计数，不重新生成、不自动判定语义真值。
-[最新 MuSiQue 双跳配对评测](experiments/musique-full-paired-v1/README.md) · [历史共享索引证据诊断](experiments/shared-index-paired-v1/README.md) · [历史 JSON / HTTP / CSS 跨领域验收](experiments/cross-domain-citations-v1/README.md) · [历史 GNU Bash × grep 双来源验收](experiments/bash-pipefail-citations-v1/README.md) · [历史 CPython × SQLite 双前提验收](experiments/sqlite-joint-premises-v1/README.md) · [历史 Go 单引用合同对照](experiments/go-one-citation-v1/README.md) · [历史 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
+[最新 MuSiQue 双轮检索对照](experiments/musique-expansion-v1/README.md)（需固定开发集 JSONL；不下载权重或运行模型） · [上一轮 MuSiQue 配对评测](experiments/musique-full-paired-v1/README.md) · [历史共享索引证据诊断](experiments/shared-index-paired-v1/README.md) · [历史 JSON / HTTP / CSS 跨领域验收](experiments/cross-domain-citations-v1/README.md) · [历史 GNU Bash × grep 双来源验收](experiments/bash-pipefail-citations-v1/README.md) · [历史 CPython × SQLite 双前提验收](experiments/sqlite-joint-premises-v1/README.md) · [历史 Go 单引用合同对照](experiments/go-one-citation-v1/README.md) · [历史 libcurl 单位与引用对照](experiments/libcurl-typed-units-v1/README.md) · [历史版本交叉与生成记录](experiments/version-binding-v1/README.md)。
 [上一轮真实生成报告](experiments/source-transfer-v1/REPORT.md) ·
 [分层计数与逐题结果](experiments/source-transfer-v1/summary.json) ·
 [原始模型记录](experiments/source-transfer-v1/recorded/)。

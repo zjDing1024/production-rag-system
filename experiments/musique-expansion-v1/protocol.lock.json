@@ -1,0 +1,10 @@
+{
+  "../../src/rag_foundation/corpus.py": "7c40082a0eb354ec2e7543f75f49b8eb900d1d23b1d50e5ccdd41219b1adc0c9",
+  "../../src/rag_foundation/retrieval.py": "d62b2aa753f701dc6e51be077bd292a277b5985cf8fa3a9c6c5d7d9e181776f5",
+  "../../src/rag_foundation/scoped_pipeline.py": "a469d11f1fd6f198b123ccd4344d6b9c2d5cf35a6db708b9e900216e558eeaef",
+  "../musique-full-paired-v1/dataset.py": "02a341a4517430a48532afd3c7838942113c8ba8644d33477d89ccf2a27a3c3f",
+  "../musique-full-paired-v1/selection.json": "0c4d6397f777a690162d6f27fc60c2f2492d7b3d21d6f8e39eca2475a320fb7f",
+  "PROTOCOL.md": "bb7475dd82ab25ac49e805a57812e4f1697d5a5e0535641c53a8ece22d134004",
+  "audit.py": "064f832ba0386c086e7e425a7eb473fbca77903dd4cc8cd12a766d0c740f7e17",
+  "selection.json": "63be1c6fcc2af1cbadafb8834244da1278366a0658c65246ea5bbd053cebe5ad"
+}

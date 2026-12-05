@@ -1,0 +1,637 @@
+{
+  "dataset_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+  "excluded_prior_component_count": 21,
+  "new_distinct_components": 91,
+  "new_pairs_using_a_repeated_component": 9,
+  "new_repeated_component_count": 5,
+  "old_new_component_overlap": 0,
+  "pairs": [
+    {
+      "id": "2hop__822965_165304",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 13
+        },
+        {
+          "answerable": true,
+          "ordinal": 3008
+        }
+      ]
+    },
+    {
+      "id": "2hop__263638_69048",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 890
+        },
+        {
+          "answerable": true,
+          "ordinal": 3350
+        }
+      ]
+    },
+    {
+      "id": "2hop__32887_578772",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 575
+        },
+        {
+          "answerable": false,
+          "ordinal": 3163
+        }
+      ]
+    },
+    {
+      "id": "2hop__671664_646310",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 3077
+        },
+        {
+          "answerable": false,
+          "ordinal": 3586
+        }
+      ]
+    },
+    {
+      "id": "2hop__475808_71302",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 132
+        },
+        {
+          "answerable": false,
+          "ordinal": 3030
+        }
+      ]
+    },
+    {
+      "id": "2hop__311694_129669",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 1328
+        },
+        {
+          "answerable": false,
+          "ordinal": 3446
+        }
+      ]
+    },
+    {
+      "id": "2hop__176712_8311",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 1385
+        },
+        {
+          "answerable": false,
+          "ordinal": 1706
+        }
+      ]
+    },
+    {
+      "id": "2hop__779424_75487",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 105
+        },
+        {
+          "answerable": false,
+          "ordinal": 2911
+        }
+      ]
+    },
+    {
+      "id": "2hop__60229_1783",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 921
+        },
+        {
+          "answerable": false,
+          "ordinal": 3390
+        }
+      ]
+    },
+    {
+      "id": "2hop__82051_7298",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 598
+        },
+        {
+          "answerable": true,
+          "ordinal": 3994
+        }
+      ]
+    },
+    {
+      "id": "2hop__21103_16335",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 3146
+        },
+        {
+          "answerable": true,
+          "ordinal": 3915
+        }
+      ]
+    },
+    {
+      "id": "2hop__418360_67370",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 256
+        },
+        {
+          "answerable": true,
+          "ordinal": 2708
+        }
+      ]
+    },
+    {
+      "id": "2hop__132929_684936",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 1698
+        },
+        {
+          "answerable": true,
+          "ordinal": 4235
+        }
+      ]
+    },
+    {
+      "id": "2hop__286093_361551",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 785
+        },
+        {
+          "answerable": true,
+          "ordinal": 2915
+        }
+      ]
+    },
+    {
+      "id": "2hop__525242_52835",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 6
+        },
+        {
+          "answerable": false,
+          "ordinal": 705
+        }
+      ]
+    },
+    {
+      "id": "2hop__5658_25002",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 2518
+        },
+        {
+          "answerable": true,
+          "ordinal": 3398
+        }
+      ]
+    },
+    {
+      "id": "2hop__153532_45326",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 896
+        },
+        {
+          "answerable": false,
+          "ordinal": 4325
+        }
+      ]
+    },
+    {
+      "id": "2hop__58168_38663",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 1867
+        },
+        {
+          "answerable": false,
+          "ordinal": 2980
+        }
+      ]
+    },
+    {
+      "id": "2hop__88834_356793",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 38
+        },
+        {
+          "answerable": false,
+          "ordinal": 3743
+        }
+      ]
+    },
+    {
+      "id": "2hop__435184_84856",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 122
+        },
+        {
+          "answerable": false,
+          "ordinal": 3536
+        }
+      ]
+    },
+    {
+      "id": "2hop__807257_590611",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 1694
+        },
+        {
+          "answerable": false,
+          "ordinal": 3210
+        }
+      ]
+    },
+    {
+      "id": "2hop__153573_44085",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 1561
+        },
+        {
+          "answerable": true,
+          "ordinal": 1975
+        }
+      ]
+    },
+    {
+      "id": "2hop__48784_70131",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 665
+        },
+        {
+          "answerable": false,
+          "ordinal": 2469
+        }
+      ]
+    },
+    {
+      "id": "2hop__5658_161105",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 544
+        },
+        {
+          "answerable": false,
+          "ordinal": 2039
+        }
+      ]
+    },
+    {
+      "id": "2hop__71715_50429",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 4417
+        },
+        {
+          "answerable": false,
+          "ordinal": 4800
+        }
+      ]
+    },
+    {
+      "id": "2hop__567471_123283",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 2123
+        },
+        {
+          "answerable": false,
+          "ordinal": 3683
+        }
+      ]
+    },
+    {
+      "id": "2hop__67660_67223",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 1452
+        },
+        {
+          "answerable": false,
+          "ordinal": 4135
+        }
+      ]
+    },
+    {
+      "id": "2hop__124592_402641",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 58
+        },
+        {
+          "answerable": true,
+          "ordinal": 369
+        }
+      ]
+    },
+    {
+      "id": "2hop__704217_82341",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 2281
+        },
+        {
+          "answerable": false,
+          "ordinal": 2522
+        }
+      ]
+    },
+    {
+      "id": "2hop__256336_714772",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 1190
+        },
+        {
+          "answerable": false,
+          "ordinal": 3845
+        }
+      ]
+    },
+    {
+      "id": "2hop__79875_84469",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 2257
+        },
+        {
+          "answerable": true,
+          "ordinal": 2262
+        }
+      ]
+    },
+    {
+      "id": "2hop__283298_22402",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 502
+        },
+        {
+          "answerable": true,
+          "ordinal": 4102
+        }
+      ]
+    },
+    {
+      "id": "2hop__57638_72467",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 652
+        },
+        {
+          "answerable": true,
+          "ordinal": 2414
+        }
+      ]
+    },
+    {
+      "id": "2hop__92590_43786",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 2278
+        },
+        {
+          "answerable": true,
+          "ordinal": 3900
+        }
+      ]
+    },
+    {
+      "id": "2hop__63214_319330",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 1255
+        },
+        {
+          "answerable": false,
+          "ordinal": 2369
+        }
+      ]
+    },
+    {
+      "id": "2hop__25788_25855",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 1213
+        },
+        {
+          "answerable": true,
+          "ordinal": 3538
+        }
+      ]
+    },
+    {
+      "id": "2hop__562154_69048",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 2032
+        },
+        {
+          "answerable": true,
+          "ordinal": 2284
+        }
+      ]
+    },
+    {
+      "id": "2hop__16844_20510",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 2065
+        },
+        {
+          "answerable": false,
+          "ordinal": 3850
+        }
+      ]
+    },
+    {
+      "id": "2hop__24973_5674",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 1578
+        },
+        {
+          "answerable": true,
+          "ordinal": 3984
+        }
+      ]
+    },
+    {
+      "id": "2hop__59274_461854",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 615
+        },
+        {
+          "answerable": true,
+          "ordinal": 2412
+        }
+      ]
+    },
+    {
+      "id": "2hop__35418_22458",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 2866
+        },
+        {
+          "answerable": true,
+          "ordinal": 3852
+        }
+      ]
+    },
+    {
+      "id": "2hop__15416_58040",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 4409
+        },
+        {
+          "answerable": true,
+          "ordinal": 4555
+        }
+      ]
+    },
+    {
+      "id": "2hop__24976_25002",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 777
+        },
+        {
+          "answerable": false,
+          "ordinal": 4285
+        }
+      ]
+    },
+    {
+      "id": "2hop__754753_57816",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 1271
+        },
+        {
+          "answerable": true,
+          "ordinal": 3332
+        }
+      ]
+    },
+    {
+      "id": "2hop__82858_654855",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 3170
+        },
+        {
+          "answerable": false,
+          "ordinal": 3600
+        }
+      ]
+    },
+    {
+      "id": "2hop__62823_654855",
+      "members": [
+        {
+          "answerable": false,
+          "ordinal": 1243
+        },
+        {
+          "answerable": true,
+          "ordinal": 1520
+        }
+      ]
+    },
+    {
+      "id": "2hop__475808_74481",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 507
+        },
+        {
+          "answerable": false,
+          "ordinal": 3549
+        }
+      ]
+    },
+    {
+      "id": "2hop__353836_80026",
+      "members": [
+        {
+          "answerable": true,
+          "ordinal": 951
+        },
+        {
+          "answerable": false,
+          "ordinal": 1589
+        }
+      ]
+    }
+  ],
+  "prior_selection_sha256": "0c4d6397f777a690162d6f27fc60c2f2492d7b3d21d6f8e39eca2475a320fb7f",
+  "salt": "portfolio-musique-expansion-2hop-v1:",
+  "twohop_eligible_after_prior_component_exclusion": 1212
+}
