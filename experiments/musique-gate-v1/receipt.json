@@ -1,0 +1,4905 @@
+{
+  "audit_queries": 190,
+  "dataset_sha256": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+  "exact_body_overlap": {
+    "absent_support_occurrences_recurring_in_other_new_members": 0,
+    "distinct_new_positive_support_bodies": 96,
+    "new_positive_support_occurrences": 96,
+    "new_positive_support_occurrences_absent_from_own_negative": 66,
+    "new_positive_support_occurrences_matching_any_prior_candidate": 0,
+    "new_positive_support_occurrences_matching_prior_positive_support": 0,
+    "new_positive_support_occurrences_retained_in_own_negative": 30
+  },
+  "hash_choices": {
+    "hash_0": [
+      194,
+      205,
+      467,
+      1915,
+      2164,
+      2197,
+      2922,
+      3664,
+      4291
+    ],
+    "hash_1": [
+      194,
+      540,
+      1008,
+      2461,
+      3183,
+      3824,
+      4291,
+      4359,
+      4397
+    ],
+    "hash_2": [
+      467,
+      604,
+      1926,
+      2497,
+      3097,
+      3413,
+      3504,
+      3776,
+      3886
+    ],
+    "hash_3": [
+      391,
+      1086,
+      1132,
+      1566,
+      1663,
+      1907,
+      2187,
+      3886,
+      4310
+    ],
+    "hash_4": [
+      112,
+      1086,
+      1280,
+      1609,
+      2497,
+      2523,
+      2922,
+      3183,
+      3566
+    ],
+    "hash_5": [
+      375,
+      741,
+      816,
+      1445,
+      2523,
+      3097,
+      3504,
+      3809,
+      4291
+    ],
+    "hash_6": [
+      205,
+      1967,
+      2164,
+      2197,
+      3264,
+      3450,
+      3587,
+      3779,
+      3842
+    ],
+    "hash_7": [
+      235,
+      391,
+      976,
+      1031,
+      2528,
+      3264,
+      3688,
+      3824,
+      3886
+    ]
+  },
+  "index_sha256": "e53b4f078103c856489a44f18edc4fb480eb52c6ad54f35b1153f428aa46e3fa",
+  "model_calls": 0,
+  "protocol_sha256": "3a0616801ebd5808135d0f688f1bc68d95b8d2e340426fac825a0fd74d75fc7c",
+  "rows": [
+    {
+      "base": [
+        17,
+        15,
+        16,
+        5,
+        6
+      ],
+      "base_pack": [
+        17,
+        15,
+        16,
+        5,
+        6
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.05ec666e58ac9p+4",
+        "0x1.d9d1a6c028345p+3"
+      ],
+      "fused": [
+        17,
+        15,
+        16,
+        5,
+        18
+      ],
+      "fused_pack": [
+        17,
+        15,
+        16,
+        5,
+        18
+      ],
+      "gate": false,
+      "gold": [
+        1,
+        14
+      ],
+      "ordinal": 64,
+      "positive": true,
+      "second": [
+        17,
+        15,
+        16,
+        18,
+        5
+      ]
+    },
+    {
+      "base": [
+        12,
+        14,
+        4,
+        16,
+        9
+      ],
+      "base_pack": [
+        12,
+        14,
+        4,
+        16,
+        9
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.2e894c80146c6p+4",
+        "0x1.2af8854df52a0p+4"
+      ],
+      "fused": [
+        12,
+        14,
+        9,
+        16,
+        4
+      ],
+      "fused_pack": [
+        12,
+        14,
+        9,
+        16,
+        4
+      ],
+      "gate": false,
+      "gold": [
+        4,
+        8
+      ],
+      "ordinal": 112,
+      "positive": true,
+      "second": [
+        14,
+        12,
+        9,
+        1,
+        16
+      ]
+    },
+    {
+      "base": [
+        3,
+        14,
+        18,
+        5,
+        11
+      ],
+      "base_pack": [
+        3,
+        14,
+        18,
+        5,
+        11
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.7f91018db3024p+4",
+        "0x1.91515d1623156p+3"
+      ],
+      "fused": [
+        3,
+        14,
+        18,
+        5,
+        11
+      ],
+      "fused_pack": [
+        3,
+        14,
+        18,
+        5,
+        11
+      ],
+      "gate": false,
+      "gold": [
+        3,
+        7
+      ],
+      "ordinal": 194,
+      "positive": true,
+      "second": [
+        14,
+        3,
+        18,
+        5,
+        11
+      ]
+    },
+    {
+      "base": [
+        13,
+        1,
+        15,
+        2,
+        0
+      ],
+      "base_pack": [
+        13,
+        1,
+        15,
+        2,
+        0
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.1c3de6dffb350p+4",
+        "0x1.79ae1fcf5730ep+3"
+      ],
+      "fused": [
+        13,
+        1,
+        15,
+        2,
+        0
+      ],
+      "fused_pack": [
+        13,
+        1,
+        15,
+        2,
+        0
+      ],
+      "gate": false,
+      "gold": [
+        13
+      ],
+      "ordinal": 205,
+      "positive": false,
+      "second": [
+        13,
+        1,
+        15,
+        2,
+        0
+      ]
+    },
+    {
+      "base": [
+        6,
+        12,
+        13,
+        4,
+        1
+      ],
+      "base_pack": [
+        6,
+        12,
+        13,
+        4,
+        1
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.1a2eab9932a3ap+4",
+        "0x1.0b207164d55fcp+4"
+      ],
+      "fused": [
+        6,
+        12,
+        13,
+        1,
+        4
+      ],
+      "fused_pack": [
+        6,
+        12,
+        13,
+        1,
+        4
+      ],
+      "gate": false,
+      "gold": [
+        1,
+        10
+      ],
+      "ordinal": 235,
+      "positive": true,
+      "second": [
+        12,
+        6,
+        13,
+        1,
+        16
+      ]
+    },
+    {
+      "base": [
+        1,
+        11,
+        5,
+        0,
+        15
+      ],
+      "base_pack": [
+        1,
+        11,
+        5,
+        0,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.48ebd2946593ep+4",
+        "0x1.132bbf6671d1ap+4"
+      ],
+      "fused": [
+        1,
+        11,
+        5,
+        0,
+        15
+      ],
+      "fused_pack": [
+        1,
+        11,
+        5,
+        0,
+        15
+      ],
+      "gate": false,
+      "gold": [
+        1
+      ],
+      "ordinal": 301,
+      "positive": false,
+      "second": [
+        11,
+        1,
+        5,
+        0,
+        15
+      ]
+    },
+    {
+      "base": [
+        12,
+        5,
+        2,
+        14,
+        7
+      ],
+      "base_pack": [
+        12,
+        5,
+        2,
+        14,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.48ebd2946593ep+4",
+        "0x1.132bbf6671d1ap+4"
+      ],
+      "fused": [
+        12,
+        5,
+        2,
+        14,
+        7
+      ],
+      "fused_pack": [
+        12,
+        5,
+        2,
+        14,
+        7
+      ],
+      "gate": false,
+      "gold": [
+        12,
+        13
+      ],
+      "ordinal": 356,
+      "positive": true,
+      "second": [
+        5,
+        12,
+        2,
+        14,
+        7
+      ]
+    },
+    {
+      "base": [
+        11,
+        1,
+        0,
+        17,
+        4
+      ],
+      "base_pack": [
+        11,
+        1,
+        0,
+        17,
+        4
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.5ab6fa1a290b2p+4",
+        "0x1.e35dc1b3b0592p+3"
+      ],
+      "fused": [
+        11,
+        1,
+        0,
+        17,
+        4
+      ],
+      "fused_pack": [
+        11,
+        1,
+        0,
+        17,
+        4
+      ],
+      "gate": false,
+      "gold": [
+        0,
+        11
+      ],
+      "ordinal": 357,
+      "positive": true,
+      "second": [
+        1,
+        11,
+        0,
+        17,
+        19
+      ]
+    },
+    {
+      "base": [
+        11,
+        19,
+        1,
+        15,
+        14
+      ],
+      "base_pack": [
+        11,
+        19,
+        1,
+        15,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.c68780aec9aa4p+3",
+        "0x1.c57ad2b831c1bp+3"
+      ],
+      "fused": [
+        11,
+        19,
+        1,
+        15,
+        3
+      ],
+      "fused_pack": [
+        11,
+        19,
+        1,
+        15,
+        3
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 375,
+      "positive": false,
+      "second": [
+        19,
+        11,
+        1,
+        3,
+        15
+      ]
+    },
+    {
+      "base": [
+        16,
+        8,
+        11,
+        3,
+        1
+      ],
+      "base_pack": [
+        16,
+        8,
+        11,
+        3,
+        1
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.bffe2c5737624p+4",
+        "0x1.aa2ab9e9ad202p+3"
+      ],
+      "fused": [
+        16,
+        8,
+        11,
+        3,
+        1
+      ],
+      "fused_pack": [
+        16,
+        8,
+        11,
+        3,
+        1
+      ],
+      "gate": true,
+      "gold": [
+        16
+      ],
+      "ordinal": 391,
+      "positive": false,
+      "second": [
+        16,
+        8,
+        11,
+        3,
+        1
+      ]
+    },
+    {
+      "base": [
+        12,
+        2,
+        17,
+        10,
+        0
+      ],
+      "base_pack": [
+        12,
+        2,
+        17,
+        10,
+        0
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.611b0398d51f7p+4",
+        "0x1.0b80b97393850p+4"
+      ],
+      "fused": [
+        12,
+        2,
+        17,
+        14,
+        10
+      ],
+      "fused_pack": [
+        12,
+        2,
+        17,
+        14,
+        10
+      ],
+      "gate": false,
+      "gold": [
+        12
+      ],
+      "ordinal": 467,
+      "positive": false,
+      "second": [
+        2,
+        12,
+        14,
+        17,
+        16
+      ]
+    },
+    {
+      "base": [
+        7,
+        11,
+        8,
+        19,
+        0
+      ],
+      "base_pack": [
+        7,
+        11,
+        8,
+        19,
+        0
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.9f97ec8c11ac1p+3",
+        "0x1.58b727a7b780bp+3"
+      ],
+      "fused": [
+        7,
+        11,
+        0,
+        8,
+        10
+      ],
+      "fused_pack": [
+        7,
+        11,
+        0,
+        8,
+        10
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 512,
+      "positive": false,
+      "second": [
+        7,
+        0,
+        10,
+        11,
+        8
+      ]
+    },
+    {
+      "base": [
+        14,
+        5,
+        9,
+        1,
+        6
+      ],
+      "base_pack": [
+        14,
+        5,
+        9,
+        1,
+        6
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.c0b6228944022p+4",
+        "0x1.639aee628e6bdp+3"
+      ],
+      "fused": [
+        14,
+        5,
+        9,
+        1,
+        6
+      ],
+      "fused_pack": [
+        14,
+        5,
+        9,
+        1,
+        6
+      ],
+      "gate": true,
+      "gold": [
+        4,
+        14
+      ],
+      "ordinal": 524,
+      "positive": true,
+      "second": [
+        14,
+        5,
+        9,
+        1,
+        6
+      ]
+    },
+    {
+      "base": [
+        6,
+        3,
+        12,
+        11,
+        14
+      ],
+      "base_pack": [
+        6,
+        3,
+        12,
+        11,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.8ca1ce6051b93p+5",
+        "0x1.ac171cecbd793p+4"
+      ],
+      "fused": [
+        6,
+        3,
+        12,
+        11,
+        9
+      ],
+      "fused_pack": [
+        6,
+        3,
+        12,
+        11,
+        9
+      ],
+      "gate": false,
+      "gold": [
+        6,
+        12
+      ],
+      "ordinal": 540,
+      "positive": true,
+      "second": [
+        6,
+        3,
+        12,
+        9,
+        11
+      ]
+    },
+    {
+      "base": [
+        19,
+        3,
+        11,
+        13,
+        2
+      ],
+      "base_pack": [
+        19,
+        3,
+        11,
+        13,
+        2
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.1e4ecf90b0764p+4",
+        "0x1.04fe0d504d8b0p+4"
+      ],
+      "fused": [
+        19,
+        3,
+        11,
+        13,
+        2
+      ],
+      "fused_pack": [
+        19,
+        3,
+        11,
+        13,
+        2
+      ],
+      "gate": false,
+      "gold": [
+        3
+      ],
+      "ordinal": 543,
+      "positive": false,
+      "second": [
+        19,
+        3,
+        11,
+        13,
+        2
+      ]
+    },
+    {
+      "base": [
+        0,
+        13,
+        3,
+        12,
+        14
+      ],
+      "base_pack": [
+        0,
+        13,
+        3,
+        12,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.5c3e4d7d77572p+2",
+        "0x1.4278d5161b389p+2"
+      ],
+      "fused": [
+        0,
+        13,
+        3,
+        12,
+        10
+      ],
+      "fused_pack": [
+        0,
+        13,
+        3,
+        12,
+        10
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 546,
+      "positive": false,
+      "second": [
+        13,
+        0,
+        10,
+        3,
+        12
+      ]
+    },
+    {
+      "base": [
+        3,
+        7,
+        4,
+        8,
+        14
+      ],
+      "base_pack": [
+        3,
+        7,
+        4,
+        8,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.3b91f6613777ap+5",
+        "0x1.26f59a7e9571ep+4"
+      ],
+      "fused": [
+        3,
+        7,
+        4,
+        8,
+        19
+      ],
+      "fused_pack": [
+        3,
+        7,
+        4,
+        8,
+        19
+      ],
+      "gate": true,
+      "gold": [
+        3
+      ],
+      "ordinal": 604,
+      "positive": false,
+      "second": [
+        3,
+        7,
+        19,
+        4,
+        8
+      ]
+    },
+    {
+      "base": [
+        14,
+        6,
+        19,
+        12,
+        8
+      ],
+      "base_pack": [
+        14,
+        6,
+        19,
+        12,
+        8
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.d85152ba86e4ap+3",
+        "0x1.b8e867afc8e66p+3"
+      ],
+      "fused": [
+        14,
+        6,
+        19,
+        8,
+        12
+      ],
+      "fused_pack": [
+        14,
+        6,
+        19,
+        8,
+        12
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 608,
+      "positive": false,
+      "second": [
+        6,
+        14,
+        8,
+        19,
+        12
+      ]
+    },
+    {
+      "base": [
+        4,
+        5,
+        1,
+        15,
+        14
+      ],
+      "base_pack": [
+        4,
+        5,
+        1,
+        15,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.0eaca5c3fbb36p+4",
+        "0x1.decc00005ebccp+3"
+      ],
+      "fused": [
+        4,
+        5,
+        1,
+        15,
+        11
+      ],
+      "fused_pack": [
+        4,
+        5,
+        1,
+        15,
+        11
+      ],
+      "gate": false,
+      "gold": [
+        1,
+        4
+      ],
+      "ordinal": 741,
+      "positive": true,
+      "second": [
+        5,
+        4,
+        1,
+        11,
+        18
+      ]
+    },
+    {
+      "base": [
+        15,
+        0,
+        5,
+        9,
+        13
+      ],
+      "base_pack": [
+        15,
+        0,
+        5,
+        9,
+        13
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.0a67d52906df0p+4",
+        "0x1.e52ad4e338f34p+3"
+      ],
+      "fused": [
+        15,
+        0,
+        5,
+        9,
+        13
+      ],
+      "fused_pack": [
+        15,
+        0,
+        5,
+        9,
+        13
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 752,
+      "positive": false,
+      "second": [
+        15,
+        0,
+        5,
+        9,
+        13
+      ]
+    },
+    {
+      "base": [
+        6,
+        2,
+        0,
+        4,
+        5
+      ],
+      "base_pack": [
+        6,
+        2,
+        0,
+        4,
+        5
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.18d5e46ea2ef6p+4",
+        "0x1.c297764e586e1p+3"
+      ],
+      "fused": [
+        6,
+        2,
+        0,
+        4,
+        5
+      ],
+      "fused_pack": [
+        6,
+        2,
+        0,
+        4,
+        5
+      ],
+      "gate": false,
+      "gold": [
+        6,
+        7
+      ],
+      "ordinal": 776,
+      "positive": true,
+      "second": [
+        2,
+        6,
+        0,
+        4,
+        5
+      ]
+    },
+    {
+      "base": [
+        0,
+        9,
+        4,
+        6,
+        2
+      ],
+      "base_pack": [
+        0,
+        9,
+        4,
+        6,
+        2
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.07305e649d7a1p+4",
+        "0x1.cfc2f7360ca85p+3"
+      ],
+      "fused": [
+        0,
+        9,
+        4,
+        6,
+        17
+      ],
+      "fused_pack": [
+        0,
+        9,
+        4,
+        6,
+        17
+      ],
+      "gate": false,
+      "gold": [
+        4,
+        5
+      ],
+      "ordinal": 816,
+      "positive": true,
+      "second": [
+        0,
+        9,
+        17,
+        4,
+        6
+      ]
+    },
+    {
+      "base": [
+        10,
+        0,
+        15,
+        5,
+        13
+      ],
+      "base_pack": [
+        10,
+        0,
+        15,
+        5,
+        13
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.c2810c4a89a30p+3",
+        "0x1.3e43fc93aa0c0p+3"
+      ],
+      "fused": [
+        10,
+        0,
+        15,
+        5,
+        13
+      ],
+      "fused_pack": [
+        10,
+        0,
+        15,
+        5,
+        13
+      ],
+      "gate": false,
+      "gold": [
+        10
+      ],
+      "ordinal": 821,
+      "positive": false,
+      "second": [
+        0,
+        10,
+        15,
+        5,
+        13
+      ]
+    },
+    {
+      "base": [
+        14,
+        3,
+        2,
+        0,
+        10
+      ],
+      "base_pack": [
+        14,
+        3,
+        2,
+        0,
+        10
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.7be8c73502ddbp+4",
+        "0x1.61c692661eb22p+4"
+      ],
+      "fused": [
+        14,
+        3,
+        2,
+        15,
+        0
+      ],
+      "fused_pack": [
+        14,
+        3,
+        2,
+        15,
+        0
+      ],
+      "gate": false,
+      "gold": [
+        13
+      ],
+      "ordinal": 829,
+      "positive": false,
+      "second": [
+        3,
+        14,
+        15,
+        12,
+        8
+      ]
+    },
+    {
+      "base": [
+        8,
+        10,
+        17,
+        1,
+        19
+      ],
+      "base_pack": [
+        8,
+        10,
+        17,
+        1,
+        19
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.c2810c4a89a30p+3",
+        "0x1.3e43fc93aa0c0p+3"
+      ],
+      "fused": [
+        8,
+        10,
+        17,
+        1,
+        19
+      ],
+      "fused_pack": [
+        8,
+        10,
+        17,
+        1,
+        19
+      ],
+      "gate": false,
+      "gold": [
+        8,
+        12
+      ],
+      "ordinal": 964,
+      "positive": true,
+      "second": [
+        10,
+        8,
+        17,
+        1,
+        19
+      ]
+    },
+    {
+      "base": [
+        1,
+        4,
+        5,
+        2,
+        13
+      ],
+      "base_pack": [
+        1,
+        4,
+        5,
+        2,
+        13
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.f0d906d6fca95p+3",
+        "0x1.cc0e5e0e859b7p+3"
+      ],
+      "fused": [
+        1,
+        4,
+        5,
+        2,
+        6
+      ],
+      "fused_pack": [
+        1,
+        4,
+        5,
+        2,
+        6
+      ],
+      "gate": false,
+      "gold": [
+        0
+      ],
+      "ordinal": 976,
+      "positive": false,
+      "second": [
+        1,
+        4,
+        6,
+        5,
+        2
+      ]
+    },
+    {
+      "base": [
+        16,
+        10,
+        15,
+        6,
+        8
+      ],
+      "base_pack": [
+        16,
+        10,
+        15,
+        6,
+        8
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.07305e649d7a1p+4",
+        "0x1.cfc2f7360ca85p+3"
+      ],
+      "fused": [
+        16,
+        10,
+        15,
+        6,
+        11
+      ],
+      "fused_pack": [
+        16,
+        10,
+        15,
+        6,
+        11
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 1008,
+      "positive": false,
+      "second": [
+        16,
+        10,
+        15,
+        11,
+        6
+      ]
+    },
+    {
+      "base": [
+        7,
+        19,
+        0,
+        1,
+        15
+      ],
+      "base_pack": [
+        7,
+        19,
+        0,
+        1,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.209ee761b14f6p+4",
+        "0x1.1ffe874fbd465p+4"
+      ],
+      "fused": [
+        7,
+        19,
+        0,
+        1,
+        15
+      ],
+      "fused_pack": [
+        7,
+        19,
+        0,
+        1,
+        15
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 1031,
+      "positive": false,
+      "second": [
+        7,
+        19,
+        0,
+        1,
+        15
+      ]
+    },
+    {
+      "base": [
+        0,
+        6,
+        11,
+        10,
+        7
+      ],
+      "base_pack": [
+        0,
+        6,
+        11,
+        10,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.3b91f6613777ap+5",
+        "0x1.26f59a7e9571ep+4"
+      ],
+      "fused": [
+        0,
+        6,
+        11,
+        10,
+        14
+      ],
+      "fused_pack": [
+        0,
+        6,
+        11,
+        10,
+        14
+      ],
+      "gate": true,
+      "gold": [
+        0,
+        8
+      ],
+      "ordinal": 1086,
+      "positive": true,
+      "second": [
+        0,
+        6,
+        14,
+        11,
+        10
+      ]
+    },
+    {
+      "base": [
+        9,
+        18,
+        5,
+        3,
+        4
+      ],
+      "base_pack": [
+        9,
+        18,
+        5,
+        3,
+        4
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.d76be3c76c430p+3",
+        "0x1.bc31c0068e30cp+2"
+      ],
+      "fused": [
+        9,
+        18,
+        5,
+        3,
+        10
+      ],
+      "fused_pack": [
+        9,
+        18,
+        5,
+        3,
+        10
+      ],
+      "gate": true,
+      "gold": [
+        9
+      ],
+      "ordinal": 1132,
+      "positive": false,
+      "second": [
+        18,
+        9,
+        5,
+        10,
+        3
+      ]
+    },
+    {
+      "base": [
+        3,
+        1,
+        10,
+        5,
+        7
+      ],
+      "base_pack": [
+        3,
+        1,
+        10,
+        5,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.2d80bae41f30cp+3",
+        "0x1.264a83dba7b5ep+3"
+      ],
+      "fused": [
+        3,
+        1,
+        10,
+        5,
+        7
+      ],
+      "fused_pack": [
+        3,
+        1,
+        10,
+        5,
+        7
+      ],
+      "gate": false,
+      "gold": [
+        10
+      ],
+      "ordinal": 1225,
+      "positive": false,
+      "second": [
+        3,
+        1,
+        10,
+        5,
+        7
+      ]
+    },
+    {
+      "base": [
+        8,
+        1,
+        19,
+        6,
+        7
+      ],
+      "base_pack": [
+        8,
+        1,
+        19,
+        6,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.0221526c39e4ap+4",
+        "0x1.eef480fd61041p+3"
+      ],
+      "fused": [
+        8,
+        1,
+        19,
+        6,
+        7
+      ],
+      "fused_pack": [
+        8,
+        1,
+        19,
+        6,
+        7
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 1280,
+      "positive": false,
+      "second": [
+        1,
+        8,
+        19,
+        6,
+        7
+      ]
+    },
+    {
+      "base": [
+        7,
+        5,
+        11,
+        14,
+        10
+      ],
+      "base_pack": [
+        7,
+        5,
+        11,
+        14,
+        10
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.5ca0f6ae96bf0p+4",
+        "0x1.3c5751d013de6p+4"
+      ],
+      "fused": [
+        7,
+        5,
+        11,
+        15,
+        13
+      ],
+      "fused_pack": [
+        7,
+        5,
+        11,
+        15,
+        13
+      ],
+      "gate": false,
+      "gold": [
+        7,
+        13
+      ],
+      "ordinal": 1387,
+      "positive": true,
+      "second": [
+        7,
+        15,
+        13,
+        5,
+        11
+      ]
+    },
+    {
+      "base": [
+        13,
+        2,
+        0,
+        7,
+        15
+      ],
+      "base_pack": [
+        13,
+        2,
+        0,
+        7,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.2afd75c870c49p+5",
+        "0x1.cb5343596834bp+4"
+      ],
+      "fused": [
+        13,
+        2,
+        0,
+        7,
+        15
+      ],
+      "fused_pack": [
+        13,
+        2,
+        0,
+        7,
+        15
+      ],
+      "gate": false,
+      "gold": [
+        0,
+        13
+      ],
+      "ordinal": 1445,
+      "positive": true,
+      "second": [
+        13,
+        2,
+        0,
+        7,
+        15
+      ]
+    },
+    {
+      "base": [
+        1,
+        19,
+        17,
+        11,
+        18
+      ],
+      "base_pack": [
+        1,
+        19,
+        17,
+        11,
+        18
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.18d5e46ea2ef6p+4",
+        "0x1.c297764e586e1p+3"
+      ],
+      "fused": [
+        1,
+        19,
+        17,
+        11,
+        18
+      ],
+      "fused_pack": [
+        1,
+        19,
+        17,
+        11,
+        18
+      ],
+      "gate": false,
+      "gold": [
+        1
+      ],
+      "ordinal": 1511,
+      "positive": false,
+      "second": [
+        19,
+        1,
+        17,
+        11,
+        18
+      ]
+    },
+    {
+      "base": [
+        13,
+        4,
+        14,
+        10,
+        15
+      ],
+      "base_pack": [
+        13,
+        4,
+        14,
+        10,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.91a270b7261aep+3",
+        "0x1.916b779fd560ap+3"
+      ],
+      "fused": [
+        13,
+        4,
+        14,
+        10,
+        15
+      ],
+      "fused_pack": [
+        13,
+        4,
+        14,
+        10,
+        15
+      ],
+      "gate": false,
+      "gold": [
+        0
+      ],
+      "ordinal": 1518,
+      "positive": false,
+      "second": [
+        13,
+        4,
+        14,
+        10,
+        15
+      ]
+    },
+    {
+      "base": [
+        12,
+        0,
+        1,
+        11,
+        4
+      ],
+      "base_pack": [
+        12,
+        0,
+        1,
+        11,
+        4
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.a0a20d78335c8p+4",
+        "0x1.476261e739f5ap+4"
+      ],
+      "fused": [
+        12,
+        0,
+        1,
+        11,
+        4
+      ],
+      "fused_pack": [
+        12,
+        0,
+        1,
+        11,
+        4
+      ],
+      "gate": false,
+      "gold": [
+        12,
+        18
+      ],
+      "ordinal": 1545,
+      "positive": true,
+      "second": [
+        12,
+        0,
+        1,
+        11,
+        18
+      ]
+    },
+    {
+      "base": [
+        9,
+        17,
+        13,
+        10,
+        12
+      ],
+      "base_pack": [
+        9,
+        17,
+        13,
+        10,
+        12
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.2b8c88731021ap+4",
+        "0x1.8dcd8107d54dfp+3"
+      ],
+      "fused": [
+        9,
+        17,
+        13,
+        10,
+        12
+      ],
+      "fused_pack": [
+        9,
+        17,
+        13,
+        10,
+        12
+      ],
+      "gate": false,
+      "gold": [
+        9,
+        10
+      ],
+      "ordinal": 1566,
+      "positive": true,
+      "second": [
+        17,
+        9,
+        13,
+        10,
+        12
+      ]
+    },
+    {
+      "base": [
+        14,
+        18,
+        6,
+        11,
+        2
+      ],
+      "base_pack": [
+        14,
+        18,
+        6,
+        11,
+        2
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.ab2f1f0f17f4ep+3",
+        "0x1.326bf81188042p+3"
+      ],
+      "fused": [
+        14,
+        18,
+        6,
+        11,
+        2
+      ],
+      "fused_pack": [
+        14,
+        18,
+        6,
+        11,
+        2
+      ],
+      "gate": false,
+      "gold": [
+        8,
+        14
+      ],
+      "ordinal": 1609,
+      "positive": true,
+      "second": [
+        18,
+        14,
+        6,
+        11,
+        2
+      ]
+    },
+    {
+      "base": [
+        3,
+        19,
+        16,
+        10,
+        15
+      ],
+      "base_pack": [
+        3,
+        19,
+        16,
+        10,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.318f8346c14f1p+3",
+        "0x1.0657fa1a4f25fp+3"
+      ],
+      "fused": [
+        3,
+        19,
+        16,
+        10,
+        15
+      ],
+      "fused_pack": [
+        3,
+        19,
+        16,
+        10,
+        15
+      ],
+      "gate": false,
+      "gold": [
+        16
+      ],
+      "ordinal": 1661,
+      "positive": false,
+      "second": [
+        3,
+        19,
+        16,
+        10,
+        15
+      ]
+    },
+    {
+      "base": [
+        5,
+        11,
+        15,
+        14,
+        13
+      ],
+      "base_pack": [
+        5,
+        11,
+        15,
+        14,
+        13
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.ab2f1f0f17f4ep+3",
+        "0x1.326bf81188042p+3"
+      ],
+      "fused": [
+        5,
+        11,
+        15,
+        14,
+        13
+      ],
+      "fused_pack": [
+        5,
+        11,
+        15,
+        14,
+        13
+      ],
+      "gate": false,
+      "gold": [
+        5
+      ],
+      "ordinal": 1663,
+      "positive": false,
+      "second": [
+        11,
+        5,
+        15,
+        14,
+        13
+      ]
+    },
+    {
+      "base": [
+        3,
+        6,
+        8,
+        12,
+        0
+      ],
+      "base_pack": [
+        3,
+        6,
+        8,
+        12,
+        0
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.55edad6f2c1a7p+4",
+        "0x1.fbe428d999b04p+3"
+      ],
+      "fused": [
+        3,
+        6,
+        8,
+        1,
+        12
+      ],
+      "fused_pack": [
+        3,
+        6,
+        8,
+        1,
+        12
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 1773,
+      "positive": false,
+      "second": [
+        6,
+        3,
+        1,
+        10,
+        2
+      ]
+    },
+    {
+      "base": [
+        5,
+        19,
+        0,
+        7,
+        13
+      ],
+      "base_pack": [
+        5,
+        19,
+        0,
+        7,
+        13
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.a6fdfe36030afp+3",
+        "0x1.58b63886758b7p+3"
+      ],
+      "fused": [
+        5,
+        19,
+        0,
+        7,
+        13
+      ],
+      "fused_pack": [
+        5,
+        19,
+        0,
+        7,
+        13
+      ],
+      "gate": false,
+      "gold": [
+        2,
+        19
+      ],
+      "ordinal": 1870,
+      "positive": true,
+      "second": [
+        19,
+        5,
+        0,
+        7,
+        13
+      ]
+    },
+    {
+      "base": [
+        17,
+        16,
+        0,
+        4,
+        3
+      ],
+      "base_pack": [
+        17,
+        16,
+        0,
+        4,
+        3
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.7ad0830d59b84p+4",
+        "0x1.d85152ba86e4ap+3"
+      ],
+      "fused": [
+        17,
+        16,
+        0,
+        4,
+        3
+      ],
+      "fused_pack": [
+        17,
+        16,
+        0,
+        4,
+        3
+      ],
+      "gate": false,
+      "gold": [
+        17,
+        18
+      ],
+      "ordinal": 1871,
+      "positive": true,
+      "second": [
+        16,
+        17,
+        0,
+        4,
+        3
+      ]
+    },
+    {
+      "base": [
+        7,
+        1,
+        17,
+        19,
+        2
+      ],
+      "base_pack": [
+        7,
+        1,
+        17,
+        19,
+        2
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.4704d533ed838p+4",
+        "0x1.8f1577eaa545fp+2"
+      ],
+      "fused": [
+        7,
+        1,
+        17,
+        6,
+        19
+      ],
+      "fused_pack": [
+        7,
+        1,
+        17,
+        6,
+        19
+      ],
+      "gate": true,
+      "gold": [
+        7,
+        19
+      ],
+      "ordinal": 1907,
+      "positive": true,
+      "second": [
+        1,
+        7,
+        6,
+        14,
+        12
+      ]
+    },
+    {
+      "base": [
+        4,
+        7,
+        8,
+        0,
+        10
+      ],
+      "base_pack": [
+        4,
+        7,
+        8,
+        0,
+        10
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.b14007b02dbb5p+2",
+        "0x1.91bc280b01e24p+2"
+      ],
+      "fused": [
+        4,
+        7,
+        8,
+        0,
+        2
+      ],
+      "fused_pack": [
+        4,
+        7,
+        8,
+        0,
+        2
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 1915,
+      "positive": false,
+      "second": [
+        7,
+        4,
+        8,
+        2,
+        0
+      ]
+    },
+    {
+      "base": [
+        11,
+        6,
+        0,
+        4,
+        7
+      ],
+      "base_pack": [
+        11,
+        6,
+        0,
+        4,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.38644582d29ecp+4",
+        "0x1.236de402e8df1p+4"
+      ],
+      "fused": [
+        11,
+        6,
+        0,
+        4,
+        7
+      ],
+      "fused_pack": [
+        11,
+        6,
+        0,
+        4,
+        7
+      ],
+      "gate": false,
+      "gold": [
+        11
+      ],
+      "ordinal": 1926,
+      "positive": false,
+      "second": [
+        6,
+        11,
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "base": [
+        7,
+        8,
+        16,
+        4,
+        0
+      ],
+      "base_pack": [
+        7,
+        8,
+        16,
+        4,
+        0
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.58b727a7b780bp+3",
+        "0x1.12cee0c8989f9p+3"
+      ],
+      "fused": [
+        7,
+        8,
+        16,
+        4,
+        0
+      ],
+      "fused_pack": [
+        7,
+        8,
+        16,
+        4,
+        0
+      ],
+      "gate": false,
+      "gold": [
+        1,
+        2
+      ],
+      "ordinal": 1967,
+      "positive": true,
+      "second": [
+        8,
+        7,
+        16,
+        4,
+        0
+      ]
+    },
+    {
+      "base": [
+        15,
+        17,
+        6,
+        5,
+        14
+      ],
+      "base_pack": [
+        15,
+        17,
+        6,
+        5,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.38644582d29ecp+4",
+        "0x1.1916e53c51f78p+4"
+      ],
+      "fused": [
+        15,
+        17,
+        6,
+        5,
+        13
+      ],
+      "fused_pack": [
+        15,
+        17,
+        6,
+        5,
+        13
+      ],
+      "gate": false,
+      "gold": [
+        3,
+        15
+      ],
+      "ordinal": 2074,
+      "positive": true,
+      "second": [
+        17,
+        15,
+        6,
+        13,
+        0
+      ]
+    },
+    {
+      "base": [
+        3,
+        12,
+        2,
+        5,
+        13
+      ],
+      "base_pack": [
+        3,
+        12,
+        2,
+        5,
+        13
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.5a6ccf13e2d1fp+4",
+        "0x1.582a50a8c15f7p+4"
+      ],
+      "fused": [
+        3,
+        12,
+        2,
+        5,
+        13
+      ],
+      "fused_pack": [
+        3,
+        12,
+        2,
+        5,
+        13
+      ],
+      "gate": false,
+      "gold": [
+        5,
+        6
+      ],
+      "ordinal": 2164,
+      "positive": true,
+      "second": [
+        12,
+        3,
+        2,
+        5,
+        13
+      ]
+    },
+    {
+      "base": [
+        13,
+        3,
+        1,
+        11,
+        15
+      ],
+      "base_pack": [
+        13,
+        3,
+        1,
+        11,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.85270c586d4b4p+4",
+        "0x1.c68780aec9aa4p+3"
+      ],
+      "fused": [
+        13,
+        3,
+        1,
+        11,
+        15
+      ],
+      "fused_pack": [
+        13,
+        3,
+        1,
+        11,
+        15
+      ],
+      "gate": false,
+      "gold": [
+        12,
+        13
+      ],
+      "ordinal": 2187,
+      "positive": true,
+      "second": [
+        3,
+        13,
+        1,
+        11,
+        15
+      ]
+    },
+    {
+      "base": [
+        14,
+        1,
+        16,
+        7,
+        5
+      ],
+      "base_pack": [
+        14,
+        1,
+        16,
+        7,
+        5
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.eef480fd61041p+3",
+        "0x1.ec3aa716bac08p+3"
+      ],
+      "fused": [
+        14,
+        1,
+        16,
+        7,
+        5
+      ],
+      "fused_pack": [
+        14,
+        1,
+        16,
+        7,
+        5
+      ],
+      "gate": false,
+      "gold": [
+        0,
+        1
+      ],
+      "ordinal": 2197,
+      "positive": true,
+      "second": [
+        14,
+        1,
+        7,
+        16,
+        5
+      ]
+    },
+    {
+      "base": [
+        12,
+        5,
+        17,
+        2,
+        14
+      ],
+      "base_pack": [
+        12,
+        5,
+        17,
+        2,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.d76be3c76c430p+3",
+        "0x1.bc31c0068e30cp+2"
+      ],
+      "fused": [
+        12,
+        5,
+        17,
+        2,
+        4
+      ],
+      "fused_pack": [
+        12,
+        5,
+        17,
+        2,
+        4
+      ],
+      "gate": true,
+      "gold": [
+        3,
+        12
+      ],
+      "ordinal": 2292,
+      "positive": true,
+      "second": [
+        5,
+        12,
+        17,
+        4,
+        2
+      ]
+    },
+    {
+      "base": [
+        6,
+        2,
+        17,
+        5,
+        15
+      ],
+      "base_pack": [
+        6,
+        2,
+        17,
+        5,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.1cb4674634500p+5",
+        "0x1.0fc26ddc15744p+5"
+      ],
+      "fused": [
+        6,
+        2,
+        17,
+        5,
+        15
+      ],
+      "fused_pack": [
+        6,
+        2,
+        17,
+        5,
+        15
+      ],
+      "gate": false,
+      "gold": [
+        5,
+        17
+      ],
+      "ordinal": 2389,
+      "positive": true,
+      "second": [
+        6,
+        2,
+        17,
+        5,
+        15
+      ]
+    },
+    {
+      "base": [
+        4,
+        0,
+        12,
+        14,
+        10
+      ],
+      "base_pack": [
+        4,
+        0,
+        12,
+        14,
+        10
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.9af6ea3816892p+4",
+        "0x1.98dbc466af901p+4"
+      ],
+      "fused": [
+        4,
+        0,
+        12,
+        14,
+        10
+      ],
+      "fused_pack": [
+        4,
+        0,
+        12,
+        14,
+        10
+      ],
+      "gate": false,
+      "gold": [
+        10,
+        12
+      ],
+      "ordinal": 2416,
+      "positive": true,
+      "second": [
+        4,
+        0,
+        12,
+        14,
+        10
+      ]
+    },
+    {
+      "base": [
+        19,
+        11,
+        2,
+        5,
+        15
+      ],
+      "base_pack": [
+        19,
+        11,
+        2,
+        5,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.87366cf308d3ap+3",
+        "0x1.318f8346c14f1p+3"
+      ],
+      "fused": [
+        19,
+        11,
+        5,
+        2,
+        0
+      ],
+      "fused_pack": [
+        19,
+        11,
+        5,
+        2,
+        0
+      ],
+      "gate": false,
+      "gold": [
+        5,
+        19
+      ],
+      "ordinal": 2461,
+      "positive": true,
+      "second": [
+        19,
+        11,
+        0,
+        5,
+        4
+      ]
+    },
+    {
+      "base": [
+        7,
+        9,
+        16,
+        12,
+        13
+      ],
+      "base_pack": [
+        7,
+        9,
+        16,
+        12,
+        13
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.bff9faa287899p+3",
+        "0x1.a2878f66023e9p+3"
+      ],
+      "fused": [
+        7,
+        9,
+        16,
+        12,
+        13
+      ],
+      "fused_pack": [
+        7,
+        9,
+        16,
+        12,
+        13
+      ],
+      "gate": false,
+      "gold": [
+        9
+      ],
+      "ordinal": 2497,
+      "positive": false,
+      "second": [
+        7,
+        9,
+        16,
+        12,
+        13
+      ]
+    },
+    {
+      "base": [
+        12,
+        18,
+        9,
+        16,
+        5
+      ],
+      "base_pack": [
+        12,
+        18,
+        9,
+        16,
+        5
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.5ab6fa1a290b2p+4",
+        "0x1.e35dc1b3b0592p+3"
+      ],
+      "fused": [
+        12,
+        18,
+        9,
+        16,
+        19
+      ],
+      "fused_pack": [
+        12,
+        18,
+        9,
+        16,
+        19
+      ],
+      "gate": false,
+      "gold": [
+        12
+      ],
+      "ordinal": 2523,
+      "positive": false,
+      "second": [
+        18,
+        12,
+        9,
+        19,
+        16
+      ]
+    },
+    {
+      "base": [
+        15,
+        19,
+        9,
+        1,
+        2
+      ],
+      "base_pack": [
+        15,
+        19,
+        9,
+        1,
+        2
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.4b500c03370ddp+4",
+        "0x1.3f824fc34fa86p+4"
+      ],
+      "fused": [
+        19,
+        15,
+        2,
+        9,
+        1
+      ],
+      "fused_pack": [
+        19,
+        15,
+        2,
+        9,
+        1
+      ],
+      "gate": false,
+      "gold": [
+        3,
+        5
+      ],
+      "ordinal": 2528,
+      "positive": true,
+      "second": [
+        19,
+        2,
+        15,
+        9,
+        0
+      ]
+    },
+    {
+      "base": [
+        10,
+        7,
+        8,
+        9,
+        4
+      ],
+      "base_pack": [
+        10,
+        7,
+        8,
+        9,
+        4
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.b9aeb54f8afa8p+4",
+        "0x1.868c49b90bb26p+4"
+      ],
+      "fused": [
+        10,
+        7,
+        8,
+        9,
+        4
+      ],
+      "fused_pack": [
+        10,
+        7,
+        8,
+        9,
+        4
+      ],
+      "gate": false,
+      "gold": [
+        4,
+        10
+      ],
+      "ordinal": 2662,
+      "positive": true,
+      "second": [
+        7,
+        10,
+        8,
+        9,
+        4
+      ]
+    },
+    {
+      "base": [
+        12,
+        4,
+        2,
+        8,
+        3
+      ],
+      "base_pack": [
+        12,
+        4,
+        2,
+        8,
+        3
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.05ec666e58ac9p+4",
+        "0x1.d9d1a6c028345p+3"
+      ],
+      "fused": [
+        12,
+        4,
+        2,
+        8,
+        18
+      ],
+      "fused_pack": [
+        12,
+        4,
+        2,
+        8,
+        18
+      ],
+      "gate": false,
+      "gold": [
+        0
+      ],
+      "ordinal": 2737,
+      "positive": false,
+      "second": [
+        12,
+        4,
+        2,
+        18,
+        8
+      ]
+    },
+    {
+      "base": [
+        13,
+        11,
+        9,
+        1,
+        5
+      ],
+      "base_pack": [
+        13,
+        11,
+        9,
+        1,
+        5
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.7be8c73502ddbp+4",
+        "0x1.61c692661eb22p+4"
+      ],
+      "fused": [
+        13,
+        11,
+        9,
+        12,
+        1
+      ],
+      "fused_pack": [
+        13,
+        11,
+        9,
+        12,
+        1
+      ],
+      "gate": false,
+      "gold": [
+        10,
+        15
+      ],
+      "ordinal": 2768,
+      "positive": true,
+      "second": [
+        11,
+        13,
+        12,
+        2,
+        8
+      ]
+    },
+    {
+      "base": [
+        2,
+        9,
+        19,
+        8,
+        3
+      ],
+      "base_pack": [
+        2,
+        9,
+        19,
+        8,
+        3
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.bffe2c5737624p+4",
+        "0x1.5925d5bffd410p+4"
+      ],
+      "fused": [
+        2,
+        9,
+        19,
+        8,
+        3
+      ],
+      "fused_pack": [
+        2,
+        9,
+        19,
+        8,
+        3
+      ],
+      "gate": false,
+      "gold": [
+        2,
+        9
+      ],
+      "ordinal": 2922,
+      "positive": true,
+      "second": [
+        2,
+        9,
+        19,
+        8,
+        3
+      ]
+    },
+    {
+      "base": [
+        4,
+        19,
+        17,
+        3,
+        1
+      ],
+      "base_pack": [
+        4,
+        19,
+        17,
+        3,
+        1
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.8ca1ce6051b93p+5",
+        "0x1.ac171cecbd793p+4"
+      ],
+      "fused": [
+        4,
+        19,
+        17,
+        6,
+        3
+      ],
+      "fused_pack": [
+        4,
+        19,
+        17,
+        6,
+        3
+      ],
+      "gate": false,
+      "gold": [
+        4
+      ],
+      "ordinal": 3045,
+      "positive": false,
+      "second": [
+        4,
+        19,
+        6,
+        8,
+        17
+      ]
+    },
+    {
+      "base": [
+        5,
+        2,
+        15,
+        12,
+        8
+      ],
+      "base_pack": [
+        5,
+        2,
+        15,
+        12,
+        8
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.3c5751d013de6p+4",
+        "0x1.17eed935a6588p+4"
+      ],
+      "fused": [
+        5,
+        2,
+        15,
+        1,
+        12
+      ],
+      "fused_pack": [
+        5,
+        2,
+        15,
+        1,
+        12
+      ],
+      "gate": false,
+      "gold": [
+        13
+      ],
+      "ordinal": 3097,
+      "positive": false,
+      "second": [
+        5,
+        2,
+        1,
+        15,
+        13
+      ]
+    },
+    {
+      "base": [
+        16,
+        10,
+        19,
+        14,
+        2
+      ],
+      "base_pack": [
+        16,
+        10,
+        19,
+        14,
+        2
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.94d471bf0aae4p+4",
+        "0x1.72112c593413ap+4"
+      ],
+      "fused": [
+        16,
+        10,
+        19,
+        14,
+        2
+      ],
+      "fused_pack": [
+        16,
+        10,
+        19,
+        14,
+        2
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 3152,
+      "positive": false,
+      "second": [
+        16,
+        10,
+        19,
+        14,
+        2
+      ]
+    },
+    {
+      "base": [
+        10,
+        14,
+        3,
+        13,
+        8
+      ],
+      "base_pack": [
+        10,
+        14,
+        3,
+        13,
+        8
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.91a270b7261aep+3",
+        "0x1.916b779fd560ap+3"
+      ],
+      "fused": [
+        10,
+        14,
+        3,
+        13,
+        8
+      ],
+      "fused_pack": [
+        10,
+        14,
+        3,
+        13,
+        8
+      ],
+      "gate": false,
+      "gold": [
+        2,
+        11
+      ],
+      "ordinal": 3183,
+      "positive": true,
+      "second": [
+        10,
+        14,
+        3,
+        13,
+        8
+      ]
+    },
+    {
+      "base": [
+        15,
+        12,
+        0,
+        17,
+        18
+      ],
+      "base_pack": [
+        15,
+        12,
+        0,
+        17,
+        18
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.5d5cc354923c2p+4",
+        "0x1.209ee761b14f6p+4"
+      ],
+      "fused": [
+        12,
+        15,
+        0,
+        17,
+        18
+      ],
+      "fused_pack": [
+        12,
+        15,
+        0,
+        17,
+        18
+      ],
+      "gate": false,
+      "gold": [
+        15,
+        18
+      ],
+      "ordinal": 3264,
+      "positive": true,
+      "second": [
+        12,
+        0,
+        15,
+        17,
+        18
+      ]
+    },
+    {
+      "base": [
+        19,
+        3,
+        2,
+        16,
+        6
+      ],
+      "base_pack": [
+        19,
+        3,
+        2,
+        16,
+        6
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.b587fe838e8c5p+3",
+        "0x1.b0f6ccdb6d5edp+3"
+      ],
+      "fused": [
+        19,
+        3,
+        2,
+        5,
+        16
+      ],
+      "fused_pack": [
+        19,
+        3,
+        2,
+        5,
+        16
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 3271,
+      "positive": false,
+      "second": [
+        3,
+        19,
+        5,
+        13,
+        17
+      ]
+    },
+    {
+      "base": [
+        3,
+        13,
+        12,
+        16,
+        14
+      ],
+      "base_pack": [
+        3,
+        13,
+        12,
+        16,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.58b63886758b7p+3",
+        "0x1.4f88474dfc812p+3"
+      ],
+      "fused": [
+        3,
+        13,
+        12,
+        16,
+        14
+      ],
+      "fused_pack": [
+        3,
+        13,
+        12,
+        16,
+        14
+      ],
+      "gate": false,
+      "gold": [
+        3
+      ],
+      "ordinal": 3304,
+      "positive": false,
+      "second": [
+        13,
+        3,
+        12,
+        16,
+        14
+      ]
+    },
+    {
+      "base": [
+        2,
+        19,
+        18,
+        11,
+        7
+      ],
+      "base_pack": [
+        2,
+        19,
+        18,
+        11,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.16608786f8710p+4",
+        "0x1.0a67d52906df0p+4"
+      ],
+      "fused": [
+        2,
+        19,
+        18,
+        11,
+        7
+      ],
+      "fused_pack": [
+        2,
+        19,
+        18,
+        11,
+        7
+      ],
+      "gate": false,
+      "gold": [
+        2,
+        14
+      ],
+      "ordinal": 3413,
+      "positive": true,
+      "second": [
+        19,
+        2,
+        18,
+        11,
+        7
+      ]
+    },
+    {
+      "base": [
+        8,
+        3,
+        17,
+        12,
+        5
+      ],
+      "base_pack": [
+        8,
+        3,
+        17,
+        12,
+        5
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.6c52a65b0f0e4p+3",
+        "0x1.20ad736ad6adbp+3"
+      ],
+      "fused": [
+        8,
+        3,
+        17,
+        5,
+        12
+      ],
+      "fused_pack": [
+        8,
+        3,
+        17,
+        5,
+        12
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 3435,
+      "positive": false,
+      "second": [
+        3,
+        8,
+        5,
+        19,
+        17
+      ]
+    },
+    {
+      "base": [
+        7,
+        3,
+        0,
+        17,
+        19
+      ],
+      "base_pack": [
+        7,
+        3,
+        0,
+        17,
+        19
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.7f91018db3024p+4",
+        "0x1.93684b87243fap+3"
+      ],
+      "fused": [
+        7,
+        3,
+        0,
+        17,
+        13
+      ],
+      "fused_pack": [
+        7,
+        3,
+        0,
+        17,
+        13
+      ],
+      "gate": false,
+      "gold": [
+        7
+      ],
+      "ordinal": 3450,
+      "positive": false,
+      "second": [
+        7,
+        13,
+        3,
+        0,
+        17
+      ]
+    },
+    {
+      "base": [
+        18,
+        7,
+        13,
+        1,
+        10
+      ],
+      "base_pack": [
+        18,
+        7,
+        13,
+        1,
+        10
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.d8d16794106dap+4",
+        "0x1.5cee242f080aap+4"
+      ],
+      "fused": [
+        18,
+        7,
+        13,
+        1,
+        10
+      ],
+      "fused_pack": [
+        18,
+        7,
+        13,
+        1,
+        10
+      ],
+      "gate": false,
+      "gold": [
+        17,
+        18
+      ],
+      "ordinal": 3504,
+      "positive": true,
+      "second": [
+        7,
+        18,
+        13,
+        1,
+        10
+      ]
+    },
+    {
+      "base": [
+        2,
+        17,
+        16,
+        7,
+        4
+      ],
+      "base_pack": [
+        2,
+        17,
+        16,
+        7,
+        4
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.9d953eb36f788p+4",
+        "0x1.8bc9770717cf2p+4"
+      ],
+      "fused": [
+        2,
+        17,
+        16,
+        6,
+        7
+      ],
+      "fused_pack": [
+        2,
+        17,
+        16,
+        6,
+        7
+      ],
+      "gate": false,
+      "gold": [
+        6,
+        19
+      ],
+      "ordinal": 3541,
+      "positive": true,
+      "second": [
+        17,
+        2,
+        6,
+        18,
+        15
+      ]
+    },
+    {
+      "base": [
+        16,
+        9,
+        0,
+        18,
+        14
+      ],
+      "base_pack": [
+        16,
+        9,
+        0,
+        18,
+        14
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.0b207164d55fcp+4",
+        "0x1.093ed06e6149ep+4"
+      ],
+      "fused": [
+        16,
+        9,
+        0,
+        18,
+        1
+      ],
+      "fused_pack": [
+        16,
+        9,
+        0,
+        18,
+        1
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 3566,
+      "positive": false,
+      "second": [
+        16,
+        9,
+        1,
+        0,
+        18
+      ]
+    },
+    {
+      "base": [
+        17,
+        2,
+        10,
+        7,
+        3
+      ],
+      "base_pack": [
+        17,
+        2,
+        10,
+        7,
+        3
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.0053662080856p+4",
+        "0x1.d2aea86264f63p+3"
+      ],
+      "fused": [
+        10,
+        2,
+        17,
+        4,
+        7
+      ],
+      "fused_pack": [
+        10,
+        2,
+        17,
+        4,
+        7
+      ],
+      "gate": false,
+      "gold": [
+        10
+      ],
+      "ordinal": 3583,
+      "positive": false,
+      "second": [
+        10,
+        4,
+        2,
+        9,
+        12
+      ]
+    },
+    {
+      "base": [
+        15,
+        1,
+        18,
+        16,
+        9
+      ],
+      "base_pack": [
+        15,
+        1,
+        18,
+        16,
+        9
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.4c11d714827fep+4",
+        "0x1.aafdf8a2e3887p+3"
+      ],
+      "fused": [
+        15,
+        1,
+        18,
+        3,
+        16
+      ],
+      "fused_pack": [
+        15,
+        1,
+        18,
+        3,
+        16
+      ],
+      "gate": false,
+      "gold": [
+        1,
+        15
+      ],
+      "ordinal": 3587,
+      "positive": true,
+      "second": [
+        1,
+        15,
+        3,
+        8,
+        18
+      ]
+    },
+    {
+      "base": [
+        3,
+        5,
+        0,
+        17,
+        7
+      ],
+      "base_pack": [
+        3,
+        5,
+        0,
+        17,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.611b0398d51f7p+4",
+        "0x1.0b80b97393850p+4"
+      ],
+      "fused": [
+        3,
+        5,
+        0,
+        18,
+        17
+      ],
+      "fused_pack": [
+        3,
+        5,
+        0,
+        18,
+        17
+      ],
+      "gate": false,
+      "gold": [
+        3,
+        12
+      ],
+      "ordinal": 3664,
+      "positive": true,
+      "second": [
+        5,
+        3,
+        18,
+        0,
+        16
+      ]
+    },
+    {
+      "base": [
+        0,
+        17,
+        13,
+        18,
+        2
+      ],
+      "base_pack": [
+        0,
+        17,
+        13,
+        18,
+        2
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.2afd75c870c49p+5",
+        "0x1.c190e07a76c8cp+3"
+      ],
+      "fused": [
+        0,
+        17,
+        13,
+        18,
+        8
+      ],
+      "fused_pack": [
+        0,
+        17,
+        13,
+        18,
+        8
+      ],
+      "gate": true,
+      "gold": [
+        0
+      ],
+      "ordinal": 3688,
+      "positive": false,
+      "second": [
+        0,
+        17,
+        8,
+        13,
+        18
+      ]
+    },
+    {
+      "base": [
+        1,
+        16,
+        15,
+        18,
+        6
+      ],
+      "base_pack": [
+        1,
+        16,
+        15,
+        18,
+        6
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.f0d906d6fca95p+3",
+        "0x1.cc0e5e0e859b7p+3"
+      ],
+      "fused": [
+        1,
+        16,
+        15,
+        2,
+        18
+      ],
+      "fused_pack": [
+        1,
+        16,
+        15,
+        2,
+        18
+      ],
+      "gate": false,
+      "gold": [
+        2,
+        6
+      ],
+      "ordinal": 3691,
+      "positive": true,
+      "second": [
+        2,
+        1,
+        16,
+        14,
+        15
+      ]
+    },
+    {
+      "base": [
+        9,
+        2,
+        13,
+        19,
+        8
+      ],
+      "base_pack": [
+        9,
+        2,
+        13,
+        19,
+        8
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.8de6c13c25ca7p+4",
+        "0x1.868c49b90bb26p+4"
+      ],
+      "fused": [
+        9,
+        2,
+        13,
+        19,
+        8
+      ],
+      "fused_pack": [
+        9,
+        2,
+        13,
+        19,
+        8
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 3776,
+      "positive": false,
+      "second": [
+        2,
+        9,
+        13,
+        19,
+        8
+      ]
+    },
+    {
+      "base": [
+        9,
+        15,
+        6,
+        3,
+        17
+      ],
+      "base_pack": [
+        9,
+        15,
+        6,
+        3,
+        17
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.3f824fc34fa86p+4",
+        "0x1.2fe76414a5b19p+4"
+      ],
+      "fused": [
+        9,
+        15,
+        6,
+        3,
+        12
+      ],
+      "fused_pack": [
+        9,
+        15,
+        6,
+        3,
+        12
+      ],
+      "gate": false,
+      "gold": [
+        12
+      ],
+      "ordinal": 3779,
+      "positive": false,
+      "second": [
+        15,
+        9,
+        12,
+        6,
+        3
+      ]
+    },
+    {
+      "base": [
+        13,
+        10,
+        2,
+        4,
+        12
+      ],
+      "base_pack": [
+        13,
+        10,
+        2,
+        4,
+        12
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.639aee628e6bdp+3",
+        "0x1.051b254c5ea79p+3"
+      ],
+      "fused": [
+        13,
+        10,
+        2,
+        4,
+        12
+      ],
+      "fused_pack": [
+        13,
+        10,
+        2,
+        4,
+        12
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 3809,
+      "positive": false,
+      "second": [
+        10,
+        13,
+        2,
+        4,
+        12
+      ]
+    },
+    {
+      "base": [
+        14,
+        10,
+        18,
+        17,
+        5
+      ],
+      "base_pack": [
+        14,
+        10,
+        18,
+        17,
+        5
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.d8d16794106dap+4",
+        "0x1.5cee242f080aap+4"
+      ],
+      "fused": [
+        14,
+        10,
+        18,
+        17,
+        5
+      ],
+      "fused_pack": [
+        14,
+        10,
+        18,
+        17,
+        5
+      ],
+      "gate": false,
+      "gold": [
+        14
+      ],
+      "ordinal": 3824,
+      "positive": false,
+      "second": [
+        10,
+        14,
+        18,
+        17,
+        5
+      ]
+    },
+    {
+      "base": [
+        9,
+        3,
+        0,
+        6,
+        5
+      ],
+      "base_pack": [
+        9,
+        3,
+        0,
+        6,
+        5
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.3fb785e3d0180p+4",
+        "0x1.2f87423b18cb7p+4"
+      ],
+      "fused": [
+        9,
+        3,
+        0,
+        6,
+        10
+      ],
+      "fused_pack": [
+        9,
+        3,
+        0,
+        6,
+        10
+      ],
+      "gate": false,
+      "gold": [
+        9,
+        17
+      ],
+      "ordinal": 3842,
+      "positive": true,
+      "second": [
+        3,
+        9,
+        10,
+        0,
+        6
+      ]
+    },
+    {
+      "base": [
+        11,
+        15,
+        16,
+        6,
+        7
+      ],
+      "base_pack": [
+        11,
+        15,
+        16,
+        6,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.28ce7499429d7p+4",
+        "0x1.5c3e4d7d77572p+2"
+      ],
+      "fused": [
+        11,
+        15,
+        16,
+        6,
+        7
+      ],
+      "fused_pack": [
+        11,
+        15,
+        16,
+        6,
+        7
+      ],
+      "gate": true,
+      "gold": [
+        4,
+        11
+      ],
+      "ordinal": 3886,
+      "positive": true,
+      "second": [
+        15,
+        11,
+        16,
+        6,
+        7
+      ]
+    },
+    {
+      "base": [
+        2,
+        0,
+        9,
+        1,
+        3
+      ],
+      "base_pack": [
+        2,
+        0,
+        9,
+        1,
+        3
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.b0f6ccdb6d5edp+3",
+        "0x1.72f6c915336adp+3"
+      ],
+      "fused": [
+        2,
+        0,
+        9,
+        1,
+        3
+      ],
+      "fused_pack": [
+        2,
+        0,
+        9,
+        1,
+        3
+      ],
+      "gate": false,
+      "gold": [
+        1,
+        19
+      ],
+      "ordinal": 4041,
+      "positive": true,
+      "second": [
+        2,
+        0,
+        9,
+        1,
+        3
+      ]
+    },
+    {
+      "base": [
+        6,
+        7,
+        5,
+        15,
+        3
+      ],
+      "base_pack": [
+        6,
+        7,
+        5,
+        15,
+        3
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.2ef5dd380baa0p+4",
+        "0x1.1208cbbdedb73p+4"
+      ],
+      "fused": [
+        6,
+        7,
+        5,
+        15,
+        9
+      ],
+      "fused_pack": [
+        6,
+        7,
+        5,
+        15,
+        9
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 4214,
+      "positive": false,
+      "second": [
+        6,
+        7,
+        9,
+        5,
+        15
+      ]
+    },
+    {
+      "base": [
+        12,
+        16,
+        0,
+        2,
+        10
+      ],
+      "base_pack": [
+        12,
+        16,
+        0,
+        2,
+        10
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.0eaca5c3fbb36p+4",
+        "0x1.88371e3eb2e78p+3"
+      ],
+      "fused": [
+        12,
+        16,
+        0,
+        2,
+        5
+      ],
+      "fused_pack": [
+        12,
+        16,
+        0,
+        2,
+        5
+      ],
+      "gate": false,
+      "gold": [
+        12
+      ],
+      "ordinal": 4291,
+      "positive": false,
+      "second": [
+        16,
+        12,
+        5,
+        0,
+        2
+      ]
+    },
+    {
+      "base": [
+        8,
+        11,
+        9,
+        6,
+        7
+      ],
+      "base_pack": [
+        8,
+        11,
+        9,
+        6,
+        7
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.4c11d714827fep+4",
+        "0x1.ad1780c3b43e8p+3"
+      ],
+      "fused": [
+        8,
+        11,
+        9,
+        18,
+        6
+      ],
+      "fused_pack": [
+        8,
+        11,
+        9,
+        18,
+        6
+      ],
+      "gate": false,
+      "gold": [
+        8
+      ],
+      "ordinal": 4310,
+      "positive": false,
+      "second": [
+        8,
+        11,
+        18,
+        2,
+        14
+      ]
+    },
+    {
+      "base": [
+        4,
+        7,
+        8,
+        12,
+        3
+      ],
+      "base_pack": [
+        4,
+        7,
+        8,
+        12,
+        3
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.d492db8287f0ap+3",
+        "0x1.bff9faa287899p+3"
+      ],
+      "fused": [
+        4,
+        7,
+        8,
+        12,
+        3
+      ],
+      "fused_pack": [
+        4,
+        7,
+        8,
+        12,
+        3
+      ],
+      "gate": false,
+      "gold": [
+        8,
+        16
+      ],
+      "ordinal": 4359,
+      "positive": true,
+      "second": [
+        7,
+        4,
+        8,
+        12,
+        3
+      ]
+    },
+    {
+      "base": [
+        13,
+        14,
+        7,
+        15,
+        19
+      ],
+      "base_pack": [
+        13,
+        14,
+        7,
+        15,
+        19
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.1e292626732c6p+4",
+        "0x1.c449281ed40f6p+3"
+      ],
+      "fused": [
+        13,
+        14,
+        7,
+        15,
+        19
+      ],
+      "fused_pack": [
+        13,
+        14,
+        7,
+        15,
+        19
+      ],
+      "gate": false,
+      "gold": [],
+      "ordinal": 4397,
+      "positive": false,
+      "second": [
+        13,
+        14,
+        7,
+        15,
+        19
+      ]
+    },
+    {
+      "base": [
+        4,
+        18,
+        0,
+        1,
+        6
+      ],
+      "base_pack": [
+        4,
+        18,
+        0,
+        1,
+        6
+      ],
+      "eligible": false,
+      "first_two_scores": [
+        "0x1.ae104399777bcp+3",
+        "0x1.a529c8f33c7c0p+3"
+      ],
+      "fused": [
+        4,
+        18,
+        0,
+        1,
+        6
+      ],
+      "fused_pack": [
+        4,
+        18,
+        0,
+        1,
+        6
+      ],
+      "gate": false,
+      "gold": [
+        18
+      ],
+      "ordinal": 4398,
+      "positive": false,
+      "second": []
+    },
+    {
+      "base": [
+        15,
+        9,
+        13,
+        2,
+        18
+      ],
+      "base_pack": [
+        15,
+        9,
+        13,
+        2,
+        18
+      ],
+      "eligible": false,
+      "first_two_scores": [
+        "0x1.ae104399777bcp+3",
+        "0x1.a529c8f33c7c0p+3"
+      ],
+      "fused": [
+        15,
+        9,
+        13,
+        2,
+        18
+      ],
+      "fused_pack": [
+        15,
+        9,
+        13,
+        2,
+        18
+      ],
+      "gate": false,
+      "gold": [
+        9,
+        19
+      ],
+      "ordinal": 4491,
+      "positive": true,
+      "second": []
+    },
+    {
+      "base": [
+        16,
+        12,
+        17,
+        4,
+        15
+      ],
+      "base_pack": [
+        16,
+        12,
+        17,
+        4,
+        15
+      ],
+      "eligible": true,
+      "first_two_scores": [
+        "0x1.1e292626732c6p+4",
+        "0x1.c123c52f7fa08p+3"
+      ],
+      "fused": [
+        16,
+        12,
+        17,
+        4,
+        15
+      ],
+      "fused_pack": [
+        16,
+        12,
+        17,
+        4,
+        15
+      ],
+      "gate": false,
+      "gold": [
+        7,
+        14
+      ],
+      "ordinal": 4632,
+      "positive": true,
+      "second": [
+        16,
+        12,
+        4,
+        17,
+        15
+      ]
+    }
+  ],
+  "selection": {
+    "component_count": 96,
+    "eligible_groups": 1049,
+    "excluded_components": 112,
+    "selected_groups": [
+      "2hop__647996_551681",
+      "2hop__766973_770570",
+      "2hop__61714_89309",
+      "2hop__8496_21567",
+      "2hop__557743_92763",
+      "2hop__728969_131890",
+      "2hop__763840_144857",
+      "2hop__144317_120065",
+      "2hop__125412_544665",
+      "2hop__640262_122868",
+      "2hop__76402_653666",
+      "2hop__20268_42004",
+      "2hop__150866_11402",
+      "2hop__199216_33564",
+      "2hop__176_51164",
+      "2hop__194469_83289",
+      "2hop__16446_58556",
+      "2hop__80637_19033",
+      "2hop__632161_643449",
+      "2hop__726717_610238",
+      "2hop__75781_512508",
+      "2hop__141365_417697",
+      "2hop__628752_538661",
+      "2hop__68590_27619",
+      "2hop__161273_92673",
+      "2hop__157339_156796",
+      "2hop__35136_35117",
+      "2hop__655505_110949",
+      "2hop__731956_126089",
+      "2hop__818692_113442",
+      "2hop__78756_198548",
+      "2hop__85325_88165",
+      "2hop__159741_161674",
+      "2hop__96414_159054",
+      "2hop__68158_189357",
+      "2hop__286268_97805",
+      "2hop__580231_162399",
+      "2hop__95673_62765",
+      "2hop__23459_35123",
+      "2hop__450600_158262",
+      "2hop__611178_131968",
+      "2hop__391857_162018",
+      "2hop__24697_634490",
+      "2hop__203985_524737",
+      "2hop__96096_78606",
+      "2hop__323534_810083",
+      "2hop__67057_52871",
+      "2hop__123545_47134"
+    ]
+  },
+  "summary": {
+    "baseline": {
+      "any": 41,
+      "both": 13,
+      "extra": 0,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 96,
+      "losses": 0,
+      "negative_pack_changes": 0,
+      "support": 54,
+      "union_support": 54
+    },
+    "eligible_expansion": {
+      "any": 42,
+      "both": 14,
+      "extra": 94,
+      "fused_support": 56,
+      "gains": 3,
+      "logical_queries": 190,
+      "losses": 1,
+      "negative_pack_changes": 26,
+      "support": 56,
+      "union_support": 58
+    },
+    "gate": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 3,
+      "support": 54,
+      "union_support": 54
+    },
+    "hash_0": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 3,
+      "support": 54,
+      "union_support": 54
+    },
+    "hash_1": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 2,
+      "support": 54,
+      "union_support": 54
+    },
+    "hash_2": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 3,
+      "support": 54,
+      "union_support": 54
+    },
+    "hash_3": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 2,
+      "support": 54,
+      "union_support": 54
+    },
+    "hash_4": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 2,
+      "support": 54,
+      "union_support": 54
+    },
+    "hash_5": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 4,
+      "support": 54,
+      "union_support": 54
+    },
+    "hash_6": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 2,
+      "support": 54,
+      "union_support": 54
+    },
+    "hash_7": {
+      "any": 41,
+      "both": 13,
+      "extra": 9,
+      "fused_support": 54,
+      "gains": 0,
+      "logical_queries": 105,
+      "losses": 0,
+      "negative_pack_changes": 2,
+      "support": 54,
+      "union_support": 54
+    }
+  }
+}

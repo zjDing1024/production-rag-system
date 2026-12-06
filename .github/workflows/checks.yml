@@ -121,3 +121,5 @@ jobs:
         run: python -B -m unittest discover -s experiments/musique-full-paired-v1 -p 'test_*.py' -v
       - name: Verify two-pass MuSiQue retrieval controls without dataset download
         run: python -B -m unittest discover -s experiments/musique-expansion-v1 -p 'test_*.py' -v
+      - name: Verify MuSiQue budget gate without external benchmark download
+        run: python -B -m unittest discover -s experiments/musique-gate-v1 -p 'test_*.py' -v

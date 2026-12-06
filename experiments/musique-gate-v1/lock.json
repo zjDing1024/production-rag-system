@@ -1,0 +1,8 @@
+{
+  "../musique-expansion-v1/protocol.lock.json": "496c7ffd82a9a3185b7b2cd10d3a2b0a5ecafaf2860cd22eb872710ec45b33d6",
+  "../musique-expansion-v1/selection.json": "63be1c6fcc2af1cbadafb8834244da1278366a0658c65246ea5bbd053cebe5ad",
+  "../musique-full-paired-v1/selection.json": "0c4d6397f777a690162d6f27fc60c2f2492d7b3d21d6f8e39eca2475a320fb7f",
+  "PROTOCOL.md": "a3eac7fb510f6abd99c11ef88b1706016e0f5b5422e356c53d4d99541ffa0f95",
+  "audit_gate.py": "46683f8d5e4c46567e2bf568d47671a828db1ceb27e0ccacfba6343b01d58006",
+  "selection.json": "5cd3fe39c6eaefef9ef2c091d844f95ed6a9a5399060c76542c6c1ff9eaaa446"
+}
