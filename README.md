@@ -1,5 +1,7 @@
 # production-rag-system
 
+Latest end-to-end diagnostic: [MuSiQue single-query to CPU generation and citations](experiments/musique-e2e-v1/README.md). Two complete-evidence packets still failed citation acceptance.
+
 Latest retrieval decision: [MuSiQue second-query budget and matched controls](experiments/musique-gate-v1/README.md). The gate did not beat the single-query baseline on annotated support coverage.
 
 离线可追溯检索 + 可选本地生成原型。它不是生产级或可靠知识问答系统。

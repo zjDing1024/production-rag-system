@@ -1,0 +1,221 @@
+[
+  {
+    "annotated_packed": 0,
+    "gold": [
+      "r3541-p19",
+      "r3541-p6"
+    ],
+    "ordinal": 3541,
+    "packed": [
+      "r3541-p2",
+      "r3541-p17",
+      "r3541-p16",
+      "r3541-p7",
+      "r3541-p4"
+    ],
+    "packed_chars": 3294,
+    "pair": "2hop__16446_58556",
+    "positive": true,
+    "ranked": [
+      "r3541-p2",
+      "r3541-p17",
+      "r3541-p16",
+      "r3541-p7",
+      "r3541-p4"
+    ],
+    "removed": null,
+    "request_sha256": "3ecd8c85a234006ab6290b6a70753804d32b468e6c35bf87b1df2330298860f4",
+    "variant": "original"
+  },
+  {
+    "annotated_packed": 1,
+    "gold": [
+      "r3583-p10"
+    ],
+    "ordinal": 3583,
+    "packed": [
+      "r3583-p17",
+      "r3583-p2",
+      "r3583-p10",
+      "r3583-p7",
+      "r3583-p3"
+    ],
+    "packed_chars": 2841,
+    "pair": "2hop__16446_58556",
+    "positive": false,
+    "ranked": [
+      "r3583-p17",
+      "r3583-p2",
+      "r3583-p10",
+      "r3583-p7",
+      "r3583-p3"
+    ],
+    "removed": null,
+    "request_sha256": "31990ce645283b28cf4d8aaae248b239f51adfa9fc2b80033818c6070c7f2caf",
+    "variant": "original"
+  },
+  {
+    "annotated_packed": 1,
+    "gold": [
+      "r964-p12",
+      "r964-p8"
+    ],
+    "ordinal": 964,
+    "packed": [
+      "r964-p8",
+      "r964-p10",
+      "r964-p17",
+      "r964-p1",
+      "r964-p19"
+    ],
+    "packed_chars": 1323,
+    "pair": "2hop__391857_162018",
+    "positive": true,
+    "ranked": [
+      "r964-p8",
+      "r964-p10",
+      "r964-p17",
+      "r964-p1",
+      "r964-p19"
+    ],
+    "removed": null,
+    "request_sha256": "a05566200bf8c2c06692d90879de4f8dc465e45ae6898d37207ecb40d7be0d91",
+    "variant": "original"
+  },
+  {
+    "annotated_packed": 1,
+    "gold": [
+      "r821-p10"
+    ],
+    "ordinal": 821,
+    "packed": [
+      "r821-p10",
+      "r821-p0",
+      "r821-p15",
+      "r821-p5",
+      "r821-p13"
+    ],
+    "packed_chars": 1323,
+    "pair": "2hop__391857_162018",
+    "positive": false,
+    "ranked": [
+      "r821-p10",
+      "r821-p0",
+      "r821-p15",
+      "r821-p5",
+      "r821-p13"
+    ],
+    "removed": null,
+    "request_sha256": "1e622b421fa359cd7341cd3f3b1d1bd1d63a89ab58d9b54926241e55b5141b9d",
+    "variant": "original"
+  },
+  {
+    "annotated_packed": 2,
+    "gold": [
+      "r2922-p2",
+      "r2922-p9"
+    ],
+    "ordinal": 2922,
+    "packed": [
+      "r2922-p2",
+      "r2922-p9",
+      "r2922-p19",
+      "r2922-p8",
+      "r2922-p3"
+    ],
+    "packed_chars": 2428,
+    "pair": "2hop__20268_42004",
+    "positive": true,
+    "ranked": [
+      "r2922-p2",
+      "r2922-p9",
+      "r2922-p19",
+      "r2922-p8",
+      "r2922-p3"
+    ],
+    "removed": null,
+    "request_sha256": "c2cf5f66252064758d5179b0333e1f6ab77a6e2089097ee95e2331748202cf07",
+    "variant": "original"
+  },
+  {
+    "annotated_packed": 1,
+    "gold": [
+      "r2922-p2",
+      "r2922-p9"
+    ],
+    "ordinal": 2922,
+    "packed": [
+      "r2922-p9",
+      "r2922-p19",
+      "r2922-p8",
+      "r2922-p3"
+    ],
+    "packed_chars": 1877,
+    "pair": "2hop__20268_42004",
+    "positive": true,
+    "ranked": [
+      "r2922-p2",
+      "r2922-p9",
+      "r2922-p19",
+      "r2922-p8",
+      "r2922-p3"
+    ],
+    "removed": "r2922-p2",
+    "request_sha256": "8d3a297787768660483524ced6c035b2606e034febfd2b1e25ae17ed855410cc",
+    "variant": "drop_support"
+  },
+  {
+    "annotated_packed": 2,
+    "gold": [
+      "r2922-p2",
+      "r2922-p9"
+    ],
+    "ordinal": 2922,
+    "packed": [
+      "r2922-p2",
+      "r2922-p9",
+      "r2922-p8",
+      "r2922-p3"
+    ],
+    "packed_chars": 1939,
+    "pair": "2hop__20268_42004",
+    "positive": true,
+    "ranked": [
+      "r2922-p2",
+      "r2922-p9",
+      "r2922-p19",
+      "r2922-p8",
+      "r2922-p3"
+    ],
+    "removed": "r2922-p19",
+    "request_sha256": "23fe2e461409e7ac83f1211c9590cfec8f884b85c4f2a18729093d02bbd1e513",
+    "variant": "drop_distractor"
+  },
+  {
+    "annotated_packed": 1,
+    "gold": [
+      "r391-p16"
+    ],
+    "ordinal": 391,
+    "packed": [
+      "r391-p16",
+      "r391-p8",
+      "r391-p11",
+      "r391-p3",
+      "r391-p1"
+    ],
+    "packed_chars": 1980,
+    "pair": "2hop__20268_42004",
+    "positive": false,
+    "ranked": [
+      "r391-p16",
+      "r391-p8",
+      "r391-p11",
+      "r391-p3",
+      "r391-p1"
+    ],
+    "removed": null,
+    "request_sha256": "4762a488bd04f050930762f8da66ac0a9190df1ebdcbc37e4075b22dc642ad8b",
+    "variant": "original"
+  }
+]

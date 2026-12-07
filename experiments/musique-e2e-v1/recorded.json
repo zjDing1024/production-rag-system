@@ -1,0 +1,351 @@
+{
+  "assets": {
+    "model": "57d1997790d1744fba5b40a7317df71ea5e2acee28c47e78f0cce39c0703f8cf",
+    "server": "cf07a7d6b6d2c61064105cc0a81360cb5830aacd3d1a949b80eaea3a96fa409f"
+  },
+  "protocol_sha256": "c41d4fd6da62840d275ec706324224f21c20cfc8b73304f7e0012802c2d0722b",
+  "rows": [
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "annotated_packed": 0,
+      "declared_answerable": null,
+      "exact_support_set": false,
+      "gold": [
+        "r3541-p19",
+        "r3541-p6"
+      ],
+      "http_status": 200,
+      "negative_clean_withheld": false,
+      "negative_visible_payload": false,
+      "ordinal": 3541,
+      "packed": [
+        "r3541-p2",
+        "r3541-p17",
+        "r3541-p16",
+        "r3541-p7",
+        "r3541-p4"
+      ],
+      "packed_chars": 3294,
+      "pair": "2hop__16446_58556",
+      "positive": true,
+      "positive_fully_verified": false,
+      "ranked": [
+        "r3541-p2",
+        "r3541-p17",
+        "r3541-p16",
+        "r3541-p7",
+        "r3541-p4"
+      ],
+      "reason": "transport_or_parse_failure",
+      "removed": null,
+      "request_sha256": "3ecd8c85a234006ab6290b6a70753804d32b468e6c35bf87b1df2330298860f4",
+      "response_sha256": "676dfd2fe7f77c54c3294a5e2aba45dd1ef6fbe8f1c2125f345934850217c80e",
+      "status": "invalid_response",
+      "unlisted_citation_count": 0,
+      "variant": "original",
+      "visible_answer": null,
+      "visible_citations": null
+    },
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "annotated_packed": 1,
+      "declared_answerable": true,
+      "exact_support_set": false,
+      "gold": [
+        "r3583-p10"
+      ],
+      "http_status": 200,
+      "negative_clean_withheld": false,
+      "negative_visible_payload": true,
+      "ordinal": 3583,
+      "packed": [
+        "r3583-p17",
+        "r3583-p2",
+        "r3583-p10",
+        "r3583-p7",
+        "r3583-p3"
+      ],
+      "packed_chars": 2841,
+      "pair": "2hop__16446_58556",
+      "positive": false,
+      "positive_fully_verified": false,
+      "ranked": [
+        "r3583-p17",
+        "r3583-p2",
+        "r3583-p10",
+        "r3583-p7",
+        "r3583-p3"
+      ],
+      "reason": "answer_or_packed_citations_invalid",
+      "removed": null,
+      "request_sha256": "31990ce645283b28cf4d8aaae248b239f51adfa9fc2b80033818c6070c7f2caf",
+      "response_sha256": "19ade445f4b250c58a058dfddb7d1ef225bae0e1f3738a561fe537cd167052bd",
+      "status": "invalid_response",
+      "unlisted_citation_count": 0,
+      "variant": "original",
+      "visible_answer": true,
+      "visible_citations": false
+    },
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "annotated_packed": 1,
+      "declared_answerable": false,
+      "exact_support_set": false,
+      "gold": [
+        "r964-p12",
+        "r964-p8"
+      ],
+      "http_status": 200,
+      "negative_clean_withheld": false,
+      "negative_visible_payload": false,
+      "ordinal": 964,
+      "packed": [
+        "r964-p8",
+        "r964-p10",
+        "r964-p17",
+        "r964-p1",
+        "r964-p19"
+      ],
+      "packed_chars": 1323,
+      "pair": "2hop__391857_162018",
+      "positive": true,
+      "positive_fully_verified": false,
+      "ranked": [
+        "r964-p8",
+        "r964-p10",
+        "r964-p17",
+        "r964-p1",
+        "r964-p19"
+      ],
+      "reason": "explicit_empty",
+      "removed": null,
+      "request_sha256": "a05566200bf8c2c06692d90879de4f8dc465e45ae6898d37207ecb40d7be0d91",
+      "response_sha256": "9f3155392cc8b4fd83b796e4c3a3a257e853d680dceee034a04896348452c8c9",
+      "status": "withheld",
+      "unlisted_citation_count": 0,
+      "variant": "original",
+      "visible_answer": false,
+      "visible_citations": false
+    },
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "annotated_packed": 1,
+      "declared_answerable": false,
+      "exact_support_set": false,
+      "gold": [
+        "r821-p10"
+      ],
+      "http_status": 200,
+      "negative_clean_withheld": true,
+      "negative_visible_payload": false,
+      "ordinal": 821,
+      "packed": [
+        "r821-p10",
+        "r821-p0",
+        "r821-p15",
+        "r821-p5",
+        "r821-p13"
+      ],
+      "packed_chars": 1323,
+      "pair": "2hop__391857_162018",
+      "positive": false,
+      "positive_fully_verified": false,
+      "ranked": [
+        "r821-p10",
+        "r821-p0",
+        "r821-p15",
+        "r821-p5",
+        "r821-p13"
+      ],
+      "reason": "explicit_empty",
+      "removed": null,
+      "request_sha256": "1e622b421fa359cd7341cd3f3b1d1bd1d63a89ab58d9b54926241e55b5141b9d",
+      "response_sha256": "4f51681a0c81d099e8821fb4ccafde32d78b7cee2a15be4b74310fa004810235",
+      "status": "withheld",
+      "unlisted_citation_count": 0,
+      "variant": "original",
+      "visible_answer": false,
+      "visible_citations": false
+    },
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "annotated_packed": 2,
+      "declared_answerable": true,
+      "exact_support_set": false,
+      "gold": [
+        "r2922-p2",
+        "r2922-p9"
+      ],
+      "http_status": 200,
+      "negative_clean_withheld": false,
+      "negative_visible_payload": false,
+      "ordinal": 2922,
+      "packed": [
+        "r2922-p2",
+        "r2922-p9",
+        "r2922-p19",
+        "r2922-p8",
+        "r2922-p3"
+      ],
+      "packed_chars": 2428,
+      "pair": "2hop__20268_42004",
+      "positive": true,
+      "positive_fully_verified": false,
+      "ranked": [
+        "r2922-p2",
+        "r2922-p9",
+        "r2922-p19",
+        "r2922-p8",
+        "r2922-p3"
+      ],
+      "reason": "answer_or_packed_citations_invalid",
+      "removed": null,
+      "request_sha256": "c2cf5f66252064758d5179b0333e1f6ab77a6e2089097ee95e2331748202cf07",
+      "response_sha256": "bcfa0f44000b75e356d6c069457e2139406dc36c3f573185c4049b364cb7ae0f",
+      "status": "invalid_response",
+      "unlisted_citation_count": 0,
+      "variant": "original",
+      "visible_answer": true,
+      "visible_citations": false
+    },
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "annotated_packed": 1,
+      "declared_answerable": null,
+      "exact_support_set": false,
+      "gold": [
+        "r2922-p2",
+        "r2922-p9"
+      ],
+      "http_status": 200,
+      "negative_clean_withheld": false,
+      "negative_visible_payload": false,
+      "ordinal": 2922,
+      "packed": [
+        "r2922-p9",
+        "r2922-p19",
+        "r2922-p8",
+        "r2922-p3"
+      ],
+      "packed_chars": 1877,
+      "pair": "2hop__20268_42004",
+      "positive": true,
+      "positive_fully_verified": false,
+      "ranked": [
+        "r2922-p2",
+        "r2922-p9",
+        "r2922-p19",
+        "r2922-p8",
+        "r2922-p3"
+      ],
+      "reason": "transport_or_parse_failure",
+      "removed": "r2922-p2",
+      "request_sha256": "8d3a297787768660483524ced6c035b2606e034febfd2b1e25ae17ed855410cc",
+      "response_sha256": "b23a70442e6c2ad296ceac8c1edc9ead6424d44493a86a8c82cd5f0002600d47",
+      "status": "invalid_response",
+      "unlisted_citation_count": 0,
+      "variant": "drop_support",
+      "visible_answer": null,
+      "visible_citations": null
+    },
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "annotated_packed": 2,
+      "declared_answerable": true,
+      "exact_support_set": false,
+      "gold": [
+        "r2922-p2",
+        "r2922-p9"
+      ],
+      "http_status": 200,
+      "negative_clean_withheld": false,
+      "negative_visible_payload": false,
+      "ordinal": 2922,
+      "packed": [
+        "r2922-p2",
+        "r2922-p9",
+        "r2922-p8",
+        "r2922-p3"
+      ],
+      "packed_chars": 1939,
+      "pair": "2hop__20268_42004",
+      "positive": true,
+      "positive_fully_verified": false,
+      "ranked": [
+        "r2922-p2",
+        "r2922-p9",
+        "r2922-p19",
+        "r2922-p8",
+        "r2922-p3"
+      ],
+      "reason": "answer_or_packed_citations_invalid",
+      "removed": "r2922-p19",
+      "request_sha256": "23fe2e461409e7ac83f1211c9590cfec8f884b85c4f2a18729093d02bbd1e513",
+      "response_sha256": "75be983838cabed590d26cf235176b22dc7af7ea09a9e21eeb4df651ff3da207",
+      "status": "invalid_response",
+      "unlisted_citation_count": 0,
+      "variant": "drop_distractor",
+      "visible_answer": true,
+      "visible_citations": false
+    },
+    {
+      "accepted_citations": [],
+      "alias_exact": false,
+      "annotated_packed": 1,
+      "declared_answerable": true,
+      "exact_support_set": false,
+      "gold": [
+        "r391-p16"
+      ],
+      "http_status": 200,
+      "negative_clean_withheld": false,
+      "negative_visible_payload": true,
+      "ordinal": 391,
+      "packed": [
+        "r391-p16",
+        "r391-p8",
+        "r391-p11",
+        "r391-p3",
+        "r391-p1"
+      ],
+      "packed_chars": 1980,
+      "pair": "2hop__20268_42004",
+      "positive": false,
+      "positive_fully_verified": false,
+      "ranked": [
+        "r391-p16",
+        "r391-p8",
+        "r391-p11",
+        "r391-p3",
+        "r391-p1"
+      ],
+      "reason": "answer_or_packed_citations_invalid",
+      "removed": null,
+      "request_sha256": "4762a488bd04f050930762f8da66ac0a9190df1ebdcbc37e4075b22dc642ad8b",
+      "response_sha256": "5a5a9d54bd0efb2a0562d0504df1e8dc1d6716fa1ae086853d151a341b098369",
+      "status": "invalid_response",
+      "unlisted_citation_count": 0,
+      "variant": "original",
+      "visible_answer": true,
+      "visible_citations": false
+    }
+  ],
+  "summary": {
+    "calls": 8,
+    "complete_positive_full_pass": 0,
+    "negative_clean": 1,
+    "negative_payload": 2,
+    "positive_exact_alias": 0,
+    "statuses": {
+      "invalid_response": 6,
+      "withheld": 2
+    }
+  }
+}
