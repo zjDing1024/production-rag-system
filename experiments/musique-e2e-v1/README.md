@@ -34,6 +34,31 @@ not regenerate answers or reconstruct raw response hashes. The archived
 [plan](plan.json) and [receipt](recorded.json) contain no raw passages,
 answers, arbitrary server strings, local paths, or model weights.
 
+## Download-free walkthrough
+
+From the repository root, with Python 3.11+ and no package installation:
+
+```sh
+python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --case 2922
+python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --json
+```
+
+Start with 2922: the original, removed-support and removed-distractor
+variants share the same ranked IDs but pack 2/2, 1/2 and 2/2 annotations.
+The first and last visibly answered without citations and missed the
+frozen alias match; in the middle case the answer fields are unobserved,
+not known empty, and the alias is not graded. All three were rejected.
+Then compare 964 (benchmark positive, 1/2 packed, clean withhold),
+821 (benchmark insufficient, clean withhold) and 391 (benchmark
+insufficient, visibly uncited and rejected). On the two insufficient
+members, 1/1 counts the annotations remaining for that member, not
+sufficient evidence. Alias diagnostics are not semantic judgments.
+
+The CLI hashes the bundled receipt before reading it. No retrieval,
+prompt reconstruction, server request or rescoring occurs. The
+dataset-based `run.py --check` above is a separate verification level.
+The original receipts and all serving defaults remain unchanged.
+
 ## Actual results
 
 All eight requests returned HTTP 200. This is not answer acceptance:

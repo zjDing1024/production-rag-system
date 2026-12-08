@@ -124,4 +124,6 @@ jobs:
       - name: Verify MuSiQue budget gate without external benchmark download
         run: python -B -m unittest discover -s experiments/musique-gate-v1 -p 'test_*.py' -v
       - name: Verify redacted MuSiQue end-to-end traces without model or dataset
-        run: python -B -m unittest discover -s experiments/musique-e2e-v1 -p 'test_*.py' -v
+        run: |
+          python -B -m unittest discover -s experiments/musique-e2e-v1 -p 'test_*.py' -v
+          python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --case 2922
