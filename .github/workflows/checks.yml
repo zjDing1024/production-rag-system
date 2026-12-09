@@ -127,3 +127,5 @@ jobs:
         run: |
           python -B -m unittest discover -s experiments/musique-e2e-v1 -p 'test_*.py' -v
           python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --case 2922
+      - name: Verify matched MuSiQue JSON schema receipt and outcome separation
+        run: python -B -m unittest discover -s experiments/musique-schema-ab-v1 -p 'test_*.py' -v

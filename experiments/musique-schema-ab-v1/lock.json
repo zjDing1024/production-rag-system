@@ -1,0 +1,15 @@
+{
+  "experiments/local-generation-smoke/sources.json": "2a05c2d85b391f55b26434d77a886e96e5daaab16abe483ce409d1992cf5a750",
+  "experiments/musique-e2e-v1/plan.json": "720875894785e8a42afc3b2312451cea1544563b0dc8aaeee3629b7416b5e98d",
+  "experiments/musique-full-paired-v1/dataset.py": "02a341a4517430a48532afd3c7838942113c8ba8644d33477d89ccf2a27a3c3f",
+  "experiments/musique-full-paired-v1/text_pilot.py": "49978c32b6859d3c1ab74eed336282e763eca350f2cf6c023ba5a13dca73e8de",
+  "experiments/musique-gate-v1/receipt.json": "4d948509e81c5084c528e417fdaf5798656df26669c624516d6e9c6fcff8e4ac",
+  "experiments/musique-schema-ab-v1/PROTOCOL.md": "9136d45f4dde1a1520b61d0f0208517592bc5a8e2ee4aa981207e34a7ffd3c61",
+  "experiments/musique-schema-ab-v1/run.py": "08941f2627f65aa64a767158a74d917a6117b320a4075a75d55bdd8c7cf2d55e",
+  "experiments/postgres-agent-transfer-v1/compare_live.py": "638b5a96e968f3379a9792f4dd04b72c5b37378801e16fdc06273d973079e863",
+  "src/rag_foundation/corpus.py": "7c40082a0eb354ec2e7543f75f49b8eb900d1d23b1d50e5ccdd41219b1adc0c9",
+  "src/rag_foundation/generation.py": "a3aa8cde0881f86ec1a8b48cf823fbc39a0f194d4cc093f0585318b0126e7532",
+  "src/rag_foundation/one_source_answer.py": "7a867c2fb742f5fea1c9f8d3500e55011ec08ce700f91bb79af9fa160d21931b",
+  "src/rag_foundation/retrieval.py": "d62b2aa753f701dc6e51be077bd292a277b5985cf8fa3a9c6c5d7d9e181776f5",
+  "src/rag_foundation/scoped_pipeline.py": "a469d11f1fd6f198b123ccd4344d6b9c2d5cf35a6db708b9e900216e558eeaef"
+}
