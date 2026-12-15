@@ -1,0 +1,248 @@
+{
+  "authored_controls": {
+    "alternative": {
+      "decision": "covered",
+      "missing_from_citations": [],
+      "missing_from_pack": [],
+      "unreviewed_citations": []
+    },
+    "complete": {
+      "decision": "covered",
+      "missing_from_citations": [],
+      "missing_from_pack": [],
+      "unreviewed_citations": []
+    },
+    "distractor_substitution": {
+      "decision": "missing_cited_premise",
+      "missing_from_citations": [
+        "location"
+      ],
+      "missing_from_pack": [],
+      "unreviewed_citations": [
+        "S4"
+      ]
+    },
+    "duplicate": {
+      "decision": "invalid_citations",
+      "missing_from_citations": [
+        "identity",
+        "location"
+      ],
+      "missing_from_pack": [],
+      "unreviewed_citations": []
+    },
+    "missing_from_context": {
+      "decision": "missing_packed_premise",
+      "missing_from_citations": [
+        "location"
+      ],
+      "missing_from_pack": [
+        "location"
+      ],
+      "unreviewed_citations": []
+    },
+    "out_of_pack": {
+      "decision": "invalid_citations",
+      "missing_from_citations": [],
+      "missing_from_pack": [],
+      "unreviewed_citations": [
+        "S5"
+      ]
+    },
+    "unreviewed_extra": {
+      "decision": "covered",
+      "missing_from_citations": [],
+      "missing_from_pack": [],
+      "unreviewed_citations": [
+        "S4"
+      ]
+    }
+  },
+  "input_sha256": {
+    "plan.json": "9d6621c03acf15c5cf7abdbdf3259c60217444277fa49607610c6c56dad0e457",
+    "recorded.json": "622426a706d4c050aaf93b8564e924a3efe0ae9785822681606a16a8aea671cc"
+  },
+  "new_model_calls": 0,
+  "rows": [
+    {
+      "arm": "legacy",
+      "coverage": null,
+      "historical_status": "invalid_response",
+      "ordinal": 3183,
+      "positive": true,
+      "positive_alias_exact": false,
+      "positive_full_pack": false
+    },
+    {
+      "arm": "branched",
+      "coverage": {
+        "decision": "missing_packed_premise",
+        "missing_from_citations": [
+          "p1",
+          "p2"
+        ],
+        "missing_from_pack": [
+          "p1",
+          "p2"
+        ],
+        "unreviewed_citations": [
+          "r3183-p10",
+          "r3183-p13"
+        ]
+      },
+      "historical_status": "answered",
+      "ordinal": 3183,
+      "positive": true,
+      "positive_alias_exact": false,
+      "positive_full_pack": false
+    },
+    {
+      "arm": "branched",
+      "coverage": {
+        "decision": "reviewed_insufficient"
+      },
+      "historical_status": "answered",
+      "ordinal": 1518,
+      "positive": false,
+      "positive_alias_exact": null,
+      "positive_full_pack": null
+    },
+    {
+      "arm": "legacy",
+      "coverage": null,
+      "historical_status": "invalid_response",
+      "ordinal": 1518,
+      "positive": false,
+      "positive_alias_exact": null,
+      "positive_full_pack": null
+    },
+    {
+      "arm": "legacy",
+      "coverage": null,
+      "historical_status": "withheld",
+      "ordinal": 1545,
+      "positive": true,
+      "positive_alias_exact": false,
+      "positive_full_pack": false
+    },
+    {
+      "arm": "branched",
+      "coverage": null,
+      "historical_status": "withheld",
+      "ordinal": 1545,
+      "positive": true,
+      "positive_alias_exact": false,
+      "positive_full_pack": false
+    },
+    {
+      "arm": "branched",
+      "coverage": {
+        "decision": "reviewed_insufficient"
+      },
+      "historical_status": "answered",
+      "ordinal": 543,
+      "positive": false,
+      "positive_alias_exact": null,
+      "positive_full_pack": null
+    },
+    {
+      "arm": "legacy",
+      "coverage": {
+        "decision": "reviewed_insufficient"
+      },
+      "historical_status": "answered",
+      "ordinal": 543,
+      "positive": false,
+      "positive_alias_exact": null,
+      "positive_full_pack": null
+    },
+    {
+      "arm": "legacy",
+      "coverage": {
+        "decision": "covered",
+        "missing_from_citations": [],
+        "missing_from_pack": [],
+        "unreviewed_citations": [
+          "r1445-p15",
+          "r1445-p2",
+          "r1445-p7"
+        ]
+      },
+      "historical_status": "answered",
+      "ordinal": 1445,
+      "positive": true,
+      "positive_alias_exact": false,
+      "positive_full_pack": true
+    },
+    {
+      "arm": "branched",
+      "coverage": {
+        "decision": "covered",
+        "missing_from_citations": [],
+        "missing_from_pack": [],
+        "unreviewed_citations": [
+          "r1445-p15",
+          "r1445-p2",
+          "r1445-p7"
+        ]
+      },
+      "historical_status": "answered",
+      "ordinal": 1445,
+      "positive": true,
+      "positive_alias_exact": false,
+      "positive_full_pack": true
+    },
+    {
+      "arm": "branched",
+      "coverage": {
+        "decision": "reviewed_insufficient"
+      },
+      "historical_status": "answered",
+      "ordinal": 3688,
+      "positive": false,
+      "positive_alias_exact": null,
+      "positive_full_pack": null
+    },
+    {
+      "arm": "legacy",
+      "coverage": {
+        "decision": "reviewed_insufficient"
+      },
+      "historical_status": "answered",
+      "ordinal": 3688,
+      "positive": false,
+      "positive_alias_exact": null,
+      "positive_full_pack": null
+    }
+  ],
+  "summary": {
+    "branched": {
+      "accepted_before": 5,
+      "insufficient_accepted_before": 3,
+      "insufficient_packets": 3,
+      "insufficient_stopped_by_review_label": 3,
+      "invalid_response": 0,
+      "model_withheld": 1,
+      "positive_accepted_before": 2,
+      "positive_covered": 1,
+      "positive_covered_alias_exact": 0,
+      "positive_covered_no_extras": 0,
+      "positive_full_pack": 1,
+      "positive_packets": 3
+    },
+    "legacy": {
+      "accepted_before": 3,
+      "insufficient_accepted_before": 2,
+      "insufficient_packets": 3,
+      "insufficient_stopped_by_review_label": 2,
+      "invalid_response": 2,
+      "model_withheld": 1,
+      "positive_accepted_before": 1,
+      "positive_covered": 1,
+      "positive_covered_alias_exact": 0,
+      "positive_covered_no_extras": 0,
+      "positive_full_pack": 1,
+      "positive_packets": 3
+    }
+  }
+}

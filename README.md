@@ -2,6 +2,8 @@
 
 Start here: `python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --case 2922` displays the recorded three-way comparison without downloading a dataset or model.
 
+Offline attribution check: [cited premise coverage](experiments/cited-premises-v1/README.md) distinguishes all required citations from answer correctness on the 12 frozen MuSiQue receipts. No model download or default change.
+
 Latest controlled generation experiment: [MuSiQue matched JSON Schema A/B](experiments/musique-schema-ab-v1/README.md). 12 CPU calls: branched output shape 6/6 vs 4/6, but grounded positive joint passes stayed 0/3 and no insufficient twin was withheld in either arm.
 
 Latest end-to-end diagnostic: [MuSiQue single-query to CPU generation and citations](experiments/musique-e2e-v1/README.md). Two complete-evidence packets still failed citation acceptance.
