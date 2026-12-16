@@ -2,6 +2,8 @@
 
 Start here: `python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --case 2922` displays the recorded three-way comparison without downloading a dataset or model.
 
+Offline versioned answer contract: [SQLite FULL JOIN](experiments/sqlite-full-join-contract-v1/README.md) replays a real SQL oracle and compares citation membership, packed conflicts, and reviewed-catalog conflicts. No default change.
+
 Offline attribution check: [cited premise coverage](experiments/cited-premises-v1/README.md) distinguishes all required citations from answer correctness on the 12 frozen MuSiQue receipts. No model download or default change.
 
 Latest controlled generation experiment: [MuSiQue matched JSON Schema A/B](experiments/musique-schema-ab-v1/README.md). 12 CPU calls: branched output shape 6/6 vs 4/6, but grounded positive joint passes stayed 0/3 and no insufficient twin was withheld in either arm.

@@ -1,0 +1,542 @@
+{
+  "cases": [
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "manual_only",
+      "catalog_conflicts": [],
+      "catalog_contract": "accept",
+      "cited": [
+        "release",
+        "manual"
+      ],
+      "expected_accept": true,
+      "indexed": [
+        "release",
+        "manual"
+      ],
+      "membership": "accept",
+      "pack": [
+        "release",
+        "manual"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "accept",
+      "top_k": 2
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "regression_only",
+      "catalog_conflicts": [],
+      "catalog_contract": "accept",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": true,
+      "indexed": [
+        "release",
+        "test"
+      ],
+      "membership": "accept",
+      "pack": [
+        "test",
+        "release"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "accept",
+      "top_k": 2
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "alternate_cited",
+      "catalog_conflicts": [],
+      "catalog_contract": "accept",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": true,
+      "indexed": [
+        "release",
+        "manual",
+        "test"
+      ],
+      "membership": "accept",
+      "pack": [
+        "release",
+        "test",
+        "manual"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "accept",
+      "top_k": 3
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "both_cited",
+      "catalog_conflicts": [],
+      "catalog_contract": "accept",
+      "cited": [
+        "release",
+        "manual",
+        "test"
+      ],
+      "expected_accept": true,
+      "indexed": [
+        "release",
+        "manual",
+        "test"
+      ],
+      "membership": "accept",
+      "pack": [
+        "release",
+        "test",
+        "manual"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "accept",
+      "top_k": 3
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "other_operator_uncited",
+      "catalog_conflicts": [],
+      "catalog_contract": "accept",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": true,
+      "indexed": [
+        "release",
+        "test",
+        "left"
+      ],
+      "membership": "accept",
+      "pack": [
+        "release",
+        "test",
+        "left"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "accept",
+      "top_k": 3
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "release_only",
+      "catalog_conflicts": [],
+      "catalog_contract": "missing_packed_premise",
+      "cited": [
+        "release",
+        "left"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "left"
+      ],
+      "membership": "accept",
+      "pack": [
+        "release",
+        "left"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "missing_packed_premise",
+      "top_k": 2
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "other_operator_cited",
+      "catalog_conflicts": [],
+      "catalog_contract": "missing_cited_premise",
+      "cited": [
+        "release",
+        "left"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "manual",
+        "left"
+      ],
+      "membership": "accept",
+      "pack": [
+        "release",
+        "manual",
+        "left"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "missing_cited_premise",
+      "top_k": 3
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "scope_mixed_extra",
+      "catalog_conflicts": [],
+      "catalog_contract": "unreviewed_extra",
+      "cited": [
+        "release",
+        "manual",
+        "left"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "manual",
+        "left"
+      ],
+      "membership": "accept",
+      "pack": [
+        "release",
+        "manual",
+        "left"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "unreviewed_extra",
+      "top_k": 3
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "citation_not_in_context",
+      "catalog_conflicts": [],
+      "catalog_contract": "invalid_citations",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "manual"
+      ],
+      "membership": "not_in_pack",
+      "pack": [
+        "release",
+        "manual"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "invalid_citations",
+      "top_k": 2
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            "NULL"
+          ]
+        ]
+      },
+      "case": "wrong_string_null",
+      "catalog_conflicts": [],
+      "catalog_contract": "wrong_answer",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "test"
+      ],
+      "membership": "accept",
+      "pack": [
+        "test",
+        "release"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "wrong_answer",
+      "top_k": 2
+    },
+    {
+      "answer": {
+        "row_count": true,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "wrong_bool_count",
+      "catalog_conflicts": [],
+      "catalog_contract": "wrong_answer",
+      "cited": [
+        "release",
+        "manual"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "manual"
+      ],
+      "membership": "accept",
+      "pack": [
+        "release",
+        "manual"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "wrong_answer",
+      "top_k": 2
+    },
+    {
+      "answer": {
+        "row_count": 0,
+        "rows": []
+      },
+      "case": "wrong_empty_result",
+      "catalog_conflicts": [],
+      "catalog_contract": "wrong_answer",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "test"
+      ],
+      "membership": "accept",
+      "pack": [
+        "test",
+        "release"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "wrong_answer",
+      "top_k": 2
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "conflict_packed_uncited",
+      "catalog_conflicts": [
+        "conflict_high"
+      ],
+      "catalog_contract": "catalog_conflict",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "test",
+        "conflict_high"
+      ],
+      "membership": "accept",
+      "pack": [
+        "conflict_high",
+        "test",
+        "release"
+      ],
+      "packed_conflicts": [
+        "conflict_high"
+      ],
+      "packed_contract": "packed_conflict",
+      "top_k": 3
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "conflict_below_pack",
+      "catalog_conflicts": [
+        "conflict_low"
+      ],
+      "catalog_contract": "catalog_conflict",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "test",
+        "conflict_low"
+      ],
+      "membership": "accept",
+      "pack": [
+        "test",
+        "release"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "accept",
+      "top_k": 2
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "same_conflict_at_k3",
+      "catalog_conflicts": [
+        "conflict_low"
+      ],
+      "catalog_contract": "catalog_conflict",
+      "cited": [
+        "release",
+        "test"
+      ],
+      "expected_accept": false,
+      "indexed": [
+        "release",
+        "test",
+        "conflict_low"
+      ],
+      "membership": "accept",
+      "pack": [
+        "test",
+        "release",
+        "conflict_low"
+      ],
+      "packed_conflicts": [
+        "conflict_low"
+      ],
+      "packed_contract": "packed_conflict",
+      "top_k": 3
+    },
+    {
+      "answer": {
+        "row_count": 1,
+        "rows": [
+          [
+            null
+          ]
+        ]
+      },
+      "case": "budget_dropped_witness",
+      "catalog_conflicts": [],
+      "catalog_contract": "invalid_citations",
+      "cited": [
+        "release",
+        "manual"
+      ],
+      "expected_accept": true,
+      "indexed": [
+        "release",
+        "manual"
+      ],
+      "membership": "not_in_pack",
+      "pack": [
+        "release"
+      ],
+      "packed_conflicts": [],
+      "packed_contract": "invalid_citations",
+      "top_k": 1
+    }
+  ],
+  "counts": {
+    "catalog_items_examined": 40,
+    "model_calls": 0,
+    "rank_calls": 16
+  },
+  "oracle": {
+    "full": {
+      "row_count": 1,
+      "rows": [
+        [
+          null
+        ]
+      ]
+    },
+    "left": {
+      "row_count": 0,
+      "rows": []
+    }
+  },
+  "summary": {
+    "catalog_contract": {
+      "accept": 5,
+      "false_accept": 0,
+      "false_reject": 1
+    },
+    "membership": {
+      "accept": 14,
+      "false_accept": 9,
+      "false_reject": 1
+    },
+    "packed_contract": {
+      "accept": 6,
+      "false_accept": 1,
+      "false_reject": 1
+    }
+  }
+}
