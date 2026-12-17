@@ -396,3 +396,5 @@ cmp results/service-development.json build/service-development.json
 4 条根/虚拟范围证据可支持预期值，成员级或仅说明“需显式设置”的材料不支持数字默认值。
 这是来源范围与证据支持审计，不运行 Cargo，不修改默认检索。
 [实验说明](experiments/cargo-resolver-v1/README.md) · [逐行结果](experiments/cargo-resolver-v1/summary.json)
+
+**Scope coverage replay:** [Frozen top-2 vs. paginated scope verification](experiments/snapshot-scope-v1/README.md). Checks whether a bounded scan actually finished without changing serving defaults.

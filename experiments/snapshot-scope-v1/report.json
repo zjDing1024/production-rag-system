@@ -1,0 +1,446 @@
+{
+  "cases": [
+    {
+      "candidate": "renamed_parent",
+      "case": "agree",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "consistent",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 3,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": true,
+        "expected_count": 3,
+        "observed_count": 3,
+        "observed_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "pages": 2,
+        "reason": "exhausted",
+        "reviewed_count": 3,
+        "status": "consistent"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "conflict",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "conflict",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": 2,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "reviewed_value_conflict",
+        "reviewed_count": 3,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "conflict",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": true,
+        "expected_count": 3,
+        "observed_count": 3,
+        "observed_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "pages": 2,
+        "reason": "exhausted",
+        "reviewed_count": 3,
+        "status": "conflict"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "budget",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "unknown",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": null,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "scope_scan_limit",
+        "reviewed_count": null,
+        "scope_scan_complete": false,
+        "semantic_support": "unverified",
+        "status": "unknown",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": false,
+        "expected_count": 3,
+        "observed_count": 2,
+        "observed_ids": [
+          "a",
+          "b"
+        ],
+        "pages": 1,
+        "reason": "page_budget",
+        "reviewed_count": 2,
+        "status": "unknown"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "unreviewed",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "unknown",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": null,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "missing_reviewed_claim",
+        "reviewed_count": 2,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "unknown",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": true,
+        "expected_count": 3,
+        "observed_count": 3,
+        "observed_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "pages": 2,
+        "reason": "missing_review",
+        "reviewed_count": 2,
+        "status": "unknown"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "duplicate",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "unknown",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 3,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": false,
+        "expected_count": 3,
+        "observed_count": 2,
+        "observed_ids": [
+          "a",
+          "b"
+        ],
+        "pages": 2,
+        "reason": "invalid_membership",
+        "reviewed_count": 2,
+        "status": "unknown"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "missing",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "unknown",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 3,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": false,
+        "expected_count": 3,
+        "observed_count": 2,
+        "observed_ids": [
+          "a",
+          "b"
+        ],
+        "pages": 2,
+        "reason": "manifest_mismatch",
+        "reviewed_count": 2,
+        "status": "unknown"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "new_snapshot",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "unknown",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": 2,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "reviewed_value_conflict",
+        "reviewed_count": 3,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "conflict",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": false,
+        "expected_count": 3,
+        "observed_count": 2,
+        "observed_ids": [
+          "a",
+          "b"
+        ],
+        "pages": 2,
+        "reason": "snapshot_changed",
+        "reviewed_count": 2,
+        "status": "unknown"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "cursor_cycle",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "unknown",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 3,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": false,
+        "expected_count": 3,
+        "observed_count": 3,
+        "observed_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "pages": 2,
+        "reason": "repeated_cursor",
+        "reviewed_count": 3,
+        "status": "unknown"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "wrong_scope",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "unknown",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 3,
+        "matched_ids": [
+          "a",
+          "b",
+          "c"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 3,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": false,
+        "expected_count": 3,
+        "observed_count": 2,
+        "observed_ids": [
+          "a",
+          "b"
+        ],
+        "pages": 2,
+        "reason": "invalid_membership",
+        "reviewed_count": 2,
+        "status": "unknown"
+      }
+    },
+    {
+      "candidate": "renamed_parent",
+      "case": "out_of_scope",
+      "cited": [
+        "a",
+        "b"
+      ],
+      "expected": "consistent",
+      "pack": [
+        "a",
+        "b"
+      ],
+      "pack_only": "consistent",
+      "preflight": {
+        "distinct_value_count": 1,
+        "matched_count": 2,
+        "matched_ids": [
+          "a",
+          "b"
+        ],
+        "reason": "reviewed_values_agree",
+        "reviewed_count": 2,
+        "scope_scan_complete": true,
+        "semantic_support": "unverified",
+        "status": "consistent",
+        "trust_boundary": "operator_reviewed_catalog",
+        "unassigned_ids": []
+      },
+      "snapshot": {
+        "enumeration_complete": true,
+        "expected_count": 2,
+        "observed_count": 2,
+        "observed_ids": [
+          "a",
+          "b"
+        ],
+        "pages": 1,
+        "reason": "exhausted",
+        "reviewed_count": 2,
+        "status": "consistent"
+      }
+    }
+  ],
+  "model_calls": 0,
+  "oracle": {
+    "0/0": "renamed_parent",
+    "0/1": "parent",
+    "1/0": "renamed_parent",
+    "1/1": "renamed_parent"
+  },
+  "rankings": 10,
+  "sqlite": "3.55.0"
+}
