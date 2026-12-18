@@ -398,3 +398,5 @@ cmp results/service-development.json build/service-development.json
 [实验说明](experiments/cargo-resolver-v1/README.md) · [逐行结果](experiments/cargo-resolver-v1/summary.json)
 
 **Scope coverage replay:** [Frozen top-2 vs. paginated scope verification](experiments/snapshot-scope-v1/README.md). Checks whether a bounded scan actually finished without changing serving defaults.
+
+**Persistent snapshot replay:** [SQLite WAL page consistency](experiments/sqlite-wal-scope-v1/README.md) tests real transaction boundaries and a deliberately mislabeled page.

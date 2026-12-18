@@ -1,0 +1,311 @@
+{
+  "cases": {
+    "added_conflict": [
+      {
+        "actual_page_revisions": [
+          1,
+          1
+        ],
+        "empty_page_revision": 1,
+        "empty_page_size": 0,
+        "first_snapshot": 1,
+        "head": 2,
+        "outcomes": {
+          "as_of": "released",
+          "latest": "stale"
+        },
+        "receipt": {
+          "enumeration_complete": true,
+          "expected_count": 3,
+          "observed_count": 3,
+          "observed_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "pages": 2,
+          "reason": "exhausted",
+          "reviewed_count": 3,
+          "status": "consistent"
+        },
+        "render_stub_calls": [
+          "as_of"
+        ],
+        "strategy": "pinned"
+      },
+      {
+        "actual_page_revisions": [
+          1,
+          2
+        ],
+        "empty_page_revision": 2,
+        "empty_page_size": 0,
+        "first_snapshot": 1,
+        "head": 2,
+        "outcomes": {
+          "as_of": "unknown",
+          "latest": "unknown"
+        },
+        "receipt": {
+          "enumeration_complete": false,
+          "expected_count": 3,
+          "observed_count": 2,
+          "observed_ids": [
+            "a",
+            "b"
+          ],
+          "pages": 2,
+          "reason": "snapshot_changed",
+          "reviewed_count": 2,
+          "status": "unknown"
+        },
+        "render_stub_calls": [],
+        "strategy": "mixed"
+      },
+      {
+        "actual_page_revisions": [
+          1,
+          2
+        ],
+        "empty_page_revision": 2,
+        "empty_page_size": 0,
+        "first_snapshot": 1,
+        "head": 2,
+        "outcomes": {
+          "as_of": "conflict",
+          "latest": "conflict"
+        },
+        "receipt": {
+          "enumeration_complete": true,
+          "expected_count": 3,
+          "observed_count": 3,
+          "observed_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "pages": 2,
+          "reason": "exhausted",
+          "reviewed_count": 3,
+          "status": "conflict"
+        },
+        "render_stub_calls": [],
+        "strategy": "relabel"
+      },
+      {
+        "actual_page_revisions": [
+          2,
+          2
+        ],
+        "empty_page_revision": 2,
+        "empty_page_size": 0,
+        "first_snapshot": 2,
+        "head": 2,
+        "outcomes": {
+          "as_of": "conflict",
+          "latest": "conflict"
+        },
+        "receipt": {
+          "enumeration_complete": true,
+          "expected_count": 3,
+          "observed_count": 3,
+          "observed_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "pages": 2,
+          "reason": "exhausted",
+          "reviewed_count": 3,
+          "status": "conflict"
+        },
+        "render_stub_calls": [],
+        "strategy": "fresh"
+      },
+      {
+        "actual_page_revisions": [
+          1
+        ],
+        "empty_page_revision": 2,
+        "empty_page_size": 0,
+        "first_snapshot": 1,
+        "head": 2,
+        "outcomes": {
+          "as_of": "unknown",
+          "latest": "unknown"
+        },
+        "receipt": {
+          "enumeration_complete": false,
+          "expected_count": 3,
+          "observed_count": 2,
+          "observed_ids": [
+            "a",
+            "b"
+          ],
+          "pages": 1,
+          "reason": "page_budget",
+          "reviewed_count": 2,
+          "status": "unknown"
+        },
+        "render_stub_calls": [],
+        "strategy": "budget"
+      }
+    ],
+    "removed_conflict": [
+      {
+        "actual_page_revisions": [
+          1,
+          1
+        ],
+        "empty_page_revision": 1,
+        "empty_page_size": 0,
+        "first_snapshot": 1,
+        "head": 2,
+        "outcomes": {
+          "as_of": "conflict",
+          "latest": "conflict"
+        },
+        "receipt": {
+          "enumeration_complete": true,
+          "expected_count": 3,
+          "observed_count": 3,
+          "observed_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "pages": 2,
+          "reason": "exhausted",
+          "reviewed_count": 3,
+          "status": "conflict"
+        },
+        "render_stub_calls": [],
+        "strategy": "pinned"
+      },
+      {
+        "actual_page_revisions": [
+          1,
+          2
+        ],
+        "empty_page_revision": 2,
+        "empty_page_size": 0,
+        "first_snapshot": 1,
+        "head": 2,
+        "outcomes": {
+          "as_of": "unknown",
+          "latest": "unknown"
+        },
+        "receipt": {
+          "enumeration_complete": false,
+          "expected_count": 3,
+          "observed_count": 2,
+          "observed_ids": [
+            "a",
+            "b"
+          ],
+          "pages": 2,
+          "reason": "snapshot_changed",
+          "reviewed_count": 2,
+          "status": "unknown"
+        },
+        "render_stub_calls": [],
+        "strategy": "mixed"
+      },
+      {
+        "actual_page_revisions": [
+          1,
+          2
+        ],
+        "empty_page_revision": 2,
+        "empty_page_size": 0,
+        "first_snapshot": 1,
+        "head": 2,
+        "outcomes": {
+          "as_of": "released",
+          "latest": "stale"
+        },
+        "receipt": {
+          "enumeration_complete": true,
+          "expected_count": 3,
+          "observed_count": 3,
+          "observed_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "pages": 2,
+          "reason": "exhausted",
+          "reviewed_count": 3,
+          "status": "consistent"
+        },
+        "render_stub_calls": [
+          "as_of"
+        ],
+        "strategy": "relabel"
+      },
+      {
+        "actual_page_revisions": [
+          2,
+          2
+        ],
+        "empty_page_revision": 2,
+        "empty_page_size": 0,
+        "first_snapshot": 2,
+        "head": 2,
+        "outcomes": {
+          "as_of": "released",
+          "latest": "released"
+        },
+        "receipt": {
+          "enumeration_complete": true,
+          "expected_count": 3,
+          "observed_count": 3,
+          "observed_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "pages": 2,
+          "reason": "exhausted",
+          "reviewed_count": 3,
+          "status": "consistent"
+        },
+        "render_stub_calls": [
+          "as_of",
+          "latest"
+        ],
+        "strategy": "fresh"
+      },
+      {
+        "actual_page_revisions": [
+          1
+        ],
+        "empty_page_revision": 2,
+        "empty_page_size": 0,
+        "first_snapshot": 1,
+        "head": 2,
+        "outcomes": {
+          "as_of": "unknown",
+          "latest": "unknown"
+        },
+        "receipt": {
+          "enumeration_complete": false,
+          "expected_count": 3,
+          "observed_count": 2,
+          "observed_ids": [
+            "a",
+            "b"
+          ],
+          "pages": 1,
+          "reason": "page_budget",
+          "reviewed_count": 2,
+          "status": "unknown"
+        },
+        "render_stub_calls": [],
+        "strategy": "budget"
+      }
+    ]
+  },
+  "model_calls": 0,
+  "sqlite": "3.55.0"
+}
