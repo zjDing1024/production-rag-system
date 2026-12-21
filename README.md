@@ -1,5 +1,7 @@
 # production-rag-system
 
+Offline bibliographic attribution: [edition, date role and conflicting sources](experiments/bibliographic-scope-v1/README.md). Reproduce ten controls without a model or source download.
+
 Start here: `python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --case 2922` displays the recorded three-way comparison without downloading a dataset or model.
 
 Offline versioned answer contract: [SQLite FULL JOIN](experiments/sqlite-full-join-contract-v1/README.md) replays a real SQL oracle and compares citation membership, packed conflicts, and reviewed-catalog conflicts. No default change.

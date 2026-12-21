@@ -1,0 +1,73 @@
+{
+  "preface": {
+    "status": "answer",
+    "years": [
+      1590
+    ],
+    "citations": [
+      "J1"
+    ]
+  },
+  "blocks": {
+    "status": "answer",
+    "years": [
+      1672
+    ],
+    "citations": [
+      "K1",
+      "K2"
+    ]
+  },
+  "unknown-impression": {
+    "status": "source_unknown",
+    "years": [],
+    "citations": [
+      "K3"
+    ]
+  },
+  "ambiguous-holding": {
+    "status": "clarify",
+    "years": [],
+    "citations": []
+  },
+  "ambiguous-date": {
+    "status": "clarify",
+    "years": [],
+    "citations": []
+  },
+  "missing-impression": {
+    "status": "missing",
+    "years": [],
+    "citations": []
+  },
+  "scoped-nomination": {
+    "status": "answer",
+    "years": [
+      1593
+    ],
+    "citations": [
+      "N1"
+    ]
+  },
+  "disagreement": {
+    "status": "conflict",
+    "years": [
+      1593,
+      1596
+    ],
+    "citations": [
+      "J2",
+      "N2"
+    ]
+  },
+  "lost-unknown": {
+    "status": "incomplete",
+    "years": [],
+    "citations": []
+  },
+  "lost-contrary": {
+    "status": "incomplete",
+    "years": [],
+    "citations": []
+  }
+}

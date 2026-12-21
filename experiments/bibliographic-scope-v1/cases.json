@@ -1,0 +1,156 @@
+{
+  "catalog": [
+    {
+      "id": "J1",
+      "title": "本草纲目",
+      "holding": "ndl-jinling",
+      "role": "preface",
+      "year": 1590,
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000039-I1287082"
+    },
+    {
+      "id": "K1",
+      "title": "本草纲目",
+      "holding": "ndl-157-42",
+      "role": "block_edition",
+      "year": 1672,
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000007558017"
+    },
+    {
+      "id": "K2",
+      "title": "本草纲目",
+      "holding": "ndl-157-42",
+      "role": "block_edition",
+      "year": 1672,
+      "url": "https://www.ndl.go.jp/nature/11"
+    },
+    {
+      "id": "K3",
+      "title": "本草纲目",
+      "holding": "ndl-157-42",
+      "role": "impression",
+      "year": null,
+      "url": "https://www.ndl.go.jp/nature/11"
+    },
+    {
+      "id": "N1",
+      "title": "本草纲目",
+      "holding": "cacms-nominated",
+      "role": "edition",
+      "year": 1593,
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/china_materia_medica.pdf#page=2"
+    },
+    {
+      "id": "N2",
+      "title": "本草纲目",
+      "holding": "work",
+      "role": "first_publication",
+      "year": 1593,
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/china_materia_medica.pdf#page=7"
+    },
+    {
+      "id": "J2",
+      "title": "本草纲目",
+      "holding": "work",
+      "role": "first_publication",
+      "year": 1596,
+      "url": "https://www.ndl.go.jp/en/nature/11"
+    }
+  ],
+  "cases": [
+    {
+      "id": "preface",
+      "request": {
+        "title": "本草纲目",
+        "holding": "ndl-jinling",
+        "role": "preface"
+      },
+      "omit": []
+    },
+    {
+      "id": "blocks",
+      "request": {
+        "title": "本草纲目",
+        "holding": "ndl-157-42",
+        "role": "block_edition"
+      },
+      "omit": []
+    },
+    {
+      "id": "unknown-impression",
+      "request": {
+        "title": "本草纲目",
+        "holding": "ndl-157-42",
+        "role": "impression"
+      },
+      "omit": []
+    },
+    {
+      "id": "ambiguous-holding",
+      "request": {
+        "title": "本草纲目",
+        "holding": null,
+        "role": "block_edition"
+      },
+      "omit": []
+    },
+    {
+      "id": "ambiguous-date",
+      "request": {
+        "title": "本草纲目",
+        "holding": "ndl-157-42",
+        "role": null
+      },
+      "omit": []
+    },
+    {
+      "id": "missing-impression",
+      "request": {
+        "title": "本草纲目",
+        "holding": "ndl-jinling",
+        "role": "impression"
+      },
+      "omit": []
+    },
+    {
+      "id": "scoped-nomination",
+      "request": {
+        "title": "本草纲目",
+        "holding": "cacms-nominated",
+        "role": "edition"
+      },
+      "omit": []
+    },
+    {
+      "id": "disagreement",
+      "request": {
+        "title": "本草纲目",
+        "holding": "work",
+        "role": "first_publication"
+      },
+      "omit": []
+    },
+    {
+      "id": "lost-unknown",
+      "request": {
+        "title": "本草纲目",
+        "holding": "ndl-157-42",
+        "role": "impression"
+      },
+      "omit": [
+        "K3"
+      ]
+    },
+    {
+      "id": "lost-contrary",
+      "request": {
+        "title": "本草纲目",
+        "holding": "work",
+        "role": "first_publication"
+      },
+      "omit": [
+        "J2"
+      ]
+    }
+  ]
+}

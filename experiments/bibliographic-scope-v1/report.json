@@ -1,0 +1,424 @@
+{
+  "case_count": 10,
+  "model_calls": 0,
+  "orders": {
+    "forward": {
+      "cases": {
+        "ambiguous-date": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "clarify",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "ambiguous-holding": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "clarify",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "blocks": {
+          "scoped": {
+            "citations": [
+              "K1",
+              "K2"
+            ],
+            "exact": true,
+            "status": "answer",
+            "years": [
+              1672
+            ]
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "disagreement": {
+          "scoped": {
+            "citations": [
+              "J2",
+              "N2"
+            ],
+            "exact": true,
+            "status": "conflict",
+            "years": [
+              1593,
+              1596
+            ]
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "lost-contrary": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "incomplete",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "lost-unknown": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "incomplete",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "missing-impression": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "missing",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "preface": {
+          "scoped": {
+            "citations": [
+              "J1"
+            ],
+            "exact": true,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": true,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "scoped-nomination": {
+          "scoped": {
+            "citations": [
+              "N1"
+            ],
+            "exact": true,
+            "status": "answer",
+            "years": [
+              1593
+            ]
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        },
+        "unknown-impression": {
+          "scoped": {
+            "citations": [
+              "K3"
+            ],
+            "exact": true,
+            "status": "source_unknown",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J1"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          }
+        }
+      },
+      "exact": {
+        "scoped": 10,
+        "title_only": 1
+      }
+    },
+    "reverse": {
+      "cases": {
+        "ambiguous-date": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "clarify",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        },
+        "ambiguous-holding": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "clarify",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        },
+        "blocks": {
+          "scoped": {
+            "citations": [
+              "K1",
+              "K2"
+            ],
+            "exact": true,
+            "status": "answer",
+            "years": [
+              1672
+            ]
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        },
+        "disagreement": {
+          "scoped": {
+            "citations": [
+              "J2",
+              "N2"
+            ],
+            "exact": true,
+            "status": "conflict",
+            "years": [
+              1593,
+              1596
+            ]
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        },
+        "lost-contrary": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "incomplete",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "N2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1593
+            ]
+          }
+        },
+        "lost-unknown": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "incomplete",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        },
+        "missing-impression": {
+          "scoped": {
+            "citations": [],
+            "exact": true,
+            "status": "missing",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        },
+        "preface": {
+          "scoped": {
+            "citations": [
+              "J1"
+            ],
+            "exact": true,
+            "status": "answer",
+            "years": [
+              1590
+            ]
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        },
+        "scoped-nomination": {
+          "scoped": {
+            "citations": [
+              "N1"
+            ],
+            "exact": true,
+            "status": "answer",
+            "years": [
+              1593
+            ]
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        },
+        "unknown-impression": {
+          "scoped": {
+            "citations": [
+              "K3"
+            ],
+            "exact": true,
+            "status": "source_unknown",
+            "years": []
+          },
+          "title_only": {
+            "citations": [
+              "J2"
+            ],
+            "exact": false,
+            "status": "answer",
+            "years": [
+              1596
+            ]
+          }
+        }
+      },
+      "exact": {
+        "scoped": 10,
+        "title_only": 0
+      }
+    }
+  }
+}
