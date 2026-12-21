@@ -1,0 +1,548 @@
+{
+  "answered": 3,
+  "case_count": 8,
+  "model_calls": 0,
+  "rows": [
+    {
+      "case": "v1",
+      "receipt": {
+        "answer": {
+          "unit": "panel",
+          "value": "left",
+          "value_type": "string"
+        },
+        "bound_scope": {
+          "key": "Figure 1.connected_panel",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "MuSiQue",
+          "version": "arxiv-v1"
+        },
+        "catalog": {
+          "chunks": 3,
+          "sha256": "040c88b4e7bc4f6e681db04ebcdd167002dc853d77fa06a98889147a83144fa5"
+        },
+        "citations": [
+          {
+            "chunk_id": "musique-v1",
+            "end_char": 80,
+            "quote": "MuSiQue Figure 1: the connected panel in the first arXiv edition is on the left.",
+            "source": "https://arxiv.org/pdf/2108.00573v1#page=1",
+            "start_char": 0,
+            "summary_sha256": "7cef182df3927d2a092dd5738fc6586e321a5f2178a41c36dec7ae3e10404b58"
+          }
+        ],
+        "intent_id": "musique-v1-panel",
+        "limits": {
+          "context_characters": 512,
+          "retrievals": 2,
+          "top_k": 1
+        },
+        "mode": "bounded_read_only_document_agent",
+        "model_calls": 0,
+        "ranking_attempts": 1,
+        "reason": "reviewed_claim_cited",
+        "retrieval_attempts": 1,
+        "semantic_entailment_checked": false,
+        "status": "answered",
+        "trace": [
+          {
+            "event": "scope_bound",
+            "scope": {
+              "key": "Figure 1.connected_panel",
+              "kind": "documentation",
+              "observed_at": null,
+              "subject": "MuSiQue",
+              "version": "arxiv-v1"
+            }
+          },
+          {
+            "event": "retrieve",
+            "lexical_hits": 1,
+            "matched_ids": [
+              "musique-v1"
+            ],
+            "packed_ids": [
+              "musique-v1"
+            ],
+            "query": "MuSiQue Figure 1 connected panel",
+            "reason": "generator_not_requested",
+            "scope_preflight": "reviewed_values_agree",
+            "step": 1,
+            "strategy": "primary"
+          },
+          {
+            "chunk_id": "musique-v1",
+            "event": "candidate_cite"
+          },
+          {
+            "chunk_id": "musique-v1",
+            "event": "release"
+          }
+        ],
+        "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+      },
+      "render_calls": 1
+    },
+    {
+      "case": "v3",
+      "receipt": {
+        "answer": {
+          "unit": "panel",
+          "value": "right",
+          "value_type": "string"
+        },
+        "bound_scope": {
+          "key": "Figure 1.connected_panel",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "MuSiQue",
+          "version": "arxiv-v3"
+        },
+        "catalog": {
+          "chunks": 3,
+          "sha256": "040c88b4e7bc4f6e681db04ebcdd167002dc853d77fa06a98889147a83144fa5"
+        },
+        "citations": [
+          {
+            "chunk_id": "musique-v3",
+            "end_char": 77,
+            "quote": "MuSiQue Figure 1: the connected panel in arXiv version three is on the right.",
+            "source": "https://arxiv.org/pdf/2108.00573v3#page=1",
+            "start_char": 0,
+            "summary_sha256": "af2117d09fb6fd3c5f9b1a9a07d521b27bda6add2b9246d6ecc8080fcda7ac5e"
+          }
+        ],
+        "intent_id": "musique-v3-panel",
+        "limits": {
+          "context_characters": 512,
+          "retrievals": 2,
+          "top_k": 1
+        },
+        "mode": "bounded_read_only_document_agent",
+        "model_calls": 0,
+        "ranking_attempts": 1,
+        "reason": "reviewed_claim_cited",
+        "retrieval_attempts": 1,
+        "semantic_entailment_checked": false,
+        "status": "answered",
+        "trace": [
+          {
+            "event": "scope_bound",
+            "scope": {
+              "key": "Figure 1.connected_panel",
+              "kind": "documentation",
+              "observed_at": null,
+              "subject": "MuSiQue",
+              "version": "arxiv-v3"
+            }
+          },
+          {
+            "event": "retrieve",
+            "lexical_hits": 1,
+            "matched_ids": [
+              "musique-v3"
+            ],
+            "packed_ids": [
+              "musique-v3"
+            ],
+            "query": "MuSiQue Figure 1 connected panel",
+            "reason": "generator_not_requested",
+            "scope_preflight": "reviewed_values_agree",
+            "step": 1,
+            "strategy": "primary"
+          },
+          {
+            "chunk_id": "musique-v3",
+            "event": "candidate_cite"
+          },
+          {
+            "chunk_id": "musique-v3",
+            "event": "release"
+          }
+        ],
+        "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+      },
+      "render_calls": 1
+    },
+    {
+      "case": "tacl",
+      "receipt": {
+        "answer": {
+          "unit": "panel",
+          "value": "right",
+          "value_type": "string"
+        },
+        "bound_scope": {
+          "key": "Figure 1.connected_panel",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "MuSiQue",
+          "version": "tacl"
+        },
+        "catalog": {
+          "chunks": 3,
+          "sha256": "040c88b4e7bc4f6e681db04ebcdd167002dc853d77fa06a98889147a83144fa5"
+        },
+        "citations": [
+          {
+            "chunk_id": "musique-tacl",
+            "end_char": 74,
+            "quote": "MuSiQue Figure 1: the connected panel in the TACL edition is on the right.",
+            "source": "https://aclanthology.org/2022.tacl-1.31.pdf#page=2",
+            "start_char": 0,
+            "summary_sha256": "ae5a5818c43fd0f6eb81e7991b201054cee97fc169a68cca0e206adca35d5b6c"
+          }
+        ],
+        "intent_id": "musique-tacl-panel",
+        "limits": {
+          "context_characters": 512,
+          "retrievals": 2,
+          "top_k": 1
+        },
+        "mode": "bounded_read_only_document_agent",
+        "model_calls": 0,
+        "ranking_attempts": 1,
+        "reason": "reviewed_claim_cited",
+        "retrieval_attempts": 1,
+        "semantic_entailment_checked": false,
+        "status": "answered",
+        "trace": [
+          {
+            "event": "scope_bound",
+            "scope": {
+              "key": "Figure 1.connected_panel",
+              "kind": "documentation",
+              "observed_at": null,
+              "subject": "MuSiQue",
+              "version": "tacl"
+            }
+          },
+          {
+            "event": "retrieve",
+            "lexical_hits": 1,
+            "matched_ids": [
+              "musique-tacl"
+            ],
+            "packed_ids": [
+              "musique-tacl"
+            ],
+            "query": "MuSiQue Figure 1 connected panel",
+            "reason": "generator_not_requested",
+            "scope_preflight": "reviewed_values_agree",
+            "step": 1,
+            "strategy": "primary"
+          },
+          {
+            "chunk_id": "musique-tacl",
+            "event": "candidate_cite"
+          },
+          {
+            "chunk_id": "musique-tacl",
+            "event": "release"
+          }
+        ],
+        "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+      },
+      "render_calls": 1
+    },
+    {
+      "case": "v3-only",
+      "receipt": {
+        "answer": null,
+        "bound_scope": {
+          "key": "Figure 1.connected_panel",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "MuSiQue",
+          "version": "tacl"
+        },
+        "catalog": {
+          "chunks": 1,
+          "sha256": "b02e79f724f462604170747bae557ba0a4a1e37f1ca52b14f2566cb622b201e5"
+        },
+        "citations": [],
+        "intent_id": "musique-tacl-panel",
+        "limits": {
+          "context_characters": 512,
+          "retrievals": 2,
+          "top_k": 1
+        },
+        "mode": "bounded_read_only_document_agent",
+        "model_calls": 0,
+        "ranking_attempts": 0,
+        "reason": "no_matching_scope",
+        "retrieval_attempts": 1,
+        "semantic_entailment_checked": false,
+        "status": "stopped",
+        "trace": [
+          {
+            "event": "scope_bound",
+            "scope": {
+              "key": "Figure 1.connected_panel",
+              "kind": "documentation",
+              "observed_at": null,
+              "subject": "MuSiQue",
+              "version": "tacl"
+            }
+          },
+          {
+            "event": "retrieve",
+            "lexical_hits": null,
+            "matched_ids": [],
+            "packed_ids": [],
+            "query": "MuSiQue Figure 1 connected panel",
+            "reason": "no_matching_scope",
+            "scope_preflight": "no_matching_scope",
+            "step": 1,
+            "strategy": "primary"
+          },
+          {
+            "event": "stop",
+            "reason": "no_matching_scope"
+          }
+        ],
+        "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+      },
+      "render_calls": 0
+    },
+    {
+      "case": "wrong-page",
+      "receipt": {
+        "answer": null,
+        "bound_scope": {
+          "key": "Figure 1.connected_panel",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "MuSiQue",
+          "version": "tacl"
+        },
+        "catalog": {
+          "chunks": 1,
+          "sha256": "981709bb5ba4d92c171b4b760db5e1b7176ab77681077653feffc2beb8af46c7"
+        },
+        "citations": [],
+        "intent_id": "musique-tacl-panel",
+        "limits": {
+          "context_characters": 512,
+          "retrievals": 2,
+          "top_k": 1
+        },
+        "mode": "bounded_read_only_document_agent",
+        "model_calls": 0,
+        "ranking_attempts": 1,
+        "reason": "citation_locator_mismatch",
+        "retrieval_attempts": 1,
+        "semantic_entailment_checked": false,
+        "status": "stopped",
+        "trace": [
+          {
+            "event": "scope_bound",
+            "scope": {
+              "key": "Figure 1.connected_panel",
+              "kind": "documentation",
+              "observed_at": null,
+              "subject": "MuSiQue",
+              "version": "tacl"
+            }
+          },
+          {
+            "event": "retrieve",
+            "lexical_hits": 1,
+            "matched_ids": [
+              "musique-tacl"
+            ],
+            "packed_ids": [
+              "musique-tacl"
+            ],
+            "query": "MuSiQue Figure 1 connected panel",
+            "reason": "generator_not_requested",
+            "scope_preflight": "reviewed_values_agree",
+            "step": 1,
+            "strategy": "primary"
+          },
+          {
+            "chunk_id": "musique-tacl",
+            "event": "candidate_cite"
+          },
+          {
+            "event": "stop",
+            "reason": "citation_locator_mismatch"
+          }
+        ],
+        "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+      },
+      "render_calls": 0
+    },
+    {
+      "case": "relabeled-artifact",
+      "receipt": {
+        "answer": null,
+        "bound_scope": {
+          "key": "Figure 1.connected_panel",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "MuSiQue",
+          "version": "tacl"
+        },
+        "catalog": {
+          "chunks": 1,
+          "sha256": "6fd1dda851ca09ae252980d17552758ad12dbe76c5748b4b245416ded4772b8b"
+        },
+        "citations": [],
+        "intent_id": "musique-tacl-panel",
+        "limits": {
+          "context_characters": 512,
+          "retrievals": 2,
+          "top_k": 1
+        },
+        "mode": "bounded_read_only_document_agent",
+        "model_calls": 0,
+        "ranking_attempts": 1,
+        "reason": "citation_locator_mismatch",
+        "retrieval_attempts": 1,
+        "semantic_entailment_checked": false,
+        "status": "stopped",
+        "trace": [
+          {
+            "event": "scope_bound",
+            "scope": {
+              "key": "Figure 1.connected_panel",
+              "kind": "documentation",
+              "observed_at": null,
+              "subject": "MuSiQue",
+              "version": "tacl"
+            }
+          },
+          {
+            "event": "retrieve",
+            "lexical_hits": 1,
+            "matched_ids": [
+              "musique-tacl"
+            ],
+            "packed_ids": [
+              "musique-tacl"
+            ],
+            "query": "MuSiQue Figure 1 connected panel",
+            "reason": "generator_not_requested",
+            "scope_preflight": "reviewed_values_agree",
+            "step": 1,
+            "strategy": "primary"
+          },
+          {
+            "chunk_id": "musique-tacl",
+            "event": "candidate_cite"
+          },
+          {
+            "event": "stop",
+            "reason": "citation_locator_mismatch"
+          }
+        ],
+        "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+      },
+      "render_calls": 0
+    },
+    {
+      "case": "unspecified",
+      "receipt": {
+        "answer": null,
+        "bound_scope": null,
+        "catalog": {
+          "chunks": 3,
+          "sha256": "040c88b4e7bc4f6e681db04ebcdd167002dc853d77fa06a98889147a83144fa5"
+        },
+        "citations": [],
+        "intent_id": "musique-unspecified-panel",
+        "limits": {
+          "context_characters": 512,
+          "retrievals": 2,
+          "top_k": 1
+        },
+        "mode": "bounded_read_only_document_agent",
+        "model_calls": 0,
+        "ranking_attempts": 0,
+        "reason": "clarify_edition",
+        "retrieval_attempts": 0,
+        "semantic_entailment_checked": false,
+        "status": "stopped",
+        "trace": [
+          {
+            "event": "stop",
+            "reason": "clarify_edition"
+          }
+        ],
+        "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+      },
+      "render_calls": 0
+    },
+    {
+      "case": "render-drift",
+      "receipt": {
+        "answer": null,
+        "bound_scope": {
+          "key": "Figure 1.connected_panel",
+          "kind": "documentation",
+          "observed_at": null,
+          "subject": "MuSiQue",
+          "version": "tacl"
+        },
+        "catalog": {
+          "chunks": 3,
+          "sha256": "040c88b4e7bc4f6e681db04ebcdd167002dc853d77fa06a98889147a83144fa5"
+        },
+        "citations": [],
+        "intent_id": "musique-tacl-panel",
+        "limits": {
+          "context_characters": 512,
+          "retrievals": 2,
+          "top_k": 1
+        },
+        "mode": "bounded_read_only_document_agent",
+        "model_calls": 0,
+        "ranking_attempts": 1,
+        "reason": "citation_render_mismatch",
+        "retrieval_attempts": 1,
+        "semantic_entailment_checked": false,
+        "status": "stopped",
+        "trace": [
+          {
+            "event": "scope_bound",
+            "scope": {
+              "key": "Figure 1.connected_panel",
+              "kind": "documentation",
+              "observed_at": null,
+              "subject": "MuSiQue",
+              "version": "tacl"
+            }
+          },
+          {
+            "event": "retrieve",
+            "lexical_hits": 1,
+            "matched_ids": [
+              "musique-tacl"
+            ],
+            "packed_ids": [
+              "musique-tacl"
+            ],
+            "query": "MuSiQue Figure 1 connected panel",
+            "reason": "generator_not_requested",
+            "scope_preflight": "reviewed_values_agree",
+            "step": 1,
+            "strategy": "primary"
+          },
+          {
+            "chunk_id": "musique-tacl",
+            "event": "candidate_cite"
+          },
+          {
+            "event": "stop",
+            "reason": "citation_render_mismatch"
+          }
+        ],
+        "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+      },
+      "render_calls": 1
+    }
+  ],
+  "stopped": 5
+}

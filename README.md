@@ -404,3 +404,8 @@ cmp results/service-development.json build/service-development.json
 **Scope coverage replay:** [Frozen top-2 vs. paginated scope verification](experiments/snapshot-scope-v1/README.md). Checks whether a bounded scan actually finished without changing serving defaults.
 
 **Persistent snapshot replay:** [SQLite WAL page consistency](experiments/sqlite-wal-scope-v1/README.md) tests real transaction boundaries and a deliberately mislabeled page.
+
+**Edition-bound Agent:** [MuSiQue Figure 1 integrated receipt](experiments/paper-agent-integration-v1/README.md).
+An explicit opt-in CLI binds the edition and exact PDF locator before release;
+three fixed positive requests answer and five fault/ambiguity cases stop.
+No new inference or default serving changes.
