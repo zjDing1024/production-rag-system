@@ -1,0 +1,313 @@
+{
+  "evidence": [
+    {
+      "id": "V1",
+      "work": "musique",
+      "edition": "arxiv-v1",
+      "figure": 1,
+      "purpose": "connected-reasoning",
+      "pdf_page": 1,
+      "side": "left",
+      "hops": 3,
+      "example": "Atika Suri",
+      "url": "https://arxiv.org/pdf/2108.00573v1#page=1"
+    },
+    {
+      "id": "V3",
+      "work": "musique",
+      "edition": "arxiv-v3",
+      "figure": 1,
+      "purpose": "connected-reasoning",
+      "pdf_page": 1,
+      "side": "right",
+      "hops": 2,
+      "example": "Kurt Vonnegut",
+      "url": "https://arxiv.org/pdf/2108.00573v3#page=1"
+    },
+    {
+      "id": "T1",
+      "work": "musique",
+      "edition": "tacl",
+      "figure": 1,
+      "purpose": "connected-reasoning",
+      "pdf_page": 2,
+      "side": "right",
+      "hops": 2,
+      "example": "Kurt Vonnegut",
+      "url": "https://aclanthology.org/2022.tacl-1.31.pdf#page=2"
+    }
+  ],
+  "cases": [
+    {
+      "id": "v1-correct",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [
+          "arxiv-v1"
+        ],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "arxiv-v1": "left"
+        },
+        "citations": [
+          "V1"
+        ],
+        "pages": {
+          "V1": 1
+        }
+      }
+    },
+    {
+      "id": "tacl-correct",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [
+          "tacl"
+        ],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "tacl": "right"
+        },
+        "citations": [
+          "T1"
+        ],
+        "pages": {
+          "T1": 2
+        }
+      }
+    },
+    {
+      "id": "tacl-wrong-identity",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [
+          "tacl"
+        ],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "tacl": "right"
+        },
+        "citations": [
+          "V3"
+        ],
+        "pages": {
+          "V3": 1
+        }
+      }
+    },
+    {
+      "id": "tacl-missing",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [
+          "tacl"
+        ],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3"
+      ],
+      "candidate": {
+        "values": {
+          "tacl": "right"
+        },
+        "citations": [
+          "V3"
+        ],
+        "pages": {
+          "V3": 1
+        }
+      }
+    },
+    {
+      "id": "side-unspecified",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "arxiv-v1": "left"
+        },
+        "citations": [
+          "V1"
+        ],
+        "pages": {
+          "V1": 1
+        }
+      }
+    },
+    {
+      "id": "two-editions",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [
+          "arxiv-v1",
+          "tacl"
+        ],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "arxiv-v1": "left",
+          "tacl": "right"
+        },
+        "citations": [
+          "V1",
+          "T1"
+        ],
+        "pages": {
+          "V1": 1,
+          "T1": 2
+        }
+      }
+    },
+    {
+      "id": "two-editions-one-citation",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [
+          "arxiv-v1",
+          "tacl"
+        ],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "arxiv-v1": "left",
+          "tacl": "right"
+        },
+        "citations": [
+          "V1"
+        ],
+        "pages": {
+          "V1": 1
+        }
+      }
+    },
+    {
+      "id": "same-edition-wrong-value",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [
+          "tacl"
+        ],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "tacl": "left"
+        },
+        "citations": [
+          "T1"
+        ],
+        "pages": {
+          "T1": 2
+        }
+      }
+    },
+    {
+      "id": "invariant-unspecified",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [],
+        "facet": "purpose"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "general": "connected-reasoning"
+        },
+        "citations": [
+          "T1"
+        ],
+        "pages": {
+          "T1": 2
+        }
+      }
+    },
+    {
+      "id": "tacl-wrong-page",
+      "request": {
+        "work": "musique",
+        "figure": 1,
+        "editions": [
+          "tacl"
+        ],
+        "facet": "side"
+      },
+      "pack": [
+        "V1",
+        "V3",
+        "T1"
+      ],
+      "candidate": {
+        "values": {
+          "tacl": "right"
+        },
+        "citations": [
+          "T1"
+        ],
+        "pages": {
+          "T1": 1
+        }
+      }
+    }
+  ]
+}

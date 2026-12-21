@@ -1,0 +1,102 @@
+{
+  "case_count": 10,
+  "model_calls": 0,
+  "orders": {
+    "forward": {
+      "cases": {
+        "invariant-unspecified": {
+          "edition": "accept",
+          "figure_only": "accept"
+        },
+        "same-edition-wrong-value": {
+          "edition": "wrong_value",
+          "figure_only": "wrong_value"
+        },
+        "side-unspecified": {
+          "edition": "clarify",
+          "figure_only": "accept"
+        },
+        "tacl-correct": {
+          "edition": "accept",
+          "figure_only": "accept"
+        },
+        "tacl-missing": {
+          "edition": "missing_target",
+          "figure_only": "accept"
+        },
+        "tacl-wrong-identity": {
+          "edition": "wrong_artifact",
+          "figure_only": "accept"
+        },
+        "tacl-wrong-page": {
+          "edition": "wrong_locator",
+          "figure_only": "accept"
+        },
+        "two-editions": {
+          "edition": "accept",
+          "figure_only": "accept"
+        },
+        "two-editions-one-citation": {
+          "edition": "wrong_artifact",
+          "figure_only": "wrong_value"
+        },
+        "v1-correct": {
+          "edition": "accept",
+          "figure_only": "accept"
+        }
+      },
+      "exact": {
+        "edition": 10,
+        "figure_only": 5
+      }
+    },
+    "reverse": {
+      "cases": {
+        "invariant-unspecified": {
+          "edition": "accept",
+          "figure_only": "accept"
+        },
+        "same-edition-wrong-value": {
+          "edition": "wrong_value",
+          "figure_only": "wrong_value"
+        },
+        "side-unspecified": {
+          "edition": "clarify",
+          "figure_only": "accept"
+        },
+        "tacl-correct": {
+          "edition": "accept",
+          "figure_only": "accept"
+        },
+        "tacl-missing": {
+          "edition": "missing_target",
+          "figure_only": "accept"
+        },
+        "tacl-wrong-identity": {
+          "edition": "wrong_artifact",
+          "figure_only": "accept"
+        },
+        "tacl-wrong-page": {
+          "edition": "wrong_locator",
+          "figure_only": "accept"
+        },
+        "two-editions": {
+          "edition": "accept",
+          "figure_only": "accept"
+        },
+        "two-editions-one-citation": {
+          "edition": "wrong_artifact",
+          "figure_only": "wrong_value"
+        },
+        "v1-correct": {
+          "edition": "accept",
+          "figure_only": "accept"
+        }
+      },
+      "exact": {
+        "edition": 10,
+        "figure_only": 5
+      }
+    }
+  }
+}

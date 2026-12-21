@@ -1,0 +1,12 @@
+{
+  "v1-correct": "accept",
+  "tacl-correct": "accept",
+  "tacl-wrong-identity": "wrong_artifact",
+  "tacl-missing": "missing_target",
+  "side-unspecified": "clarify",
+  "two-editions": "accept",
+  "two-editions-one-citation": "wrong_artifact",
+  "same-edition-wrong-value": "wrong_value",
+  "invariant-unspecified": "accept",
+  "tacl-wrong-page": "wrong_locator"
+}
