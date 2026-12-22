@@ -131,3 +131,5 @@ jobs:
         run: python -B -m unittest discover -s experiments/musique-schema-ab-v1 -p 'test_*.py' -v
       - name: Verify edition-bound document Agent receipts offline
         run: python -B experiments/paper-agent-integration-v1/replay.py --check
+      - name: Verify integrated SQLite WAL release offline
+        run: python -B experiments/sqlite-paper-agent-v1/replay.py --check

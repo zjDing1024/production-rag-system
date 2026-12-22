@@ -409,3 +409,8 @@ cmp results/service-development.json build/service-development.json
 An explicit opt-in CLI binds the edition and exact PDF locator before release;
 three fixed positive requests answer and five fault/ambiguity cases stop.
 No new inference or default serving changes.
+
+**SQLite WAL citation release:** [Run the interrupted-read case](experiments/sqlite-paper-agent-v1/README.md).
+The opt-in Agent checks coverage and revision before releasing an edition-bound citation.
+Ten deterministic real-database scenarios distinguish same-revision truncation,
+historical releases, stale attempts, and successful bounded restart.
