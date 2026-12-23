@@ -1,0 +1,869 @@
+{
+  "journal": "wal",
+  "rows": [
+    {
+      "name": "formal_standard",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 1,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 4,
+            "observed_fresh_head": 1,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 1
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 1,
+            "reason": "reviewed_claim_cited",
+            "released": true,
+            "renderer_calls": 1,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": {
+          "answer": {
+            "unit": "em_percentage_point_tenths",
+            "value": 568,
+            "value_type": "integer"
+          },
+          "bound_scope": {
+            "key": "Table 1/RAG-Sequence/TriviaQA/standard/EM",
+            "kind": "documentation",
+            "observed_at": null,
+            "subject": "Lewis 2020 RAG",
+            "version": "neurips"
+          },
+          "catalog": {
+            "chunks": 4,
+            "sha256": "9c8b160ecc5a657a447de155af8e09f5a8d6f8cc29dbab851f9175678215109c"
+          },
+          "citations": [
+            {
+              "chunk_id": "a",
+              "end_char": 69,
+              "quote": "Lewis Table 1 RAG-Sequence TriviaQA exact match, standard test: 56.8.",
+              "source": "https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=6",
+              "start_char": 0,
+              "summary_sha256": "22733fefbd1b093fdea5c3a5b5f34b99228642958588b87759496e505da7c3e5"
+            }
+          ],
+          "intent_id": "neurips-standard",
+          "limits": {
+            "context_characters": 512,
+            "retrievals": 2,
+            "top_k": 1
+          },
+          "mode": "bounded_read_only_document_agent",
+          "model_calls": 0,
+          "ranking_attempts": 1,
+          "reason": "reviewed_claim_cited",
+          "retrieval_attempts": 1,
+          "semantic_entailment_checked": false,
+          "status": "answered",
+          "trace": [
+            {
+              "event": "scope_bound",
+              "scope": {
+                "key": "Table 1/RAG-Sequence/TriviaQA/standard/EM",
+                "kind": "documentation",
+                "observed_at": null,
+                "subject": "Lewis 2020 RAG",
+                "version": "neurips"
+              }
+            },
+            {
+              "event": "retrieve",
+              "lexical_hits": 1,
+              "matched_ids": [
+                "a"
+              ],
+              "packed_ids": [
+                "a"
+              ],
+              "query": "Lewis Table 1 RAG-Sequence TriviaQA exact match",
+              "reason": "generator_not_requested",
+              "scope_preflight": "reviewed_values_agree",
+              "step": 1,
+              "strategy": "primary"
+            },
+            {
+              "chunk_id": "a",
+              "event": "candidate_cite"
+            },
+            {
+              "chunk_id": "a",
+              "event": "release"
+            }
+          ],
+          "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+        },
+        "reason": "reviewed_claim_cited",
+        "released_revision": 1,
+        "request": "neurips-standard",
+        "status": "answered"
+      },
+      "writes": []
+    },
+    {
+      "name": "formal_wiki",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 1,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 4,
+            "observed_fresh_head": 1,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 1
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 1,
+            "reason": "reviewed_claim_cited",
+            "released": true,
+            "renderer_calls": 1,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": {
+          "answer": {
+            "unit": "em_percentage_point_tenths",
+            "value": 680,
+            "value_type": "integer"
+          },
+          "bound_scope": {
+            "key": "Table 1/RAG-Sequence/TriviaQA/wiki/EM",
+            "kind": "documentation",
+            "observed_at": null,
+            "subject": "Lewis 2020 RAG",
+            "version": "neurips"
+          },
+          "catalog": {
+            "chunks": 4,
+            "sha256": "9c8b160ecc5a657a447de155af8e09f5a8d6f8cc29dbab851f9175678215109c"
+          },
+          "citations": [
+            {
+              "chunk_id": "c",
+              "end_char": 65,
+              "quote": "Lewis Table 1 RAG-Sequence TriviaQA exact match, wiki test: 68.0.",
+              "source": "https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=6",
+              "start_char": 0,
+              "summary_sha256": "29165969d1472425d6cf9246920bcb2f399d579d2ef447b9ddbf9dc3ed16392f"
+            }
+          ],
+          "intent_id": "neurips-wiki",
+          "limits": {
+            "context_characters": 512,
+            "retrievals": 2,
+            "top_k": 1
+          },
+          "mode": "bounded_read_only_document_agent",
+          "model_calls": 0,
+          "ranking_attempts": 1,
+          "reason": "reviewed_claim_cited",
+          "retrieval_attempts": 1,
+          "semantic_entailment_checked": false,
+          "status": "answered",
+          "trace": [
+            {
+              "event": "scope_bound",
+              "scope": {
+                "key": "Table 1/RAG-Sequence/TriviaQA/wiki/EM",
+                "kind": "documentation",
+                "observed_at": null,
+                "subject": "Lewis 2020 RAG",
+                "version": "neurips"
+              }
+            },
+            {
+              "event": "retrieve",
+              "lexical_hits": 1,
+              "matched_ids": [
+                "c"
+              ],
+              "packed_ids": [
+                "c"
+              ],
+              "query": "Lewis Table 1 RAG-Sequence TriviaQA exact match",
+              "reason": "generator_not_requested",
+              "scope_preflight": "reviewed_values_agree",
+              "step": 1,
+              "strategy": "primary"
+            },
+            {
+              "chunk_id": "c",
+              "event": "candidate_cite"
+            },
+            {
+              "chunk_id": "c",
+              "event": "release"
+            }
+          ],
+          "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+        },
+        "reason": "reviewed_claim_cited",
+        "released_revision": 1,
+        "request": "neurips-wiki",
+        "status": "answered"
+      },
+      "writes": []
+    },
+    {
+      "name": "old_standard",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 1,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 4,
+            "observed_fresh_head": 1,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 1
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 1,
+            "reason": "reviewed_claim_cited",
+            "released": true,
+            "renderer_calls": 1,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": {
+          "answer": {
+            "unit": "em_percentage_point_tenths",
+            "value": 561,
+            "value_type": "integer"
+          },
+          "bound_scope": {
+            "key": "Table 1/RAG-Sequence/TriviaQA/standard/EM",
+            "kind": "documentation",
+            "observed_at": null,
+            "subject": "Lewis 2020 RAG",
+            "version": "v1"
+          },
+          "catalog": {
+            "chunks": 4,
+            "sha256": "9c8b160ecc5a657a447de155af8e09f5a8d6f8cc29dbab851f9175678215109c"
+          },
+          "citations": [
+            {
+              "chunk_id": "d",
+              "end_char": 69,
+              "quote": "Lewis Table 1 RAG-Sequence TriviaQA exact match, standard test: 56.1.",
+              "source": "https://arxiv.org/pdf/2005.11401v1#page=6",
+              "start_char": 0,
+              "summary_sha256": "a2dd0f851ce3787c020156373376efd2f48de9f6a9cd68aacc53431e52736e43"
+            }
+          ],
+          "intent_id": "v1-standard",
+          "limits": {
+            "context_characters": 512,
+            "retrievals": 2,
+            "top_k": 1
+          },
+          "mode": "bounded_read_only_document_agent",
+          "model_calls": 0,
+          "ranking_attempts": 1,
+          "reason": "reviewed_claim_cited",
+          "retrieval_attempts": 1,
+          "semantic_entailment_checked": false,
+          "status": "answered",
+          "trace": [
+            {
+              "event": "scope_bound",
+              "scope": {
+                "key": "Table 1/RAG-Sequence/TriviaQA/standard/EM",
+                "kind": "documentation",
+                "observed_at": null,
+                "subject": "Lewis 2020 RAG",
+                "version": "v1"
+              }
+            },
+            {
+              "event": "retrieve",
+              "lexical_hits": 1,
+              "matched_ids": [
+                "d"
+              ],
+              "packed_ids": [
+                "d"
+              ],
+              "query": "Lewis Table 1 RAG-Sequence TriviaQA exact match",
+              "reason": "generator_not_requested",
+              "scope_preflight": "reviewed_values_agree",
+              "step": 1,
+              "strategy": "primary"
+            },
+            {
+              "chunk_id": "d",
+              "event": "candidate_cite"
+            },
+            {
+              "chunk_id": "d",
+              "event": "release"
+            }
+          ],
+          "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+        },
+        "reason": "reviewed_claim_cited",
+        "released_revision": 1,
+        "request": "v1-standard",
+        "status": "answered"
+      },
+      "writes": []
+    },
+    {
+      "name": "missing_split",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 1,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 4,
+            "observed_fresh_head": 1,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 1
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 0,
+            "reason": "clarify_split",
+            "released": false,
+            "renderer_calls": 0,
+            "retrieval_attempts": 0,
+            "revision": 1,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": null,
+        "reason": "clarify_split",
+        "released_revision": null,
+        "request": "neurips-unspecified-split",
+        "status": "stopped"
+      },
+      "writes": []
+    },
+    {
+      "name": "only_v4",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 1,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 1,
+            "observed_fresh_head": 1,
+            "observed_rows": 1,
+            "pages": [
+              {
+                "ids": [
+                  "b"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 0,
+            "reason": "no_matching_scope",
+            "released": false,
+            "renderer_calls": 0,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": null,
+        "reason": "no_matching_scope",
+        "released_revision": null,
+        "request": "neurips-standard",
+        "status": "stopped"
+      },
+      "writes": []
+    },
+    {
+      "name": "only_wiki",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 1,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 1,
+            "observed_fresh_head": 1,
+            "observed_rows": 1,
+            "pages": [
+              {
+                "ids": [
+                  "c"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 0,
+            "reason": "no_matching_scope",
+            "released": false,
+            "renderer_calls": 0,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": null,
+        "reason": "no_matching_scope",
+        "released_revision": null,
+        "request": "neurips-standard",
+        "status": "stopped"
+      },
+      "writes": []
+    },
+    {
+      "name": "relabeled_v4",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 1,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 1,
+            "observed_fresh_head": 1,
+            "observed_rows": 1,
+            "pages": [
+              {
+                "ids": [
+                  "a"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 1,
+            "reason": "citation_locator_mismatch",
+            "released": false,
+            "renderer_calls": 0,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": null,
+        "reason": "citation_locator_mismatch",
+        "released_revision": null,
+        "request": "neurips-standard",
+        "status": "stopped"
+      },
+      "writes": []
+    },
+    {
+      "name": "late_recovery",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 2,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 4,
+            "observed_fresh_head": 2,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 1
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 1,
+            "reason": "stale_snapshot",
+            "released": false,
+            "renderer_calls": 1,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          },
+          {
+            "after_candidate_head": 2,
+            "attempt": 2,
+            "before_candidate_head": 2,
+            "expected_rows": 4,
+            "observed_fresh_head": 2,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 2
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 2
+              }
+            ],
+            "pinned_head_at_end": 2,
+            "ranking_attempts": 1,
+            "reason": "reviewed_claim_cited",
+            "released": true,
+            "renderer_calls": 1,
+            "retrieval_attempts": 1,
+            "revision": 2,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": {
+          "answer": {
+            "unit": "em_percentage_point_tenths",
+            "value": 568,
+            "value_type": "integer"
+          },
+          "bound_scope": {
+            "key": "Table 1/RAG-Sequence/TriviaQA/standard/EM",
+            "kind": "documentation",
+            "observed_at": null,
+            "subject": "Lewis 2020 RAG",
+            "version": "neurips"
+          },
+          "catalog": {
+            "chunks": 4,
+            "sha256": "9c8b160ecc5a657a447de155af8e09f5a8d6f8cc29dbab851f9175678215109c"
+          },
+          "citations": [
+            {
+              "chunk_id": "a",
+              "end_char": 69,
+              "quote": "Lewis Table 1 RAG-Sequence TriviaQA exact match, standard test: 56.8.",
+              "source": "https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=6",
+              "start_char": 0,
+              "summary_sha256": "22733fefbd1b093fdea5c3a5b5f34b99228642958588b87759496e505da7c3e5"
+            }
+          ],
+          "intent_id": "neurips-standard",
+          "limits": {
+            "context_characters": 512,
+            "retrievals": 2,
+            "top_k": 1
+          },
+          "mode": "bounded_read_only_document_agent",
+          "model_calls": 0,
+          "ranking_attempts": 1,
+          "reason": "reviewed_claim_cited",
+          "retrieval_attempts": 1,
+          "semantic_entailment_checked": false,
+          "status": "answered",
+          "trace": [
+            {
+              "event": "scope_bound",
+              "scope": {
+                "key": "Table 1/RAG-Sequence/TriviaQA/standard/EM",
+                "kind": "documentation",
+                "observed_at": null,
+                "subject": "Lewis 2020 RAG",
+                "version": "neurips"
+              }
+            },
+            {
+              "event": "retrieve",
+              "lexical_hits": 1,
+              "matched_ids": [
+                "a"
+              ],
+              "packed_ids": [
+                "a"
+              ],
+              "query": "Lewis Table 1 RAG-Sequence TriviaQA exact match",
+              "reason": "generator_not_requested",
+              "scope_preflight": "reviewed_values_agree",
+              "step": 1,
+              "strategy": "primary"
+            },
+            {
+              "chunk_id": "a",
+              "event": "candidate_cite"
+            },
+            {
+              "chunk_id": "a",
+              "event": "release"
+            }
+          ],
+          "trust_boundary": "operator_reviewed_catalog_and_fixed_intent_map"
+        },
+        "reason": "reviewed_claim_cited",
+        "released_revision": 2,
+        "request": "neurips-standard",
+        "status": "answered"
+      },
+      "writes": [
+        {
+          "phase": "after_candidate",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "name": "late_removal",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 2,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 4,
+            "observed_fresh_head": 2,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 1
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 1,
+            "reason": "stale_snapshot",
+            "released": false,
+            "renderer_calls": 1,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          },
+          {
+            "after_candidate_head": 2,
+            "attempt": 2,
+            "before_candidate_head": 2,
+            "expected_rows": 3,
+            "observed_fresh_head": 2,
+            "observed_rows": 3,
+            "pages": [
+              {
+                "ids": [
+                  "b",
+                  "c"
+                ],
+                "revision": 2
+              },
+              {
+                "ids": [
+                  "d"
+                ],
+                "revision": 2
+              }
+            ],
+            "pinned_head_at_end": 2,
+            "ranking_attempts": 0,
+            "reason": "no_matching_scope",
+            "released": false,
+            "renderer_calls": 0,
+            "retrieval_attempts": 1,
+            "revision": 2,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": null,
+        "reason": "no_matching_scope",
+        "released_revision": null,
+        "request": "neurips-standard",
+        "status": "stopped"
+      },
+      "writes": [
+        {
+          "phase": "after_candidate",
+          "revision": 2
+        }
+      ]
+    },
+    {
+      "name": "late_churn",
+      "result": {
+        "attempts": [
+          {
+            "after_candidate_head": 2,
+            "attempt": 1,
+            "before_candidate_head": 1,
+            "expected_rows": 4,
+            "observed_fresh_head": 2,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 1
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 1
+              }
+            ],
+            "pinned_head_at_end": 1,
+            "ranking_attempts": 1,
+            "reason": "stale_snapshot",
+            "released": false,
+            "renderer_calls": 1,
+            "retrieval_attempts": 1,
+            "revision": 1,
+            "terminal": true
+          },
+          {
+            "after_candidate_head": 3,
+            "attempt": 2,
+            "before_candidate_head": 2,
+            "expected_rows": 4,
+            "observed_fresh_head": 3,
+            "observed_rows": 4,
+            "pages": [
+              {
+                "ids": [
+                  "a",
+                  "b"
+                ],
+                "revision": 2
+              },
+              {
+                "ids": [
+                  "c",
+                  "d"
+                ],
+                "revision": 2
+              }
+            ],
+            "pinned_head_at_end": 2,
+            "ranking_attempts": 1,
+            "reason": "stale_snapshot",
+            "released": false,
+            "renderer_calls": 1,
+            "retrieval_attempts": 1,
+            "revision": 2,
+            "terminal": true
+          }
+        ],
+        "mode": "latest",
+        "model_calls": 0,
+        "publication": null,
+        "reason": "stale_retry_exhausted",
+        "released_revision": null,
+        "request": "neurips-standard",
+        "status": "stopped"
+      },
+      "writes": [
+        {
+          "phase": "after_candidate",
+          "revision": 2
+        },
+        {
+          "phase": "after_candidate",
+          "revision": 3
+        }
+      ]
+    }
+  ]
+}

@@ -45,6 +45,7 @@ class PaperDocumentAgent(DocumentAgent):
     """Same bounded retrieval and review path; a fixed paper-specific catalog."""
     _intents = INTENTS
     _records = RECORDS
+    _expected_sources = EXPECTED_SOURCES
     _clarify_intents = frozenset({"musique-unspecified-panel"})
 
     def _citation_source(self, owner):
@@ -71,7 +72,7 @@ class PaperDocumentAgent(DocumentAgent):
             receipt["trace"].append({"event": "stop", "reason": reason})
             return receipt
 
-        expected = EXPECTED_SOURCES[request_id]
+        expected = self._expected_sources[request_id]
         owner = next(chunk for chunk in self._index.chunks if chunk.id == citation["chunk_id"])
         if owner.source_url != expected or citation["source"] != expected:
             return stop("citation_locator_mismatch")

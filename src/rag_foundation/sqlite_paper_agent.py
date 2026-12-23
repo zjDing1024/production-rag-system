@@ -23,6 +23,9 @@ class SQLitePaperAgent:
     All writes belong to an external operator, not the Agent.
     """
 
+    _page_query = PAGE
+    _agent_class = PaperDocumentAgent
+
     def __init__(self, path, *, page_size=2, max_pages=8):
         if (type(page_size) is not int or type(max_pages) is not int or
                 not 1 <= page_size <= MAX_CHUNKS or not 1 <= max_pages <= MAX_CHUNKS):
@@ -44,6 +47,14 @@ class SQLitePaperAgent:
     def _after_page(self, attempt, page):
         """No-op in use; the deterministic replay schedules a real writer here."""
 
+    def _record(self, row):
+        _, cid, edition, panel, summary, source = row
+        return Record(cid, scope(edition), panel, "panel", summary, source)
+
+    def _observe_head(self, trace, phase):
+        with closing(self._connect()) as fresh:
+            return self._head(fresh)[0]
+
     def _collect(self, db, trace, attempt):
         db.execute("BEGIN DEFERRED")
         revision, expected = self._head(db)
@@ -51,7 +62,7 @@ class SQLitePaperAgent:
                      terminal=False, pages=[], pinned_head_at_end=None)
         records, cursor = [], ""
         for page in range(1, self._max_pages + 1):
-            rows = db.execute(PAGE, (cursor, self._page_size + 1)).fetchall()
+            rows = db.execute(self._page_query, (cursor, self._page_size + 1)).fetchall()
             more = len(rows) > self._page_size
             rows = rows[:self._page_size]
             ids = [row[1] for row in rows]
@@ -61,8 +72,7 @@ class SQLitePaperAgent:
                 return "mixed_revision", ()
             if trace["observed_rows"] > expected:
                 return "incomplete_catalog", ()
-            records.extend(Record(cid, scope(edition), panel, "panel", summary, source)
-                           for _, cid, edition, panel, summary, source in rows)
+            records.extend(map(self._record, rows))
             self._after_page(attempt, page)
             if not more:
                 break
@@ -88,13 +98,12 @@ class SQLitePaperAgent:
                     trace["reason"] = reason
                     break
                 if mode == "latest":
-                    with closing(self._connect()) as fresh:
-                        trace["observed_fresh_head"] = self._head(fresh)[0]
+                    trace["observed_fresh_head"] = self._observe_head(trace, "before_candidate")
                     if trace["observed_fresh_head"] != trace["revision"]:
                         reason = trace["reason"] = "stale_snapshot"
                         continue
 
-                class CatalogAgent(PaperDocumentAgent):
+                class CatalogAgent(self._agent_class):
                     _records = records
 
                     def _render_locator(self, source):
@@ -105,8 +114,7 @@ class SQLitePaperAgent:
                 trace.update(ranking_attempts=candidate["ranking_attempts"],
                              retrieval_attempts=candidate["retrieval_attempts"])
                 if mode == "latest":
-                    with closing(self._connect()) as fresh:
-                        trace["observed_fresh_head"] = self._head(fresh)[0]
+                    trace["observed_fresh_head"] = self._observe_head(trace, "after_candidate")
                     if trace["observed_fresh_head"] != trace["revision"]:
                         reason = trace["reason"] = "stale_snapshot"
                         continue

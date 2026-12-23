@@ -1,10 +1,19 @@
 # production-rag-system
 
+**Start here: runnable Agent failure trace.**
+
+```sh
+python -B experiments/sqlite-paper-agent-v1/replay.py --case migrating_conflict
+python -B experiments/sqlite-paper-transfer-v1/replay.py --case late_recovery
+```
+
+The first case shows conflict moving across pages; the second shows a rendered, stale candidate being discarded. [Acceptance and source links](experiments/sqlite-paper-transfer-v1/README.md). No download or model needed.
+
 Offline paper provenance: [correct figure, wrong edition](experiments/paper-edition-v1/README.md).
 
 Offline bibliographic attribution: [edition, date role and conflicting sources](experiments/bibliographic-scope-v1/README.md). Reproduce ten controls without a model or source download.
 
-Start here: `python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --case 2922` displays the recorded three-way comparison without downloading a dataset or model.
+Recorded generation: `python -I -S -B experiments/musique-e2e-v1/receipt_replay.py --case 2922` displays the recorded three-way comparison without downloading a dataset or model.
 
 Offline versioned answer contract: [SQLite FULL JOIN](experiments/sqlite-full-join-contract-v1/README.md) replays a real SQL oracle and compares citation membership, packed conflicts, and reviewed-catalog conflicts. No default change.
 
