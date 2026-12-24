@@ -19,7 +19,8 @@ class SQLitePaperAgent:
     """The operator owns the DB, reviewed rows, and monotonically advancing head.
 
     Latest is current at the final independent head observation, not atomic
-    with delivery. As-of pins the head at entry; it is not a historical archive.
+    with delivery. As-of pins the head at the first head SELECT, not at method entry;
+    it is not a historical archive.
     All writes belong to an external operator, not the Agent.
     """
 

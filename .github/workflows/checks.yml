@@ -135,3 +135,5 @@ jobs:
         run: python -B experiments/sqlite-paper-agent-v1/replay.py --check
       - name: Verify numeric paper transfer and late WAL writes
         run: python -B experiments/sqlite-paper-transfer-v1/replay.py --check
+      - name: Verify reviewer entry reports the release decisions
+        run: python -B examples/review_wal_release.py

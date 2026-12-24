@@ -3,11 +3,13 @@
 **Start here: runnable Agent failure trace.**
 
 ```sh
-python -B experiments/sqlite-paper-agent-v1/replay.py --case migrating_conflict
-python -B experiments/sqlite-paper-transfer-v1/replay.py --case late_recovery
+python -B examples/review_wal_release.py
 ```
 
-The first case shows conflict moving across pages; the second shows a rendered, stale candidate being discarded. [Acceptance and source links](experiments/sqlite-paper-transfer-v1/README.md). No download or model needed.
+With Python 3.10+ and SQLite WAL support, this runs three real SQLite
+scenarios: conflict after reread, valid release after retry, and stable reread
+with missing evidence. No download or model needed.
+[Reviewer guide and full receipt checks](docs/wal-review.md).
 
 Offline paper provenance: [correct figure, wrong edition](experiments/paper-edition-v1/README.md).
 
