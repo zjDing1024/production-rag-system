@@ -137,3 +137,5 @@ jobs:
         run: python -B experiments/sqlite-paper-transfer-v1/replay.py --check
       - name: Verify reviewer entry reports the release decisions
         run: python -B examples/review_wal_release.py
+      - name: Verify restart and recipient idempotency offline
+        run: python -B examples/review_outbox.py

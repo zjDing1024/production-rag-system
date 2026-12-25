@@ -10,6 +10,8 @@ With Python 3.10+ and SQLite WAL support, this runs three real SQLite
 scenarios: conflict after reread, valid release after retry, and stable reread
 with missing evidence. No download or model needed.
 [Reviewer guide and full receipt checks](docs/wal-review.md).
+Then run `python -B examples/review_outbox.py` to see what happens when the
+recipient commits but the sender loses the reply. [Recovery guide](docs/outbox-recovery.md).
 
 Offline paper provenance: [correct figure, wrong edition](experiments/paper-edition-v1/README.md).
 
