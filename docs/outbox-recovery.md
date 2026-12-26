@@ -24,3 +24,30 @@ References: [Debezium's Outbox Event Router](https://github.com/debezium/debeziu
 ([Apache-2.0](https://github.com/debezium/debezium/blob/main/LICENSE.txt))
 and [Stripe's recipient idempotency contract](https://docs.stripe.com/api/idempotent_requests).
 The examples here are original; no upstream code, Kafka services, or Stripe calls.
+
+## When the receiver cannot deduplicate or tell us the outcome
+
+`python -B examples/review_unknown_delivery.py` starts two fresh interruption
+scenarios. The sender reserves one attempt durably before invoking transport.
+In one case it exits just before calling the receiver; in the other it exits
+just after the receiver commits. In both, sender state (key, body, reservation,
+missing receipt and contract) is identical. The test observer sees 0 vs. 1
+receiver writes, but recovery receives no receiver path or status interface.
+Both cases persist `unknown` and make zero additional transport calls across
+two independent restarts. This avoids a duplicate, not a missed delivery.
+
+The retry-safe flag is a caller assertion about the receiver, not a probe. It
+must be established before the first attempt and still hold during recovery.
+An opaque or legacy reservation cannot be retroactively upgraded. The
+`no-dedup` control in the earlier demo deliberately lies about this contract to
+show the effect of blind retry; it is not a production mode. Existing databases
+need the sender schema initialized before using the updated dispatch API.
+There is no automatic resolution of unknown outcomes or real network/ordering
+test.
+
+Design references: [RFC 9110 §9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)
+and [urllib3 Retry](https://urllib3.readthedocs.io/en/stable/reference/urllib3.util.html#urllib3.util.Retry)
+([MIT](https://github.com/urllib3/urllib3/blob/main/LICENSE.txt)). Its distinction
+between errors before sending and read errors after sending informs the design;
+transport exceptions alone are not proof of non-application in this demo.
+No upstream code is copied.

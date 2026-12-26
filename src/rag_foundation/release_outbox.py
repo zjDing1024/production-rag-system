@@ -13,6 +13,11 @@ CREATE TABLE IF NOT EXISTS outbox (
     key TEXT PRIMARY KEY REFERENCES releases(key), attempts INTEGER NOT NULL DEFAULT 0,
     receipt INTEGER
 );
+CREATE TABLE IF NOT EXISTS retry_contract (
+    key TEXT PRIMARY KEY REFERENCES outbox(key),
+    retry_safe INTEGER NOT NULL CHECK(retry_safe IN (0,1)),
+    unknown INTEGER NOT NULL DEFAULT 0 CHECK(unknown IN (0,1))
+);
 """
 RECEIVER = """
 CREATE TABLE IF NOT EXISTS effects (
@@ -74,15 +79,32 @@ def receive(receiver, key, body, *, deduplicate=True):
         return receipt
 
 
-def dispatch(sender, key, deliver):
-    """Return known receipt; otherwise attempt transport using the original key."""
+class DeliveryUnknown(RuntimeError):
+    """No receipt and no established contract permitting another attempt."""
+
+
+def dispatch(sender, key, deliver, *, retry_safe):
+    """Persist a retry contract before sending; hold ambiguous opaque deliveries."""
+    if type(retry_safe) is not bool:
+        raise ValueError("retry_safe must be explicit")
     with transaction(sender) as db:
-        body, receipt = db.execute(
-            "SELECT body,receipt FROM releases JOIN outbox USING(key) WHERE key=?", (key,)
+        body, receipt, attempts = db.execute(
+            "SELECT body,receipt,attempts FROM releases JOIN outbox USING(key) WHERE key=?", (key,)
         ).fetchone()
         if receipt is not None:
             return receipt
-        db.execute("UPDATE outbox SET attempts=attempts+1 WHERE key=?", (key,))
+        db.execute("INSERT OR IGNORE INTO retry_contract (key,retry_safe) VALUES (?,?)",
+                   (key, retry_safe and attempts == 0))
+        original_safe, unknown = db.execute(
+            "SELECT retry_safe,unknown FROM retry_contract WHERE key=?", (key,)
+        ).fetchone()
+        hold = bool(unknown or (attempts and not (original_safe and retry_safe)))
+        if hold:
+            db.execute("UPDATE retry_contract SET unknown=1 WHERE key=?", (key,))
+        else:
+            db.execute("UPDATE outbox SET attempts=attempts+1 WHERE key=?", (key,))
+    if hold:
+        raise DeliveryUnknown("outcome unknown; no automatic retry")
     receipt = deliver(key, body)
     if type(receipt) is not int or receipt < 1:
         raise ValueError("invalid receipt")

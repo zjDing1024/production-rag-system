@@ -25,7 +25,8 @@ def worker(directory, key, phase, control):
             os._exit(LOST_ACK)  # receive() committed before returning; sender never sees receipt.
         return receipt
 
-    print(queue.dispatch(sender, key, deliver))
+    # The no-dedup branch deliberately supplies a false contract as a negative control.
+    print(queue.dispatch(sender, key, deliver, retry_safe=True))
 
 
 def snapshot(sender, receiver):

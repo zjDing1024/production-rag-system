@@ -139,3 +139,5 @@ jobs:
         run: python -B examples/review_wal_release.py
       - name: Verify restart and recipient idempotency offline
         run: python -B examples/review_outbox.py
+      - name: Verify opaque delivery preserves unknown across restarts
+        run: python -B examples/review_unknown_delivery.py

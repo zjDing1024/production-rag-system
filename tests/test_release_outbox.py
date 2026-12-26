@@ -47,8 +47,8 @@ class ReleaseOutboxTests(unittest.TestCase):
 
     def test_confirmed_dispatch_is_not_sent_again(self):
         key = queue.stage(self.sender, "resource", self.decision)
-        self.assertEqual(queue.dispatch(self.sender, key, lambda k, b: 7), 7)
-        self.assertEqual(queue.dispatch(self.sender, key, lambda *_: self.fail("resent")), 7)
+        self.assertEqual(queue.dispatch(self.sender, key, lambda k, b: 7, retry_safe=False), 7)
+        self.assertEqual(queue.dispatch(self.sender, key, lambda *_: self.fail("resent"), retry_safe=False), 7)
         with queue.transaction(self.sender) as db:
             self.assertEqual(db.execute("SELECT attempts FROM outbox").fetchone(), (1,))
 
@@ -63,3 +63,38 @@ class ReleaseOutboxTests(unittest.TestCase):
                 self.assertIsNone(report["lost_ack"]["sender_receipt"])
                 self.assertEqual(report["after_restart"]["recipient_receipts"], receipts)
                 self.assertEqual(report["after_restart"]["sender_receipt"], receipts[-1])
+
+    def test_opaque_reservation_cannot_be_upgraded(self):
+        key = queue.stage(self.sender, "resource", self.decision)
+
+        def broken(*_):
+            raise TimeoutError("unknown transport result")
+
+        with self.assertRaises(TimeoutError):
+            queue.dispatch(self.sender, key, broken, retry_safe=False)
+        for retry_safe in (True, False):
+            with self.assertRaises(queue.DeliveryUnknown):
+                queue.dispatch(self.sender, key, lambda *_: self.fail("resent"), retry_safe=retry_safe)
+        with queue.transaction(self.sender) as db:
+            self.assertEqual(db.execute("SELECT attempts,receipt FROM outbox").fetchone(), (1, None))
+            self.assertEqual(db.execute("SELECT retry_safe,unknown FROM retry_contract").fetchone(),
+                             (0, 1))
+
+    def test_legacy_pending_attempt_without_contract_is_held(self):
+        key = queue.stage(self.sender, "resource", self.decision)
+        with queue.transaction(self.sender) as db:
+            db.execute("UPDATE outbox SET attempts=1 WHERE key=?", (key,))
+        with self.assertRaises(queue.DeliveryUnknown):
+            queue.dispatch(self.sender, key, lambda *_: self.fail("resent"), retry_safe=True)
+        with queue.transaction(self.sender) as db:
+            self.assertEqual(db.execute("SELECT retry_safe,unknown FROM retry_contract").fetchone(),
+                             (0, 1))
+
+    def test_new_opaque_delivery_can_confirm(self):
+        key = queue.stage(self.sender, "resource", self.decision)
+        received = queue.dispatch(
+            self.sender, key, lambda k, b: queue.receive(self.receiver, k, b, deduplicate=False),
+            retry_safe=False)
+        self.assertEqual(received, 1)
+        with queue.transaction(self.sender) as db:
+            self.assertEqual(db.execute("SELECT attempts,receipt FROM outbox").fetchone(), (1, 1))
