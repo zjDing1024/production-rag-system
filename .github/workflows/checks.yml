@@ -141,3 +141,5 @@ jobs:
         run: python -B examples/review_outbox.py
       - name: Verify opaque delivery preserves unknown across restarts
         run: python -B examples/review_unknown_delivery.py
+      - name: Verify reviewed public paper citation reaches delivery
+        run: python -I -S -B examples/review_paper_delivery.py

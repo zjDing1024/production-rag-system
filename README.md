@@ -13,6 +13,8 @@ with missing evidence. No download or model needed.
 Then run `python -B examples/review_outbox.py` to see what happens when the
 recipient commits but the sender loses the reply. [Recovery guide](docs/outbox-recovery.md).
 Run `python -B examples/review_unknown_delivery.py` for the no-retry case.
+For a real public-paper question, run `python -B examples/review_paper_delivery.py`.
+[Source-to-receipt walkthrough](docs/paper-delivery.md).
 
 Offline paper provenance: [correct figure, wrong edition](experiments/paper-edition-v1/README.md).
 
