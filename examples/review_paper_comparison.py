@@ -1,5 +1,5 @@
 """Release a typed difference only after verifying both reviewed table cells."""
-from contextlib import closing
+from contextlib import closing, nullcontext
 import json
 from pathlib import Path
 import sqlite3
@@ -102,8 +102,9 @@ class ComparisonCatalog(SQLitePaperAgent):
                       f"CapnoBase RQI-PCA {label} respiratory rate {metric}", TABLE1)
 
 
-def scenario(rows=REVIEWED, *, operand_rows=None, metric="MAE", unit=DISPLAY_UNIT):
-    with TemporaryDirectory() as directory:
+def scenario(rows=REVIEWED, *, operand_rows=None, metric="MAE", unit=DISPLAY_UNIT, workspace=None):
+    """Use a new catalog in the supplied harness workspace, or a private temp directory."""
+    with (TemporaryDirectory() if workspace is None else nullcontext(workspace)) as directory:
         catalog, sender, receiver = (Path(directory) / name
                                      for name in ("catalog.db", "sender.db", "receiver.db"))
         with closing(sqlite3.connect(catalog)) as db:

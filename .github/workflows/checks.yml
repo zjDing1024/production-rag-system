@@ -145,3 +145,5 @@ jobs:
         run: python -I -S -B examples/review_paper_delivery.py
       - name: Verify two-cell paper comparison reaches delivery
         run: python -I -S -B examples/review_paper_comparison.py
+      - name: Score independent current-run paper delivery
+        run: python -I -S -B examples/review_independent_grader.py

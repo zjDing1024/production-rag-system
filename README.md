@@ -15,6 +15,7 @@ recipient commits but the sender loses the reply. [Recovery guide](docs/outbox-r
 Run `python -B examples/review_unknown_delivery.py` for the no-retry case.
 For a real public-paper question, run `python -B examples/review_paper_delivery.py`.
 [Source-to-receipt walkthrough](docs/paper-delivery.md).
+[Independent grader](docs/independent-grader.md): verify fresh database proof instead of trusting a report.
 For a comparison across two reviewed cells, run `python -B examples/review_paper_comparison.py`.
 [Two-cell comparison and refusal cases](docs/paper-comparison.md).
 
