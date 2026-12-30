@@ -147,3 +147,5 @@ jobs:
         run: python -I -S -B examples/review_paper_comparison.py
       - name: Score independent current-run paper delivery
         run: python -I -S -B examples/review_independent_grader.py
+      - name: Grade locked cross-document solar transfer
+        run: python -I -S -B examples/review_solar_transfer.py

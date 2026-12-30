@@ -3,3 +3,6 @@
 /experiments/musique-schema-ab-v1/lock.json text eol=lf
 /experiments/sqlite-paper-agent-v1/report.json text eol=lf
 /experiments/sqlite-paper-transfer-v1/report.json text eol=lf
+
+# Frozen cross-document gold, byte-level digest across platforms.
+examples/solar_gold.json text eol=lf

@@ -1,0 +1,7 @@
+{
+  "mae": {"table":"https://doi.org/10.1371/journal.pone.0284604.t008","page":23,"metric":"MAE","rows":["CEEMDAN-TCN","CEEMDAN-ESN"],"values":["692.875","872.435"],"difference":"-179.560","winner":"CEEMDAN-TCN"},
+  "rmse": {"table":"https://doi.org/10.1371/journal.pone.0284604.t008","page":23,"metric":"RMSE","rows":["CEEMDAN-TCN","CEEMDAN-ESN"],"values":["1160.891","1121.479"],"difference":"39.412","winner":"CEEMDAN-ESN"},
+  "gap": {"table":"https://doi.org/10.1371/journal.pone.0331516.t005","page":12,"metric":"MAE","rows":["Plant 2","Plant 1"],"values":["0.1544","0.0782"],"difference":"0.0762","winner":"Plant 1"},
+  "overall": {"reason":"metric_required"},
+  "kw": {"reason":"unit_not_established"}
+}
