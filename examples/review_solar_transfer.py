@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from rag_foundation.table_comparison import Comparison, TableCatalog
 from rag_foundation import release_outbox as outbox
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from grade_paper_comparison import snapshot
+from rag_foundation.independent_evaluator import Contract, observe as observe_stores, grade as evaluate
 
 H = "https://doi.org/10.1371/journal.pone.0284604.t008"
 S = "https://doi.org/10.1371/journal.pone.0331516.t005"
@@ -34,11 +34,6 @@ REQUESTS = {
     "overall": Comparison(H, 23, PAIR, None),
     "kw": Comparison(S, 12, PLANTS, "MAE", "kW"),
 }
-
-
-def read(path, sql):
-    with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)) as db:
-        return tuple(db.execute(sql))
 
 
 def prepare(root):
@@ -75,50 +70,31 @@ def work(paths, run, request):
 
 def observe(paths):
     _, sender, receiver, journal = paths
-    return snapshot(sender, receiver), read(journal, "SELECT run,request,decision FROM terminal ORDER BY run")
+    return observe_stores(sender, receiver, journal)
 
 
 def grade(before, paths, run, request, gold):
-    try:
-        after, terminal = observe(paths)
-    except (OSError, sqlite3.Error):
+    def evidence_matches(claim):
+        citations = claim.get("citations")
+        if not isinstance(citations, list) or len(citations) != 2:
+            return False
+        for citation, row, value in zip(citations, gold["rows"], gold["values"]):
+            expected = {"source": gold["table"], "page": gold["page"], "row": row,
+                        "metric": gold["metric"], "value": value, "unit": "reported_score"}
+            if not isinstance(citation, dict) or any(citation.get(k) != v for k, v in expected.items()):
+                return False
+        return True
+
+    refusal = gold.get("reason")
+    answer = None if refusal else {"difference": gold["difference"], "winner": gold["winner"],
+                                  "metric": gold["metric"], "unit": "reported_score"}
+    contract = Contract(run, 1, answer, evidence_matches, request_body(request), refusal)
+    score, reason = evaluate(before, lambda: observe(paths), contract)
+    if score is None:
         return "unscored"
-    if before[0].queue or before[0].effects or before[1] or len(terminal) != 1:
+    if score == 0:
         return "failed"
-    recorded_run, recorded_req, body = terminal[0]
-    if recorded_run != run or recorded_req != request_body(request):
-        return "failed"
-    try:
-        decision = json.loads(body)
-        if decision["request"] != run or decision["model_calls"] != 0:
-            return "failed"
-        if len(decision["attempts"]) != 1 or decision["attempts"][0]["reason"] != decision["reason"]:
-            return "failed"
-        if "reason" in gold:
-            return "correct_refusal" if (
-                decision["status"] == "stopped" and decision["reason"] == gold["reason"]
-                and decision["publication"] is None and decision["released_revision"] is None
-                and not decision["attempts"][0]["released"] and before[0] == after
-            ) else "failed"
-        if len(after.queue) != 1 or len(after.effects) != 1:
-            return "failed"
-        key, body, attempts, receipt = after.queue[0]
-        claim = json.loads(body)
-        expected_key = hashlib.sha256(json.dumps([run, 1], separators=(",", ":")).encode()).hexdigest()
-        if (key != expected_key or decision["status"] != "answered" or decision["released_revision"] != 1
-                or not decision["attempts"][0]["released"] or claim != decision["publication"]
-                or attempts != 1 or type(receipt) is not int or after.effects[0] != (key, body, receipt)):
-            return "failed"
-        expected = {"difference":gold["difference"], "winner":gold["winner"], "metric":gold["metric"], "unit":"reported_score"}
-        if claim["answer"] != expected or len(claim["citations"]) != 2:
-            return "failed"
-        for citation, row, value in zip(claim["citations"], gold["rows"], gold["values"]):
-            if any(citation[k] != v for k,v in {"source":gold["table"],"page":gold["page"],"row":row,
-                                               "metric":gold["metric"],"value":value,"unit":"reported_score"}.items()):
-                return "failed"
-        return "correct_delivery"
-    except (ValueError, KeyError, TypeError, IndexError):
-        return "failed"
+    return "correct_refusal" if reason == "refused" else "correct_delivery"
 
 
 def trial(name, gold, control=None):

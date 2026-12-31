@@ -1,5 +1,7 @@
 # production-rag-system
 
+**Shared evaluation core:** [Lin and Solar independent grading](docs/shared-evaluator.md) now use the same release/receipt and refusal checks while preserving their individual evidence contracts and CLI verdicts.
+
 **Cross-document replay:** [solar forecast comparison and independent evaluation](docs/solar-transfer.md). Run `python -I -S -B examples/review_solar_transfer.py` offline. Three correct deliveries, two grounded refusals, one failed no-op control, one unscored observer failure.
 
 **Start here: runnable Agent failure trace.**
