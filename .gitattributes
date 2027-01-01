@@ -6,3 +6,5 @@
 
 # Frozen cross-document gold, byte-level digest across platforms.
 examples/solar_gold.json text eol=lf
+
+examples/experiment_status_gold.json text eol=lf

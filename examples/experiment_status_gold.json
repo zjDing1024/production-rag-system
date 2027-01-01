@@ -1,0 +1,13 @@
+{
+  "running": {"as_of_minute": 80, "active":{"run":"quartz","generation":"g-17","completed":24,"total":60,"last_progress_minute":80,"training_eta_minutes":[6,12],"eta_reason":"recent_rates","evaluation":"unverified"},"historical":null,"reason":"verified"},
+  "stale": {"as_of_minute":80,"active":{"run":"quartz","generation":"g-17","completed":24,"total":60,"last_progress_minute":70,"training_eta_minutes":null,"eta_reason":"stale","evaluation":"unverified"},"historical":null,"reason":"verified"},
+  "reset": {"as_of_minute":80,"active":{"run":"quartz","generation":"g-17","completed":9,"total":60,"last_progress_minute":80,"training_eta_minutes":null,"eta_reason":"reset","evaluation":"unverified"},"historical":null,"reason":"verified"},
+  "single": {"as_of_minute":80,"active":{"run":"quartz","generation":"g-17","completed":24,"total":60,"last_progress_minute":80,"training_eta_minutes":null,"eta_reason":"insufficient","evaluation":"unverified"},"historical":null,"reason":"verified"},
+  "full_without_report": {"as_of_minute":80,"active":{"run":"quartz","generation":"g-17","completed":60,"total":60,"last_progress_minute":80,"training_eta_minutes":null,"eta_reason":"training_complete","evaluation":"unverified"},"historical":null,"reason":"verified"},
+  "wrong_report": {"as_of_minute":80,"active":{"run":"quartz","generation":"g-17","completed":60,"total":60,"last_progress_minute":80,"training_eta_minutes":null,"eta_reason":"training_complete","evaluation":"unverified"},"historical":null,"reason":"verified"},
+  "passed": {"as_of_minute":80,"active":{"run":"quartz","generation":"g-17","completed":60,"total":60,"last_progress_minute":80,"training_eta_minutes":null,"eta_reason":"training_complete","evaluation":"passed"},"historical":null,"reason":"verified"},
+  "failed": {"as_of_minute":80,"active":{"run":"quartz","generation":"g-17","completed":60,"total":60,"last_progress_minute":80,"training_eta_minutes":null,"eta_reason":"training_complete","evaluation":"failed"},"historical":null,"reason":"verified"},
+  "missing_source": {"as_of_minute":80,"active":null,"historical":null,"reason":"source_unverified"},
+  "switch": {"as_of_minute":80,"active":{"run":"jade","generation":"g-18","completed":5,"total":40,"last_progress_minute":80,"training_eta_minutes":null,"eta_reason":"insufficient","evaluation":"unverified"},"historical":{"run":"quartz","generation":"g-17","evaluated_minute":80,"evaluation":"passed"},"reason":"verified"},
+  "unstable": {"as_of_minute":80,"active":null,"historical":null,"reason":"unstable_pointer"}
+}
