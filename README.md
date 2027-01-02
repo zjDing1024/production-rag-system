@@ -1,6 +1,8 @@
 # production-rag-system
 
-**Local tool-call Agent:** [experiment status receipt](docs/experiment-status.md) separates training progress, final evaluation and historical results with bounded file reads and independent SQLite receipt checks.
+**Agent Evaluation / Harness:** `python -I -S -B examples/review_tool_dispatch.py` exercises [bounded structured tools](docs/tool-dispatch.md), contract rejection, budgets, and recovery with independent receipt checks. Zero model calls.
+
+**Local tool-call Agent:** `python -I -S -B examples/review_experiment_status.py` — [experiment status receipt](docs/experiment-status.md) separates training progress, final evaluation and historical results with bounded file reads and independent SQLite receipt checks.
 
 **Shared evaluation core:** [Lin and Solar independent grading](docs/shared-evaluator.md) now use the same release/receipt and refusal checks while preserving their individual evidence contracts and CLI verdicts.
 

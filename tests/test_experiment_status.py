@@ -24,7 +24,7 @@ class ExperimentStatusTests(unittest.TestCase):
                 tools.read("../outside", "manifest")
             (root/"g-17/progress.json").write_bytes(b"x"*(MAX_BYTES+1))
             self.assertEqual(status(tools,80)["reason"],"source_unverified")
-            while len(tools.trace) < MAX_READS:
+            while tools.dispatcher.calls < MAX_READS:
                 tools.read(None,"active")
             with self.assertRaises(SourceError):
                 tools.read(None,"active")

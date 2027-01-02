@@ -151,3 +151,5 @@ jobs:
         run: python -I -S -B examples/review_solar_transfer.py
       - name: Grade bounded local experiment status tool chain
         run: python -I -S -B examples/review_experiment_status.py
+      - name: Grade bounded structured dispatch and recovery
+        run: python -I -S -B examples/review_tool_dispatch.py

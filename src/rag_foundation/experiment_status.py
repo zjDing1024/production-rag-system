@@ -5,6 +5,8 @@ import re
 from pathlib import Path
 from fractions import Fraction
 from math import ceil
+from dataclasses import dataclass
+from .tool_dispatch import Dispatcher, Tool, Outcome
 
 MAX_BYTES = 8192
 MAX_READS = 14
@@ -15,41 +17,68 @@ class SourceError(Exception):
     pass
 
 
+@dataclass(frozen=True)
+class ReadArgs:
+    generation: str | None
+    kind: str
+
+
+def validate_read(args):
+    if not isinstance(args, dict) or set(args) != {"generation", "kind"}:
+        raise ValueError("invalid arguments")
+    generation, kind = args["generation"], args["kind"]
+    if kind == "active" and generation is None:
+        return ReadArgs(generation, kind)
+    if (isinstance(generation, str) and ID.fullmatch(generation)
+            and isinstance(kind, str) and kind in {"manifest", "progress", "evaluation"}):
+        return ReadArgs(generation, kind)
+    raise ValueError("scope")
+
+
 class Tools:
-    def __init__(self, root):
+    def __init__(self, root, request_id="status-request", run_id="status-run",
+                 max_calls=MAX_READS, max_bytes=MAX_READS*(MAX_BYTES+1)):
         self.root = Path(root).resolve()
         self.trace = []
+        self.dispatcher = Dispatcher(request_id, run_id, {
+            "read_status": Tool(validate_read, self._read, MAX_BYTES+1)
+        }, max_calls, max_bytes)
 
     def read(self, generation, kind):
-        if len(self.trace) >= MAX_READS:
-            raise SourceError("budget")
-        if kind == "active" and generation is None:
-            relative = "active.json"
-        elif (isinstance(generation, str) and ID.fullmatch(generation)
-              and kind in {"manifest", "progress", "evaluation"}):
-            relative = f"{generation}/{kind}.json"
-        else:
-            raise SourceError("scope")
+        result = self.dispatcher.call("read_status", {"generation": generation, "kind": kind})
+        if result.error:
+            raise SourceError(result.error)
+        return result.value
+
+    def _read(self, args):
+        relative = "active.json" if args.generation is None else f"{args.generation}/{args.kind}.json"
         path = self.root / relative
         row = {"path": relative, "status": "error"}
         self.trace.append(row)
+        size = 0
+
+        def failed(error):
+            return Outcome(error=error, bytes_read=size, evidence=dict(row))
+
         try:
             if path.resolve() != path or not path.resolve().is_relative_to(self.root):
-                raise SourceError("scope")
+                return failed("scope")
             if not path.is_file():
                 if not path.exists():
                     row["status"] = "missing"
-                    return None
-                raise SourceError("not_file")
+                    return Outcome(evidence=dict(row))
+                return failed("not_file")
             with path.open("rb") as handle:
                 raw = handle.read(MAX_BYTES + 1)
-            if len(raw) > MAX_BYTES:
-                raise SourceError("oversize")
+            size = len(raw)
+            if size > MAX_BYTES:
+                return failed("oversize")
+            row.update(sha256=hashlib.sha256(raw).hexdigest(), bytes=size)
             value = json.loads(raw)
-            row.update(status="ok", sha256=hashlib.sha256(raw).hexdigest(), bytes=len(raw))
-            return value
-        except (OSError, ValueError, RuntimeError) as exc:
-            raise SourceError("unreadable") from exc
+            row.update(status="ok")
+            return Outcome(value=value, bytes_read=size, evidence=dict(row))
+        except (OSError, ValueError, RuntimeError):
+            return failed("unreadable")
 
 
 def is_int(value):
@@ -129,7 +158,12 @@ def historical(tools, generation, now):
     if generation is None:
         return None
     m = manifest(tools.read(generation, "manifest"), generation)
-    e = tools.read(generation, "evaluation")
+    try:
+        e = tools.read(generation, "evaluation")
+    except SourceError as exc:
+        if str(exc) != "unreadable":
+            raise
+        return None
     outcome = evaluation(e, m, now)
     if outcome == "unverified":
         return None
